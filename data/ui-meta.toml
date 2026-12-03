@@ -1,0 +1,1076 @@
+[[page]]
+id = "general"
+title = "General"
+icon = "preferences-system-symbolic"
+
+[[page.group]]
+title = "Session behavior"
+kind = "fields"
+items = [
+  { path = "general.mod_key", label = "Main shortcut modifier", description = "Choose which modifier the Mod key in shortcuts represents.", value_labels = { "Super" = "Super", "Alt" = "Alt", "Ctrl" = "Ctrl", "Shift" = "Shift" } },
+  { path = "general.show_cheatsheet", label = "Show shortcut reference at startup", description = "Open the list of active shortcuts when Umbriel starts.", restart = "next_start" },
+  { path = "general.focus_on_activate", label = "Focus on activation request", description = "Let applications bring their target window into view and give it focus." },
+  { path = "general.attach_modal_dialogs", label = "Attach modal dialogs to their parent", description = "Keep modal dialogs with their parent window and block input to the parent while the dialog is open." },
+  { path = "general.honor_restored_maximize", label = "Honor maximize requests at opening", description = "Honor an application's maximize request while its window is opening, until it acknowledges the initial layout." },
+  { path = "general.nvidia_sync_workaround", label = "NVIDIA synchronization workaround", description = "Wait for the GPU to finish drawing when compositing on an NVIDIA display without explicit synchronization." },
+]
+
+[[page.group]]
+title = "Xwayland"
+kind = "fields"
+items = [
+  { path = "general.xwayland", label = "Enable Xwayland", description = "Start Xwayland on demand so X11 applications can run.", restart = "restart" },
+  { path = "general.xwayland_native_resolution", label = "Native resolution for X11", description = "Report physical display resolutions to X11 applications so they can draw sharply on scaled displays.", restart = "restart" },
+  { path = "general.xwayland_xsettings", label = "Publish XSETTINGS", description = "Share interface scale and pointer theme with X11 applications through XSETTINGS.", restart = "restart" },
+  { path = "general.xwayland_primary_output", label = "Primary display for X11", description = "Enter a connector or monitor name to report as primary to X11 applications. Leave empty to let X11 manage the selection." },
+]
+
+[[page.group]]
+title = "Laptop lid"
+kind = "fields"
+items = [
+  { path = "events.lid_close", label = "On lid close", description = "Run this command when the lid closes, including at startup if it is already closed." },
+  { path = "events.lid_open", label = "On lid open", description = "Run this command when the lid opens, including at startup if it is already open." },
+]
+
+[[page.group]]
+title = "Overview"
+kind = "fields"
+items = [
+  { path = "overview.zoom", label = "Workspace preview scale", description = "Set how large workspaces appear in the overview." },
+  { path = "overview.workspace_wallpaper", label = "Show workspace wallpaper", description = "Show each display's background inside its workspace previews." },
+  { path = "overview.background_blur", label = "Blur the overview background", description = "Blur the desktop behind the workspace overview." },
+  { path = "overview.shortcuts", label = "Show and enable shortcut badges", description = "Show key labels over windows and let those keys select the windows in the overview." },
+  { path = "overview.shortcut_keys", label = "Preferred overview keys", description = "Enter the preferred keys for the overview's shortcut badges in order." },
+  { path = "overview.scroll_factor_horizontal", label = "Horizontal scroll sensitivity", description = "Adjust how far horizontal gestures and wheel steps move the overview." },
+  { path = "overview.scroll_factor_vertical", label = "Vertical scroll sensitivity", description = "Adjust how far vertical gestures and wheel steps move the overview." },
+]
+
+[[page.group]]
+title = "Screen sharing"
+kind = "fields"
+items = [
+  { path = "screencast.disable_dynamic_confirmation", label = "Skip share target confirmation", description = "Let Set and Follow actions change a single-source share immediately. They can expose a different window or display." },
+]
+
+[[page]]
+id = "outputs"
+title = "Displays"
+icon = "video-display-symbolic"
+
+[[page.group]]
+title = "Display settings"
+description = "Configure a display by connector or monitor identity."
+kind = "instances"
+anchor = "output.<name>"
+items = [
+  { path = "output.<name>.enabled", label = "Enable display", description = "Include this display in the desktop." },
+  { path = "output.<name>.mode", label = "Resolution and refresh rate", description = "Enter a mode such as 2560x1440@165, or use highest_refresh or highest_resolution. Leave unset to use the preferred mode." },
+  { path = "output.<name>.scale", label = "Display scale", description = "Set the ratio of physical pixels to logical pixels." },
+  { path = "output.<name>.position", label = "Display position", description = "Set the display's top-left X and Y coordinates in the desktop's logical coordinate space.", unit = "px" },
+  { path = "output.<name>.transform", label = "Orientation", description = "Rotate or mirror the display image.", value_labels = { "normal" = "Normal orientation", "90" = "Rotate 90°", "180" = "Rotate 180°", "270" = "Rotate 270°", "flipped" = "Mirror horizontally", "flipped-90" = "Mirror, then rotate 90°", "flipped-180" = "Mirror, then rotate 180°", "flipped-270" = "Mirror, then rotate 270°" } },
+  { path = "output.<name>.focus_at_startup", label = "Move pointer here at startup", description = "Place the pointer at the center of this display when Umbriel starts.", restart = "next_start" },
+  { path = "output.<name>.vrr", label = "Variable refresh rate (VRR)", description = "Choose when adaptive refresh is active on this display.", value_labels = { "disabled" = "Off", "always" = "Always", "fullscreen" = "Fullscreen on active workspace", "fullscreen_any" = "Fullscreen on any workspace" } },
+  { path = "output.<name>.hdr", label = "HDR", description = "Choose when the display switches to HDR.", value_labels = { "off" = "Off", "on" = "On", "auto" = "When fullscreen content has HDR metadata", "fullscreen" = "For any fullscreen content" } },
+  { path = "output.<name>.sdr_white", label = "SDR reference white", description = "Set the brightness of SDR white while HDR is active.", unit = "cd/m²" },
+  { path = "output.<name>.sdr_transfer", label = "SDR transfer curve", description = "Choose how untagged SDR colors are decoded while HDR is active.", value_labels = { "gamma22" = "Gamma 2.2", "srgb" = "sRGB" } },
+  { path = "output.<name>.color_profile", label = "SDR color profile", description = "Use the display's EDID data, enter the path to an ICC profile, or disable display characterization.", value_labels = { "none" = "No color profile", "edid" = "From display EDID" } },
+  { path = "output.<name>.sdr_gamut", label = "SDR color gamut", description = "Choose the native gamut or sRGB when a color profile is active.", value_labels = { "srgb" = "sRGB", "native" = "Native display gamut" } },
+  { path = "output.<name>.bit_depth", label = "SDR bit depth", description = "Request 8-bit or 10-bit rendering for SDR on this display.", unit = "bit" },
+  { path = "output.<name>.direct_scanout", label = "Direct scanout", description = "Let eligible fullscreen content go directly to the display without composition." },
+  { path = "output.<name>.tearing", label = "Allow tearing", description = "Allow eligible fullscreen applications to present frames asynchronously on this display." },
+  { path = "output.<name>.workspaces", label = "Workspace inventory", description = "Use a fixed workspace count, a list of workspace names, or a dynamic workspace list.", value_labels = { "dynamic" = "Dynamic workspaces" } },
+  { path = "output.<name>.min_workspaces", label = "Minimum workspace count", description = "Keep at least this many workspaces on a display with dynamic workspaces." },
+  { path = "output.<name>.cyclic_workspaces", label = "Wrap workspace navigation", description = "Step from the last workspace to the first, or from the first to the last." },
+  { path = "output.<name>.workspace_axis", label = "Workspace arrangement", description = "Place workspaces above one another or side by side. The scrolling layout runs along the perpendicular axis.", value_labels = { "vertical" = "Vertical", "horizontal" = "Horizontal" } },
+  { path = "output.<name>.layout.mode", label = "Layout mode", description = "Choose the default layout for workspaces on this display.", value_labels = { "scrolling" = "Scrolling", "dwindle" = "Dwindle", "master" = "Master", "stacking" = "Stacking" } },
+  { path = "output.<name>.layout.scrolling.default_extent_fraction", label = "Initial scrolling column size", description = "Set the initial column size as a fraction of the viewport along the scrolling axis." },
+  { path = "output.<name>.screen_effect", label = "Screen effect", description = "Choose a screen preset or pool for this display, or enter off to disable the inherited effect." },
+  { path = "output.<name>.screen_cast_effect", label = "Screen sharing effect", description = "Choose a screen preset or pool for whole-display capture on this display, or enter off to disable the inherited effect." },
+]
+
+[[page]]
+id = "input"
+title = "Input"
+icon = "input-mouse-symbolic"
+
+[[page.group]]
+title = "Keyboard"
+kind = "fields"
+items = [
+  { path = "input.keyboard.layout", label = "Keyboard layout", description = "Enter one or more XKB layout codes separated by commas. Leave empty to use the system keymap." },
+  { path = "input.keyboard.variant", label = "Keyboard layout variant", description = "Enter one XKB variant per layout in the same order, separated by commas." },
+  { path = "input.keyboard.model", label = "Keyboard model", description = "Enter the XKB model code for the keyboard." },
+  { path = "input.keyboard.options", label = "Keyboard options", description = "Enter XKB options such as caps:escape or compose:ralt." },
+  { path = "input.keyboard.track_layout", label = "Remember keyboard layout", description = "Share one layout across the session or remember the selected layout for each window.", value_labels = { "global" = "One layout for the session", "window" = "Remember per window" } },
+  { path = "input.keyboard.repeat_delay", label = "Key repeat delay", description = "Set how long a key must be held before it starts repeating.", unit = "ms" },
+  { path = "input.keyboard.repeat_rate", label = "Key repeat rate", description = "Set how many times a held key repeats per second. Use 0 to disable repeat." },
+  { path = "input.keyboard.numlock_toggle", label = "Turn on Num Lock initially", description = "Enable Num Lock when the first eligible keyboard initializes the session's lock state." },
+]
+
+[[page.group]]
+title = "Touchpad"
+kind = "fields"
+items = [
+  { path = "input.touchpad.enabled", label = "Enable touchpad", description = "Accept input from touchpads." },
+  { path = "input.touchpad.tap", label = "Tap to click", description = "Treat a light tap on the touchpad as a click." },
+  { path = "input.touchpad.tap_and_drag", label = "Tap and drag", description = "After a tap, touch again and move with the finger held down to drag." },
+  { path = "input.touchpad.drag_lock", label = "Drag lock", description = "Choose whether a tap-and-drag continues after you lift your finger.", value_labels = { "off" = "Off", "timeout" = "Release after a short delay", "sticky" = "Hold until the next tap" } },
+  { path = "input.touchpad.tap_button_map", label = "Tap button mapping", description = "Assign mouse buttons to one-, two-, and three-finger taps in that order.", value_labels = { "left_right_middle" = "Left, right, middle", "left_middle_right" = "Left, middle, right" } },
+  { path = "input.touchpad.click_method", label = "Click method", description = "Choose whether a touchpad press uses finger position or the number of fingers to determine the button.", value_labels = { "button_areas" = "Button areas", "clickfinger" = "Finger count" } },
+  { path = "input.touchpad.scroll_method", label = "Scrolling method", description = "Choose two-finger scrolling, edge scrolling, or no touchpad scrolling.", value_labels = { "two_finger" = "Two-finger scrolling", "edge" = "Edge scrolling", "none" = "No scrolling" } },
+  { path = "input.touchpad.disable_while_typing", label = "Disable touchpad while typing", description = "Ignore touchpad input while you type." },
+  { path = "input.touchpad.disable_on_external_mouse", label = "Disable with an external mouse", description = "Ignore touchpad input while an external mouse is connected." },
+  { path = "input.touchpad.natural_scroll", label = "Natural scrolling", description = "Reverse touchpad scrolling and three-finger gesture directions." },
+  { path = "input.touchpad.left_handed", label = "Left-handed buttons", description = "Swap the primary and secondary buttons." },
+  { path = "input.touchpad.sensitivity", label = "Pointer speed", description = "Adjust pointer speed from −1 to 1." },
+  { path = "input.touchpad.accel_profile", label = "Pointer acceleration", description = "Choose a flat or adaptive profile, or enter a custom libinput acceleration curve.", value_labels = { "flat" = "Flat", "adaptive" = "Adaptive" } },
+]
+
+[[page.group]]
+title = "Touchpad scroll speed"
+kind = "fields"
+items = [
+  { path = "input.touchpad.scroll_factor", label = "Scroll speed multiplier", description = "Enter a single multiplier for both axes or set a separate multiplier for each axis." },
+  { path = "input.touchpad.scroll_factor.horizontal", label = "Horizontal scroll multiplier", description = "Scale horizontal touchpad scrolling sent to applications." },
+  { path = "input.touchpad.scroll_factor.vertical", label = "Vertical scroll multiplier", description = "Scale vertical touchpad scrolling sent to applications." },
+]
+
+[[page.group]]
+title = "Mouse"
+kind = "fields"
+items = [
+  { path = "input.mouse.sensitivity", label = "Pointer speed", description = "Adjust pointer speed from −1 to 1." },
+  { path = "input.mouse.accel_profile", label = "Pointer acceleration", description = "Choose a flat or adaptive profile, or enter a custom libinput acceleration curve.", value_labels = { "flat" = "Flat", "adaptive" = "Adaptive" } },
+  { path = "input.mouse.natural_scroll", label = "Natural scrolling", description = "Reverse the mouse wheel direction." },
+  { path = "input.mouse.left_handed", label = "Left-handed buttons", description = "Swap the primary and secondary buttons." },
+  { path = "input.mouse.scroll_wheel_step", label = "Layout scroll step", description = "Set how far a mouse wheel step scrolls the layout. Application scrolling is unaffected.", unit = "px" },
+  { path = "input.mouse.scroll_button", label = "Scroll button", description = "Choose the mouse button that lets you scroll by moving the pointer.", value_labels = { "MouseLeft" = "Left mouse button", "MouseRight" = "Right mouse button", "MouseMiddle" = "Middle mouse button", "MouseBack" = "Mouse back button", "MouseForward" = "Mouse forward button" } },
+  { path = "input.mouse.scroll_button_lock", label = "Lock button scrolling", description = "Toggle button scrolling with each press instead of holding the scroll button down." },
+]
+
+[[page.group]]
+title = "Pointer"
+kind = "fields"
+items = [
+  { path = "input.cursor.theme", label = "Pointer theme", description = "Enter an Xcursor theme name. Leave empty to use the environment's theme." },
+  { path = "input.cursor.size", label = "Pointer size", description = "Set the pointer size in logical pixels.", unit = "px" },
+  { path = "input.cursor.hardware_cursor", label = "Use a hardware cursor", description = "Draw the pointer on a hardware cursor plane when available." },
+  { path = "input.cursor.follows_focus", label = "Pointer follows keyboard focus", description = "Move the pointer to the window focused using the keyboard." },
+  { path = "input.cursor.hide_when_typing", label = "Hide pointer while typing", description = "Hide the pointer when a non-modifier key is pressed." },
+  { path = "input.cursor.hide_timeout_ms", label = "Hide idle pointer after", description = "Set how long the pointer stays visible when idle. Use 0 to keep it visible.", unit = "ms" },
+  { path = "input.cursor.hide_on_touch", label = "Hide pointer on touch", description = "Hide the pointer when you use the touchscreen." },
+]
+
+[[page.group]]
+title = "Window focus"
+kind = "fields"
+items = [
+  { path = "input.focus.follows_mouse", label = "Focus follows pointer", description = "Choose how pointer movement changes which window has focus.", value_labels = { "off" = "Off", "sloppy" = "When the pointer moves onto a window", "always" = "On every pointer movement" } },
+  { path = "input.focus.hover_raises", label = "Raise windows on hover", description = "Raise the window above its neighbors when hovering gives it focus." },
+  { path = "input.focus.refocus_raises", label = "Raise windows on refocus", description = "Raise the window that regains focus after a workspace or display switch, a layer losing focus, or a floating window closing." },
+  { path = "input.focus.follows_mouse_max_scroll", label = "Maximum scroll on hover", description = "Limit how far the layout can scroll to reveal a hovered window, in viewport lengths. Use 0 for fully visible windows only." },
+]
+
+[[page.group]]
+title = "Window dragging"
+kind = "fields"
+items = [
+  { path = "input.client_window_drag", label = "Allow applications to start window moves", description = "Honor move requests from applications, such as a drag on an application's own title bar." },
+  { path = "input.window_drag_toggle", label = "Other mouse button during a drag", description = "Choose what changes when you press the other main mouse button during a drag and then drop the window.", value_labels = { "none" = "Do nothing", "floating" = "Toggle floating on drop", "pinned" = "Toggle pinning on drop" } },
+  { path = "input.mod_right_double_click", label = "Mod + right double-click", description = "Choose whether a second Mod + right-click on the same window toggles maximization.", value_labels = { "none" = "Do nothing", "maximize" = "Toggle maximization" } },
+]
+
+[[page.group]]
+title = "Edge scrolling while dragging"
+kind = "fields"
+items = [
+  { path = "input.drag_edge_scroll.enabled", label = "Enable edge scrolling", description = "Scroll the layout when you drag a window near the edge of the viewport." },
+  { path = "input.drag_edge_scroll.trigger_zone", label = "Edge scroll zone", description = "Set the width of the trigger area at each end of the viewport.", unit = "px" },
+  { path = "input.drag_edge_scroll.delay_ms", label = "Edge scroll delay", description = "Set how long the pointer must stay in the edge zone before scrolling starts.", unit = "ms" },
+  { path = "input.drag_edge_scroll.max_speed", label = "Maximum edge scroll speed", description = "Limit the speed reached while dragging in the edge zone.", unit = "px/s" },
+]
+
+[[page.group]]
+title = "Drawing tablet"
+kind = "fields"
+items = [
+  { path = "input.tablet.enabled", label = "Enable drawing tablet", description = "Accept input from the drawing tablet and its pad buttons." },
+  { path = "input.tablet.map_to_output", label = "Tablet display", description = "Limit the tablet to a display by connector or monitor name." },
+  { path = "input.tablet.map_to_focused_output", label = "Map tablet to focused display", description = "Map the tablet area to the display that currently has keyboard focus." },
+  { path = "input.tablet.map_to_focused_window", label = "Map tablet to focused window", description = "Map the tablet area to the currently focused window." },
+  { path = "input.tablet.left_handed", label = "Left-handed tablet orientation", description = "Flip the tablet orientation for left-handed use." },
+  { path = "input.tablet.calibration_matrix", label = "Tablet calibration matrix", description = "Enter the six coefficients of the libinput calibration matrix." },
+]
+
+[[page.group]]
+title = "Touch and clipboard"
+kind = "fields"
+items = [
+  { path = "input.touch.enabled", label = "Enable touchscreen", description = "Accept input from touchscreens." },
+  { path = "input.touch.map_to_output", label = "Touchscreen display", description = "Limit touch input to a display by connector or monitor name." },
+  { path = "input.middle_click_paste", label = "Paste selection with middle click", description = "Expose the primary selection so applications can paste selected text with the middle mouse button." },
+]
+
+[[page.group]]
+title = "Per-device overrides"
+description = "Override defaults for an individual keyboard, mouse, or touchpad."
+kind = "records"
+anchor = "input.device"
+items = [
+  { path = "input.device[].name", label = "Input device name", description = "Enter the exact device name reported by libinput list-devices." },
+  { path = "input.device[].enabled", label = "Enable device", description = "Accept input from this device." },
+  { path = "input.device[].natural_scroll", label = "Natural scrolling", description = "Reverse scrolling on this device, including three-finger gesture directions on touchpads." },
+  { path = "input.device[].left_handed", label = "Left-handed buttons", description = "Swap the primary and secondary buttons." },
+  { path = "input.device[].sensitivity", label = "Pointer speed", description = "Adjust pointer speed from −1 to 1." },
+  { path = "input.device[].accel_profile", label = "Pointer acceleration", description = "Choose a flat or adaptive profile, or enter a custom libinput acceleration curve.", value_labels = { "flat" = "Flat", "adaptive" = "Adaptive" } },
+  { path = "input.device[].tap", label = "Tap to click", description = "Treat a light tap on the touchpad as a click." },
+  { path = "input.device[].tap_and_drag", label = "Tap and drag", description = "After a tap, touch again and move with the finger held down to drag." },
+  { path = "input.device[].drag_lock", label = "Drag lock", description = "Choose whether a tap-and-drag continues after you lift your finger.", value_labels = { "off" = "Off", "timeout" = "Release after a short delay", "sticky" = "Hold until the next tap" } },
+  { path = "input.device[].tap_button_map", label = "Tap button mapping", description = "Assign mouse buttons to one-, two-, and three-finger taps in that order.", value_labels = { "left_right_middle" = "Left, right, middle", "left_middle_right" = "Left, middle, right" } },
+  { path = "input.device[].click_method", label = "Click method", description = "Choose whether a touchpad press uses finger position or the number of fingers to determine the button.", value_labels = { "button_areas" = "Button areas", "clickfinger" = "Finger count" } },
+  { path = "input.device[].scroll_method", label = "Scrolling method", description = "Choose two-finger scrolling, edge scrolling, or no touchpad scrolling.", value_labels = { "two_finger" = "Two-finger scrolling", "edge" = "Edge scrolling", "none" = "No scrolling" } },
+  { path = "input.device[].disable_while_typing", label = "Disable touchpad while typing", description = "Ignore touchpad input while you type." },
+  { path = "input.device[].scroll_button", label = "Scroll button", description = "Choose the mouse button that lets you scroll by moving the pointer.", value_labels = { "MouseLeft" = "Left mouse button", "MouseRight" = "Right mouse button", "MouseMiddle" = "Middle mouse button", "MouseBack" = "Mouse back button", "MouseForward" = "Mouse forward button" } },
+  { path = "input.device[].scroll_button_lock", label = "Lock button scrolling", description = "Toggle button scrolling with each press instead of holding the scroll button down." },
+  { path = "input.device[].layout", label = "Keyboard layout", description = "Enter one or more XKB layout codes separated by commas. Leave empty to use the system keymap." },
+  { path = "input.device[].variant", label = "Keyboard layout variant", description = "Enter one XKB variant per layout in the same order, separated by commas." },
+  { path = "input.device[].model", label = "Keyboard model", description = "Enter the XKB model code for the keyboard." },
+  { path = "input.device[].options", label = "Keyboard options", description = "Enter XKB options such as caps:escape or compose:ralt." },
+  { path = "input.device[].repeat_delay", label = "Key repeat delay", description = "Set how long a key must be held before it starts repeating.", unit = "ms" },
+  { path = "input.device[].repeat_rate", label = "Key repeat rate", description = "Set how many times a held key repeats per second. Use 0 to disable repeat." },
+]
+
+[[page]]
+id = "layout"
+title = "Layout"
+icon = "view-grid-symbolic"
+
+[[page.group]]
+title = "Window arrangement"
+kind = "fields"
+items = [
+  { path = "layout.mode", label = "Layout mode", description = "Choose how new workspaces arrange their windows.", value_labels = { "scrolling" = "Scrolling", "dwindle" = "Dwindle", "master" = "Master", "stacking" = "Stacking" } },
+  { path = "layout.gap", label = "Gap between windows", description = "Set the gap between windows in logical pixels.", unit = "px" },
+  { path = "layout.extent_presets", label = "Window size presets", description = "Enter the fractions used when cycling the window size along either layout axis. Fractions above 1 apply only to scrolling columns." },
+  { path = "layout.client_maximize", label = "Application maximize behavior", description = "Choose how a tiled or stacking-layout window maximizes when its application requests it.", value_labels = { "column" = "Maximize within the layout", "edges" = "Maximize to edges" } },
+  { path = "layout.new_exits_fullscreen", label = "New windows that exit fullscreen", description = "Choose which kinds of new windows make an existing fullscreen window on the workspace leave fullscreen.", value_labels = { "tiled" = "Tiled windows", "floating" = "Floating windows", "pinned" = "Pinned windows", "all" = "All windows" } },
+]
+
+[[page.group]]
+title = "Scrolling layout"
+kind = "fields"
+items = [
+  { path = "layout.scrolling.default_extent_fraction", label = "Initial scrolling column size", description = "Set the initial column size as a fraction of the viewport along the scrolling axis." },
+  { path = "layout.scrolling.center_focused", label = "Center focused column", description = "Choose when the layout moves the focused column to the center of the viewport.", value_labels = { "never" = "Never", "always" = "Always", "on_overflow" = "Only when the strip overflows" } },
+  { path = "layout.scrolling.center_underfull_strip", label = "Center columns when space remains", description = "Center the whole group of columns when it takes up less space than the viewport." },
+  { path = "layout.scrolling.center_on_overview_select", label = "Center column selected in overview", description = "Center the selected column in the viewport when you close the overview." },
+]
+
+[[page.group]]
+title = "Master layout"
+kind = "fields"
+items = [
+  { path = "layout.master.position", label = "Main area position", description = "Place the main area on the left, on the right, or in the center between two stacks.", value_labels = { "left" = "Left", "right" = "Right", "center" = "Center" } },
+  { path = "layout.master.default_width_fraction", label = "Initial main area width", description = "Set the initial width of the main area as a fraction of the available space." },
+  { path = "layout.master.new_becomes_master", label = "Open new windows in the main area", description = "Give the main slot to each new window as it opens." },
+  { path = "layout.master.new_on_top", label = "Add new windows to top of stack", description = "Place new stack windows at the top. Turn off to add them at the bottom." },
+]
+
+[[page.group]]
+title = "Tile splitting and edge snapping"
+kind = "fields"
+items = [
+  { path = "layout.dwindle.preserve_split", label = "Keep split directions", description = "Keep each split direction fixed in the Dwindle layout as tiles change size." },
+  { path = "layout.dwindle.new_toward_cursor", label = "Split toward the pointer", description = "In the Dwindle layout, open new windows on the half of the focused tile closest to the pointer." },
+  { path = "layout.stacking.drop_zones", label = "Snap to edges and corners", description = "In the Stacking layout, preview and snap a window to a half or quarter of the screen when dragged to an edge or corner." },
+]
+
+[[page.group]]
+title = "Reserved screen edges"
+description = "Add space inside areas reserved by panels, or extend tiles beyond those areas."
+kind = "fields"
+items = [
+  { path = "layout.struts.top", label = "Top edge space", description = "Adjust the tiled area at the top edge in logical pixels. Negative values extend it outward.", unit = "px" },
+  { path = "layout.struts.bottom", label = "Bottom edge space", description = "Adjust the tiled area at the bottom edge in logical pixels. Negative values extend it outward.", unit = "px" },
+  { path = "layout.struts.left", label = "Left edge space", description = "Adjust the tiled area at the left edge in logical pixels. Negative values extend it outward.", unit = "px" },
+  { path = "layout.struts.right", label = "Right edge space", description = "Adjust the tiled area at the right edge in logical pixels. Negative values extend it outward.", unit = "px" },
+]
+
+[[page.group]]
+title = "Tab groups"
+kind = "fields"
+items = [
+  { path = "layout.tabs.default_display", label = "Default group display", description = "Choose whether new scrolling columns and main areas show windows together or start as tab groups.", value_labels = { "normal" = "Stacked rows", "tabbed" = "Tabs" } },
+  { path = "layout.tabs.new_tab_position", label = "New tab position", description = "Insert a window joining a tab group after the active tab or at the end.", value_labels = { "end" = "At the end", "after_active" = "After the active tab" } },
+  { path = "layout.tabs.wrap_focus", label = "Wrap tab navigation", description = "Continue from the opposite end when a next or previous tab action reaches the end of a group." },
+  { path = "layout.tabs.scroll_switches_tabs", label = "Switch tabs with the mouse wheel", description = "Switch tabs when you scroll over the tab bar." },
+  { path = "layout.tabs.middle_click_closes", label = "Close tabs with middle click", description = "Close a tab by middle-clicking it in the tab bar." },
+]
+
+[[page]]
+id = "workspaces"
+title = "Workspaces"
+icon = "view-paged-symbolic"
+
+[[page.group]]
+title = "Workspace navigation"
+kind = "fields"
+items = [
+  { path = "workspaces.back_and_forth", label = "Return to the previous workspace", description = "Select the active workspace again to return to the previously active workspace on that display." },
+  { path = "workspaces.empty_above", label = "Keep an empty workspace at the start", description = "Keep an empty workspace before the occupied workspaces on displays with dynamic workspaces." },
+]
+
+[[page.group]]
+title = "Workspace rules"
+description = "Select a workspace and override its layout settings."
+kind = "records"
+anchor = "workspace"
+items = [
+  { path = "workspace[].name", label = "Workspace name", description = "Match this exact name and create the named workspace on matching displays that use dynamic workspaces." },
+  { path = "workspace[].index", label = "Workspace position", description = "Match a workspace by its current position, starting at 1." },
+  { path = "workspace[].output", label = "Workspace display", description = "Limit this rule to a connector or monitor name." },
+  { path = "workspace[].layout.mode", label = "Layout mode", description = "Choose the layout for the matching workspace.", value_labels = { "scrolling" = "Scrolling", "dwindle" = "Dwindle", "master" = "Master", "stacking" = "Stacking" } },
+  { path = "workspace[].layout.gap", label = "Gap between windows", description = "Set the gap between windows in logical pixels.", unit = "px" },
+  { path = "workspace[].layout.extent_presets", label = "Window size presets", description = "Enter the fractions used when cycling the window size along either layout axis. Fractions above 1 apply only to scrolling columns." },
+  { path = "workspace[].layout.client_maximize", label = "Application maximize behavior", description = "Choose how a tiled or stacking-layout window maximizes when its application requests it.", value_labels = { "column" = "Maximize within the layout", "edges" = "Maximize to edges" } },
+  { path = "workspace[].layout.new_exits_fullscreen", label = "New windows that exit fullscreen", description = "Choose which kinds of new windows make an existing fullscreen window on the workspace leave fullscreen.", value_labels = { "tiled" = "Tiled windows", "floating" = "Floating windows", "pinned" = "Pinned windows", "all" = "All windows" } },
+  { path = "workspace[].layout.scrolling.default_extent_fraction", label = "Initial scrolling column size", description = "Set the initial column size as a fraction of the viewport along the scrolling axis." },
+  { path = "workspace[].layout.scrolling.center_focused", label = "Center focused column", description = "Choose when the layout moves the focused column to the center of the viewport.", value_labels = { "never" = "Never", "always" = "Always", "on_overflow" = "Only when the strip overflows" } },
+  { path = "workspace[].layout.scrolling.center_underfull_strip", label = "Center columns when space remains", description = "Center the whole group of columns when it takes up less space than the viewport." },
+  { path = "workspace[].layout.scrolling.center_on_overview_select", label = "Center column selected in overview", description = "Center the selected column in the viewport when you close the overview." },
+  { path = "workspace[].layout.master.position", label = "Main area position", description = "Place the main area on the left, on the right, or in the center between two stacks.", value_labels = { "left" = "Left", "right" = "Right", "center" = "Center" } },
+  { path = "workspace[].layout.master.default_width_fraction", label = "Initial main area width", description = "Set the initial width of the main area as a fraction of the available space." },
+  { path = "workspace[].layout.master.new_becomes_master", label = "Open new windows in the main area", description = "Give the main slot to each new window as it opens." },
+  { path = "workspace[].layout.master.new_on_top", label = "Add new windows to top of stack", description = "Place new stack windows at the top. Turn off to add them at the bottom." },
+  { path = "workspace[].layout.dwindle.preserve_split", label = "Keep split directions", description = "Keep each split direction fixed in the Dwindle layout as tiles change size." },
+  { path = "workspace[].layout.dwindle.new_toward_cursor", label = "Split toward the pointer", description = "In the Dwindle layout, open new windows on the half of the focused tile closest to the pointer." },
+  { path = "workspace[].layout.stacking.drop_zones", label = "Snap to edges and corners", description = "In the Stacking layout, preview and snap a window to a half or quarter of the screen when dragged to an edge or corner." },
+  { path = "workspace[].layout.struts.top", label = "Top edge space", description = "Adjust the tiled area at the top edge in logical pixels. Negative values extend it outward.", unit = "px" },
+  { path = "workspace[].layout.struts.bottom", label = "Bottom edge space", description = "Adjust the tiled area at the bottom edge in logical pixels. Negative values extend it outward.", unit = "px" },
+  { path = "workspace[].layout.struts.left", label = "Left edge space", description = "Adjust the tiled area at the left edge in logical pixels. Negative values extend it outward.", unit = "px" },
+  { path = "workspace[].layout.struts.right", label = "Right edge space", description = "Adjust the tiled area at the right edge in logical pixels. Negative values extend it outward.", unit = "px" },
+  { path = "workspace[].layout.tabs.default_display", label = "Default group display", description = "Choose whether new scrolling columns and main areas show windows together or start as tab groups.", value_labels = { "normal" = "Stacked rows", "tabbed" = "Tabs" } },
+  { path = "workspace[].layout.tabs.new_tab_position", label = "New tab position", description = "Insert a window joining a tab group after the active tab or at the end.", value_labels = { "end" = "At the end", "after_active" = "After the active tab" } },
+  { path = "workspace[].layout.tabs.wrap_focus", label = "Wrap tab navigation", description = "Continue from the opposite end when a next or previous tab action reaches the end of a group." },
+  { path = "workspace[].layout.tabs.scroll_switches_tabs", label = "Switch tabs with the mouse wheel", description = "Switch tabs when you scroll over the tab bar." },
+  { path = "workspace[].layout.tabs.middle_click_closes", label = "Close tabs with middle click", description = "Close a tab by middle-clicking it in the tab bar." },
+]
+
+[[page]]
+id = "appearance"
+title = "Appearance"
+icon = "preferences-desktop-wallpaper-symbolic"
+
+[[page.group]]
+title = "Window decorations"
+kind = "fields"
+items = [
+  { path = "appearance.prefer_no_csd", label = "Prefer compositor decorations", description = "Ask applications to let Umbriel draw window decorations. Its title bars have a separate setting." },
+  { path = "appearance.border_width", label = "Inner border width", description = "Set the width of the inner window border in logical pixels.", unit = "px" },
+  { path = "appearance.outer_border_width", label = "Outer border width", description = "Set the width of the outer window border in logical pixels.", unit = "px" },
+  { path = "appearance.corner_radius", label = "Window corner radius", description = "Round the corners of the decorated window. Use 0 for square corners.", unit = "px" },
+  { path = "appearance.drag_opacity", label = "Opacity while dragging", description = "Set how opaque a window looks while you drag it." },
+  { path = "appearance.opaque_fullscreen", label = "Keep fullscreen windows opaque", description = "Draw fullscreen windows over the backdrop and ignore opacity overrides from window rules." },
+]
+
+[[page.group]]
+title = "Background blur"
+kind = "fields"
+items = [
+  { path = "appearance.blur.enabled", label = "Enable background blur", description = "Allow blur for windows, layer surfaces, and other elements that request it." },
+  { path = "appearance.blur.optimized", label = "Cache background blur", description = "Reuse one cached background blur across surfaces on the same display." },
+  { path = "appearance.blur.radius", label = "Blur radius", description = "Set how far the blur samples around each point." },
+  { path = "appearance.blur.passes", label = "Blur passes", description = "Set how many passes the blur renderer uses." },
+  { path = "appearance.blur.noise", label = "Blur noise", description = "Set how much noise is added to the blurred image." },
+  { path = "appearance.blur.brightness", label = "Blur brightness", description = "Multiply the brightness of the blurred background by this value." },
+  { path = "appearance.blur.contrast", label = "Blur contrast", description = "Multiply the contrast of the blurred background by this value." },
+  { path = "appearance.blur.saturation", label = "Blur saturation", description = "Multiply the color saturation of the blurred background by this value." },
+]
+
+[[page.group]]
+title = "Window shadows"
+kind = "fields"
+items = [
+  { path = "appearance.shadow.enabled", label = "Show window shadows", description = "Draw shadows behind tiled and floating windows." },
+  { path = "appearance.shadow.softness", label = "Shadow softness", description = "Set how softly the edges of window shadows are blurred." },
+  { path = "appearance.shadow.offset_x", label = "Horizontal shadow offset", description = "Move the shadow horizontally relative to its window.", unit = "px" },
+  { path = "appearance.shadow.offset_y", label = "Vertical shadow offset", description = "Move the shadow vertically relative to its window.", unit = "px" },
+]
+
+[[page.group]]
+title = "Title bars"
+kind = "fields"
+items = [
+  { path = "appearance.title_bar.mode", label = "Title bar mode", description = "Choose when Umbriel draws its own title bar.", value_labels = { "forced" = "Always show", "off" = "Off", "on" = "Show unless the application opts out", "negotiated" = "Only on application request" } },
+  { path = "appearance.title_bar.height", label = "Title bar height", description = "Set the title bar height in logical pixels.", unit = "px" },
+  { path = "appearance.title_bar.font", label = "Title font", description = "Enter a Pango font description, such as Sans 10." },
+  { path = "appearance.title_bar.title_align", label = "Title alignment", description = "Align the title text within the title bar.", value_labels = { "left" = "Left", "center" = "Center", "right" = "Right" } },
+]
+
+[[page.group]]
+title = "Title bar buttons"
+kind = "fields"
+items = [
+  { path = "appearance.title_bar.buttons", label = "Title bar buttons", description = "Choose and order the buttons from the title toward the outer edge. An empty list hides all buttons.", value_labels = { "minimize" = "Minimize", "maximize" = "Maximize", "close" = "Close" } },
+  { path = "appearance.title_bar.button_position", label = "Button side", description = "Place the buttons on the left or right of the title bar.", value_labels = { "left" = "Left", "right" = "Right" } },
+  { path = "appearance.title_bar.button_background", label = "Show button backgrounds", description = "Draw a colored background behind each button symbol." },
+  { path = "appearance.title_bar.button_size", label = "Button size", description = "Set the button size in logical pixels. Use −1 to derive it from the bar height.", unit = "px" },
+  { path = "appearance.title_bar.button_gap", label = "Gap between buttons", description = "Set the space between neighboring title bar buttons.", unit = "px" },
+  { path = "appearance.title_bar.button_padding", label = "Button edge padding", description = "Set the gap to the bar's edge. Use −1 to match the space above the buttons.", unit = "px" },
+  { path = "appearance.title_bar.button_corner_radius", label = "Button corner radius", description = "Round each button's corners. Use −1 to match the window corner radius.", unit = "px" },
+  { path = "appearance.title_bar.button_glyph", label = "Show button symbols", description = "Choose when to draw the minimize, maximize, and close symbols.", value_labels = { "always" = "Always", "hover" = "While hovered or pressed", "never" = "Never" } },
+  { path = "appearance.title_bar.button_glyph_size", label = "Button symbol size", description = "Set the symbol size. Use −1 for half the button size.", unit = "px" },
+  { path = "appearance.title_bar.button_glyph_stroke", label = "Button symbol line width", description = "Set the width of each symbol's strokes. Use −1 for one twelfth of the button size.", unit = "px" },
+]
+
+[[page.group]]
+title = "Tab bar"
+kind = "fields"
+items = [
+  { path = "appearance.tab_bar.visible", label = "Show tab bars", description = "Show tab bars for groups that have no individual visibility override." },
+  { path = "appearance.tab_bar.hide_when_single", label = "Hide bar for a single tab", description = "Hide the bar and reclaim its space when a tab group contains only one window." },
+  { path = "appearance.tab_bar.style", label = "Tab bar style", description = "Show titles in tab slots or draw the slots as plain indicators.", value_labels = { "titles" = "Show titles", "indicator" = "Indicators only" } },
+  { path = "appearance.tab_bar.position", label = "Tab bar edge", description = "Place the bar on an edge of the tab group. Side bars list the tabs vertically.", value_labels = { "top" = "Top", "bottom" = "Bottom", "left" = "Left", "right" = "Right" } },
+  { path = "appearance.tab_bar.height", label = "Tab bar thickness", description = "Set the height of a horizontal bar or the width of a vertical bar.", unit = "px" },
+  { path = "appearance.tab_bar.gap", label = "Gap between bar and window", description = "Set the space between a tab bar and its window. Use −1 to match the layout gap.", unit = "px" },
+  { path = "appearance.tab_bar.max_tabs", label = "Maximum visible tabs", description = "Limit the number of tab slots the bar shows before overflow. Use 0 to show all tabs." },
+  { path = "appearance.tab_bar.overflow", label = "Tab overflow behavior", description = "Scroll the visible range or shrink tab slots to fit when there are more tabs than the limit.", value_labels = { "scroll" = "Scroll tabs", "shrink" = "Shrink tabs to fit" } },
+  { path = "appearance.tab_bar.tab_gap", label = "Gap between tabs", description = "Set the space between neighboring tabs in the bar.", unit = "px" },
+  { path = "appearance.tab_bar.corner_radius", label = "Tab corner radius", description = "Round the corners of individual tabs. Use −1 to match the window corner radius.", unit = "px" },
+  { path = "appearance.tab_bar.padding", label = "Tab title padding", description = "Set the space between a tab title and either end of its slot.", unit = "px" },
+  { path = "appearance.tab_bar.font", label = "Tab title font", description = "Enter a Pango font description, such as Sans 10." },
+  { path = "appearance.tab_bar.title_align", label = "Tab title alignment", description = "Align the title text within each tab.", value_labels = { "left" = "Left", "center" = "Center", "right" = "Right" } },
+  { path = "appearance.tab_bar.title_format", label = "Tab title format", description = "Use {title}, {app_id}, and {index} to insert the window title, application ID, and tab number starting at 1." },
+]
+
+[[page]]
+id = "colors"
+title = "Colors"
+icon = "applications-graphics-symbolic"
+
+[[page.group]]
+title = "Interface palette"
+kind = "fields"
+items = [
+  { path = "colors.background", label = "Panel and banner background", description = "Choose the background color of Umbriel's panels and banners." },
+  { path = "colors.text_primary", label = "Primary text", description = "Choose the color of primary interface text." },
+  { path = "colors.text_muted", label = "Secondary text", description = "Choose the color of secondary help and status text." },
+  { path = "colors.accent_primary", label = "Primary accent", description = "Choose the accent color for titles, shortcut combinations, and primary emphasis." },
+  { path = "colors.accent_secondary", label = "Secondary accent", description = "Choose the accent color for group headings and secondary emphasis." },
+  { path = "colors.warning", label = "Warning color", description = "Choose the color of warning text and borders." },
+  { path = "colors.error", label = "Error color", description = "Choose the color of error text and confirmation borders." },
+]
+
+[[page.group]]
+title = "Window colors"
+kind = "fields"
+items = [
+  { path = "colors.border.focused", label = "Focused inner border", description = "Choose the inner border color of the focused window." },
+  { path = "colors.border.unfocused", label = "Unfocused inner border", description = "Choose the inner border color of windows without focus." },
+  { path = "colors.border.outer", label = "Outer window border", description = "Choose the color of the outer window border." },
+  { path = "colors.shadow", label = "Window shadow", description = "Choose the color of window shadows." },
+  { path = "colors.insert_hint", label = "Drop target preview", description = "Choose the color that marks a drop target while dragging a window." },
+  { path = "colors.backdrop", label = "Fullscreen backdrop", description = "Choose the background behind fullscreen windows. Its RGB color is also used for the emergency lock screen." },
+]
+
+[[page.group]]
+title = "Overview colors"
+kind = "fields"
+items = [
+  { path = "colors.overview.background_tint", label = "Desktop tint", description = "Choose the tint over the desktop behind the overview." },
+  { path = "colors.overview.workspace_background", label = "Workspace preview background", description = "Choose the background behind each workspace preview." },
+  { path = "colors.overview.badge", label = "Shortcut badge", description = "Choose the color of the shortcut badges on overview windows." },
+]
+
+[[page.group]]
+title = "Tab bar colors"
+kind = "fields"
+items = [
+  { path = "colors.tab_bar.background", label = "Inactive tab background", description = "Choose the background color for tabs that are neither active nor requesting attention." },
+  { path = "colors.tab_bar.text", label = "Inactive tab text", description = "Choose the text color for tabs that are neither active nor requesting attention." },
+  { path = "colors.tab_bar.active", label = "Active tab background", description = "Choose the background color of the active tab in the focused column." },
+  { path = "colors.tab_bar.active_text", label = "Active tab text", description = "Choose the text color of the active tab in the focused column." },
+  { path = "colors.tab_bar.active_unfocused", label = "Active tab background without focus", description = "Choose the background color of the active tab in a column without focus." },
+  { path = "colors.tab_bar.active_unfocused_text", label = "Active tab text without focus", description = "Choose the text color of the active tab in a column without focus." },
+  { path = "colors.tab_bar.urgent", label = "Attention tab background", description = "Choose the background color of a hidden tab requesting attention." },
+  { path = "colors.tab_bar.urgent_text", label = "Attention tab text", description = "Choose the text color of a hidden tab requesting attention." },
+]
+
+[[page.group]]
+title = "Title bar colors"
+kind = "fields"
+items = [
+  { path = "colors.title_bar.background", label = "Focused title bar background", description = "Choose the title bar background color of the focused window." },
+  { path = "colors.title_bar.background_unfocused", label = "Unfocused title bar background", description = "Choose the title bar background color of windows without focus." },
+  { path = "colors.title_bar.text", label = "Focused title text", description = "Choose the title text color of the focused window." },
+  { path = "colors.title_bar.text_unfocused", label = "Unfocused title text", description = "Choose the title text color of windows without focus." },
+]
+
+[[page.group]]
+title = "Title bar button colors"
+kind = "fields"
+items = [
+  { path = "colors.title_bar.minimize", label = "Minimize button background", description = "Choose the background color of the minimize button." },
+  { path = "colors.title_bar.minimize_glyph", label = "Minimize symbol", description = "Choose the symbol color of the minimize button at rest." },
+  { path = "colors.title_bar.minimize_glyph_hover", label = "Minimize symbol on hover", description = "Choose the symbol color when the minimize button is hovered or pressed." },
+  { path = "colors.title_bar.maximize", label = "Maximize button background", description = "Choose the background color of the maximize button." },
+  { path = "colors.title_bar.maximize_glyph", label = "Maximize symbol", description = "Choose the symbol color of the maximize button at rest." },
+  { path = "colors.title_bar.maximize_glyph_hover", label = "Maximize symbol on hover", description = "Choose the symbol color when the maximize button is hovered or pressed." },
+  { path = "colors.title_bar.close", label = "Close button background", description = "Choose the background color of the close button." },
+  { path = "colors.title_bar.close_glyph", label = "Close symbol", description = "Choose the symbol color of the close button at rest." },
+  { path = "colors.title_bar.close_glyph_hover", label = "Close symbol on hover", description = "Choose the symbol color when the close button is hovered or pressed." },
+]
+
+[[page]]
+id = "effects"
+title = "Effects"
+icon = "applications-multimedia-symbolic"
+
+[[page.group]]
+title = "Default effects"
+kind = "fields"
+items = [
+  { path = "effects.window", label = "Window effect", description = "Choose the window preset or pool applied to windows by default." },
+  { path = "effects.border", label = "Border effect", description = "Choose the border preset or pool used for focused windows and for eligible windows without focus." },
+  { path = "effects.border_unfocused", label = "Apply border effects without focus", description = "Use the border effect on unfocused windows that are decorated, non-urgent, and outside fullscreen mode." },
+  { path = "effects.screen", label = "Screen effect", description = "Choose the screen preset or pool applied to displays by default." },
+  { path = "effects.screen_cast", label = "Screen sharing effect", description = "Choose the screen preset or pool that replaces the normal screen effect on a display during whole-display capture." },
+  { path = "effects.cursor", label = "Pointer effect", description = "Choose the cursor preset or pool shared across displays." },
+  { path = "effects.in_capture", label = "Include effects in captures", description = "Include window, screen, and pointer effects in supported captures. Border effects always appear." },
+  { path = "effects.max_fps", label = "Effect frame rate limit", description = "Limit frames drawn solely to animate an effect. Use 0 to follow the display refresh rate.", unit = "fps" },
+]
+
+[[page.group]]
+title = "Effect presets"
+description = "Define a named shader effect and configure the options for its type."
+kind = "instances"
+anchor = "effects.preset.<name>"
+items = [
+  { path = "effects.preset.<name>.kind", label = "Effect type", description = "Choose what the shader draws the effect on.", value_labels = { "animation" = "Animation", "border" = "Border", "window" = "Window", "screen" = "Screen", "cursor" = "Pointer" } },
+  { path = "effects.preset.<name>.shader", label = "GLSL shader file", description = "Enter the path to the GLSL source file. The preset does nothing without a shader." },
+  { path = "effects.preset.<name>.palette", label = "Use interface palette", description = "Make the configured accent, warning, and error colors available to the shader." },
+  { path = "effects.preset.<name>.animated", label = "Animate border effect", description = "Advance the animation clock for this border effect. Turning this off freezes the clock at zero." },
+  { path = "effects.preset.<name>.speed", label = "Border animation speed", description = "Set a multiplier for the shader's animation clock. Use 0 to freeze it." },
+  { path = "effects.preset.<name>.padding", label = "Border effect padding", description = "Add transparent space around the border where the shader can draw.", unit = "px" },
+  { path = "effects.preset.<name>.overlay", label = "Window effect overlay", description = "Choose a window preset to draw while this border effect is active." },
+  { path = "effects.preset.<name>.light.spread", label = "Border glow spread", description = "Set how far the light from the border extends.", unit = "px" },
+  { path = "effects.preset.<name>.light.intensity", label = "Border glow intensity", description = "Adjust how much the border glow is amplified." },
+  { path = "effects.preset.<name>.light.threshold", label = "Border glow threshold", description = "Set the brightness a border pixel must reach before it emits light." },
+  { path = "effects.preset.<name>.radius", label = "Pointer effect radius", description = "Limit drawing to this distance around the pointer or its retained movement path. Use 0 to cover the display.", unit = "px" },
+]
+
+[[page.group]]
+title = "Effect pools"
+description = "Group presets of the same type so the effect can alternate between them."
+kind = "instances"
+anchor = "effects.pool.<name>"
+items = [
+  { path = "effects.pool.<name>.kind", label = "Effect type", description = "Choose the effect type shared by all presets in this pool.", value_labels = { "border" = "Border", "window" = "Window", "screen" = "Screen", "cursor" = "Pointer" } },
+  { path = "effects.pool.<name>.choose", label = "Presets in pool", description = "Enter the names of distinct presets of this type in the order they should be considered." },
+  { path = "effects.pool.<name>.selection", label = "Preset selection", description = "Choose whether to favor the least-used preset, cycle through the list, or pick randomly.", value_labels = { "unused_first" = "Least used first", "round_robin" = "Cycle in order", "random" = "Random" } },
+]
+
+[[page]]
+id = "animation"
+title = "Animations"
+icon = "media-playback-start-symbolic"
+
+[[page.group]]
+title = "Animation defaults"
+kind = "fields"
+items = [
+  { path = "animation.enabled", label = "Enable animations", description = "Turn transitions on or off across Umbriel." },
+  { path = "animation.duration_ms", label = "Default animation duration", description = "Set the shared duration for transitions that use a non-spring curve and take their timing from this setting.", unit = "ms" },
+  { path = "animation.curve", label = "Default animation curve", description = "Choose the shared easing curve by name or enter Bézier or spring parameters." },
+]
+
+[[page.group]]
+title = "Window opening"
+description = "Animate windows as they appear."
+kind = "fields"
+items = [
+  { path = "animation.windows_in.enabled", label = "Enable transition" },
+  { path = "animation.windows_in.style", label = "Opening animation style", description = "Choose the built-in transition used when a window opens.", value_labels = { "popin" = "Grow and fade in", "zoom" = "Zoom", "slide" = "Slide", "fade" = "Fade", "none" = "No animation" } },
+  { path = "animation.windows_in.scale", label = "Opening scale", description = "Set the size fraction from which a window grows as it fades in." },
+  { path = "animation.windows_in.effect", label = "Animation preset", description = "Choose an animation effect preset for this transition." },
+  { path = "animation.windows_in.duration_ms", label = "Duration", description = "Set the duration for a non-spring easing curve. Spring curves determine their own duration.", unit = "ms" },
+  { path = "animation.windows_in.curve", label = "Easing curve", description = "Choose a named easing curve or enter Bézier or spring parameters." },
+]
+
+[[page.group]]
+title = "Window closing"
+description = "Animate windows as they disappear."
+kind = "fields"
+items = [
+  { path = "animation.windows_out.enabled", label = "Enable transition" },
+  { path = "animation.windows_out.style", label = "Closing animation style", description = "Choose the built-in transition used when a window closes.", value_labels = { "fade" = "Fade", "slide" = "Slide", "popin" = "Shrink and fade out", "zoom" = "Zoom" } },
+  { path = "animation.windows_out.scale", label = "Closing scale", description = "Set the size fraction to which a window shrinks as it fades out." },
+  { path = "animation.windows_out.effect", label = "Animation preset", description = "Choose an animation effect preset for this transition." },
+  { path = "animation.windows_out.duration_ms", label = "Duration", description = "Set the duration for a non-spring easing curve. Spring curves determine their own duration.", unit = "ms" },
+  { path = "animation.windows_out.curve", label = "Easing curve", description = "Choose a named easing curve or enter Bézier or spring parameters." },
+]
+
+[[page.group]]
+title = "Window movement"
+description = "Animate position changes during moves, layout changes, maximization, and restoration."
+kind = "fields"
+items = [
+  { path = "animation.windows_move.enabled", label = "Enable transition" },
+  { path = "animation.windows_move.effect", label = "Animation preset", description = "Choose an animation effect preset for this transition." },
+  { path = "animation.windows_move.duration_ms", label = "Duration", description = "Set the duration for a non-spring easing curve. Spring curves determine their own duration.", unit = "ms" },
+  { path = "animation.windows_move.curve", label = "Easing curve", description = "Choose a named easing curve or enter Bézier or spring parameters." },
+]
+
+[[page.group]]
+title = "Window resizing"
+description = "Animate size changes during layout changes, maximization, and restoration."
+kind = "fields"
+items = [
+  { path = "animation.windows_resize.enabled", label = "Enable transition" },
+  { path = "animation.windows_resize.duration_ms", label = "Duration", description = "Set the duration for a non-spring easing curve. Spring curves determine their own duration.", unit = "ms" },
+  { path = "animation.windows_resize.curve", label = "Easing curve", description = "Choose a named easing curve or enter Bézier or spring parameters." },
+]
+
+[[page.group]]
+title = "Window opacity transitions"
+description = "Fade between the opacity and blur settings selected by window rules when focus changes."
+kind = "fields"
+items = [
+  { path = "animation.windows_opacity.enabled", label = "Enable transition" },
+  { path = "animation.windows_opacity.duration_ms", label = "Duration", description = "Set the duration for a non-spring easing curve. Spring curves determine their own duration.", unit = "ms" },
+  { path = "animation.windows_opacity.curve", label = "Easing curve", description = "Choose a named easing curve or enter Bézier or spring parameters." },
+]
+
+[[page.group]]
+title = "Border color transitions"
+description = "Animate border color changes when focus moves between windows."
+kind = "fields"
+items = [
+  { path = "animation.border.enabled", label = "Enable transition" },
+  { path = "animation.border.effect", label = "Animation preset", description = "Choose an animation effect preset for this transition." },
+  { path = "animation.border.duration_ms", label = "Duration", description = "Set the duration for a non-spring easing curve. Spring curves determine their own duration.", unit = "ms" },
+  { path = "animation.border.curve", label = "Easing curve", description = "Choose a named easing curve or enter Bézier or spring parameters." },
+]
+
+[[page.group]]
+title = "Unfocused window dimming"
+description = "Apply an additional opacity transition when a window loses focus."
+kind = "fields"
+items = [
+  { path = "animation.dim_unfocused.enabled", label = "Enable transition" },
+  { path = "animation.dim_unfocused.dim", label = "Unfocused window dimming amount", description = "Set how much additional opacity is removed when a window loses focus." },
+  { path = "animation.dim_unfocused.effect", label = "Animation preset", description = "Choose an animation effect preset for this transition." },
+  { path = "animation.dim_unfocused.duration_ms", label = "Duration", description = "Set the duration for a non-spring easing curve. Spring curves determine their own duration.", unit = "ms" },
+  { path = "animation.dim_unfocused.curve", label = "Easing curve", description = "Choose a named easing curve or enter Bézier or spring parameters." },
+]
+
+[[page.group]]
+title = "Modal dialog dimming"
+description = "Fade the shade over a window when an attached modal dialog opens or closes."
+kind = "fields"
+items = [
+  { path = "animation.dialogs.enabled", label = "Enable transition" },
+  { path = "animation.dialogs.dim", label = "Parent window dimming", description = "Set how dark the parent window becomes while a modal dialog is attached." },
+  { path = "animation.dialogs.duration_ms", label = "Duration", description = "Set the duration for a non-spring easing curve. Spring curves determine their own duration.", unit = "ms" },
+  { path = "animation.dialogs.curve", label = "Easing curve", description = "Choose a named easing curve or enter Bézier or spring parameters." },
+]
+
+[[page.group]]
+title = "Workspace switching"
+description = "Animate the switch or swipe between workspaces."
+kind = "fields"
+items = [
+  { path = "animation.workspaces.enabled", label = "Enable transition" },
+  { path = "animation.workspaces.style", label = "Workspace transition style", description = "Slide workspaces across the display or use a shader to reveal the next workspace in place.", value_labels = { "slide" = "Slide", "reveal" = "Reveal" } },
+  { path = "animation.workspaces.effect", label = "Workspace animation preset", description = "Choose an animation preset. The Reveal style requires a preset with a usable shader." },
+  { path = "animation.workspaces.duration_ms", label = "Duration", description = "Set the duration for a non-spring easing curve. Spring curves determine their own duration.", unit = "ms" },
+  { path = "animation.workspaces.curve", label = "Easing curve", description = "Choose a named easing curve or enter Bézier or spring parameters." },
+]
+
+[[page.group]]
+title = "Overview transitions"
+description = "Animate opening and closing the overview and moving through its workspaces."
+kind = "fields"
+items = [
+  { path = "animation.overview.enabled", label = "Enable transition" },
+  { path = "animation.overview.workspace_curve", label = "Overview workspace scrolling curve", description = "Choose the curve used when navigating across workspace previews by key, wheel, or touchpad." },
+  { path = "animation.overview.effect", label = "Animation preset", description = "Choose an animation effect preset for this transition." },
+  { path = "animation.overview.duration_ms", label = "Duration", description = "Set the duration for a non-spring easing curve. Spring curves determine their own duration.", unit = "ms" },
+  { path = "animation.overview.curve", label = "Easing curve", description = "Choose a named easing curve or enter Bézier or spring parameters." },
+]
+
+[[page.group]]
+title = "Scratchpad transitions"
+description = "Animate a scratchpad and its backdrop when it is shown or hidden."
+kind = "fields"
+items = [
+  { path = "animation.scratchpad.enabled", label = "Enable transition" },
+  { path = "animation.scratchpad.dim", label = "Scratchpad backdrop dimming", description = "Set the opacity of the black backdrop behind a visible modal scratchpad." },
+  { path = "animation.scratchpad.blur", label = "Blur the scratchpad backdrop", description = "Blur behind a visible modal scratchpad when global background blur is enabled." },
+  { path = "animation.scratchpad.effect", label = "Animation preset", description = "Choose an animation effect preset for this transition." },
+  { path = "animation.scratchpad.duration_ms", label = "Duration", description = "Set the duration for a non-spring easing curve. Spring curves determine their own duration.", unit = "ms" },
+  { path = "animation.scratchpad.curve", label = "Easing curve", description = "Choose a named easing curve or enter Bézier or spring parameters." },
+]
+
+[[page.group]]
+title = "Layer surface transitions"
+description = "Animate layer-shell surfaces such as panels as they appear or disappear."
+kind = "fields"
+items = [
+  { path = "animation.layers.enabled", label = "Enable transition" },
+  { path = "animation.layers.effect", label = "Animation preset", description = "Choose an animation effect preset for this transition." },
+  { path = "animation.layers.duration_ms", label = "Duration", description = "Set the duration for a non-spring easing curve. Spring curves determine their own duration.", unit = "ms" },
+  { path = "animation.layers.curve", label = "Easing curve", description = "Choose a named easing curve or enter Bézier or spring parameters." },
+]
+
+[[page.group]]
+title = "Drag physics"
+kind = "fields"
+items = [
+  { path = "animation.windows_drag.physics", label = "Deform windows while dragging", description = "Make window contents spring and wobble as you drag and release them." },
+  { path = "animation.windows_drag.stiffness", label = "Restoring stiffness", description = "Set how strongly points in the deformed window return to their resting positions." },
+  { path = "animation.windows_drag.damping", label = "Drag damping", description = "Set how quickly the wobble fades after movement." },
+  { path = "animation.windows_drag.coupling", label = "Coupling between points", description = "Set how strongly neighboring points in the window resist moving apart." },
+  { path = "animation.windows_drag.pointer_response", label = "Response to pointer movement", description = "Set how much pointer movement deforms the window. Use 0 to keep the window rigid." },
+  { path = "animation.windows_drag.max_displacement_px", label = "Maximum displacement", description = "Limit how far window content can move from its resting position.", unit = "px" },
+  { path = "animation.windows_drag.settle_after_pause_s", label = "Reset after a rendering pause", description = "Return a deformed window immediately to rest after rendering has paused for this long.", unit = "s" },
+]
+
+[[page.group]]
+title = "Custom Bézier curves"
+description = "Name cubic Bézier curves for use in animation settings."
+kind = "instances"
+anchor = "animation.beziers.<name>"
+items = [
+  { path = "animation.beziers.<name>", label = "Bézier control points", description = "Enter x1, y1, x2, and y2 in that order. Both x coordinates must be between 0 and 1." },
+]
+
+[[page.group]]
+title = "Custom spring curves"
+description = "Name spring curves for use in animation settings. Their parameters determine the duration."
+kind = "instances"
+anchor = "animation.springs.<name>"
+items = [
+  { path = "animation.springs.<name>.damping", label = "Damping ratio", description = "Set how quickly a spring transition settles and whether it overshoots." },
+  { path = "animation.springs.<name>.stiffness", label = "Spring stiffness", description = "Set how strongly the spring pulls the animation toward its target." },
+]
+
+[[page]]
+id = "keybinds"
+title = "Keyboard Shortcuts"
+icon = "input-keyboard-symbolic"
+
+[[page.group]]
+title = "Compositor shortcuts"
+description = "Assign actions to keyboard, mouse, and wheel input."
+kind = "keybinds"
+anchor = "keybinds"
+items = [
+  { path = "keybinds.<name>", label = "Shortcut binding", description = "Use a key, supported button, or wheel combination as the binding name. Enter an action or configure separate press and release behavior." },
+  { path = "keybinds.<name>.action", label = "Press action", description = "Run this action when the shortcut is pressed." },
+  { path = "keybinds.<name>.release", label = "Release action", description = "Run this action once when the shortcut's key or mouse button is released." },
+  { path = "keybinds.<name>.repeat", label = "Repeat while held", description = "Let an eligible keyboard press action repeat at the configured keyboard rate and delay." },
+  { path = "keybinds.<name>.cooldown_ms", label = "Shortcut cooldown", description = "Suppress repeated actions during this interval while still consuming matching input.", unit = "ms" },
+  { path = "keybinds.<name>.allow_when_locked", label = "Allow while locked", description = "Keep this shortcut available while the session is locked." },
+  { path = "keybinds.<name>.allow_when_inhibited", label = "Allow when shortcuts are inhibited", description = "Keep this binding available when the focused application is receiving compositor shortcut keys directly." },
+  { path = "keybinds.<name>.submap", label = "Shortcut layer after action", description = "Enter the layer to activate after the action, or use reset to return to the previous layer." },
+]
+
+[[page.group]]
+title = "Application global shortcuts"
+description = "Override the key combinations for shortcuts registered by a specific application."
+kind = "instances"
+anchor = "global_shortcuts.<name>"
+items = [
+  { path = "global_shortcuts.<name>.<name>", label = "Key combination", description = "For the exact application ID and shortcut ID, enter a combination such as Ctrl+Alt+T. Use an empty value to disable the shortcut." },
+]
+
+[[page]]
+id = "window_rules"
+title = "Window Rules"
+icon = "window-new-symbolic"
+
+[[page.group]]
+title = "Window identity and context"
+description = "Target windows by application, title, or other identifying information."
+kind = "records"
+anchor = "window_rule"
+items = [
+  { path = "window_rule[].match.app_id", label = "Match application ID", description = "Enter one or more regular expressions to match the window's application ID." },
+  { path = "window_rule[].match.title", label = "Match window title", description = "Enter one or more regular expressions to match the window title." },
+  { path = "window_rule[].match.xdg_tag", label = "Match XDG tag", description = "Enter one or more regular expressions to match a tag set by the application on this window." },
+  { path = "window_rule[].match.output", label = "Match display", description = "Enter patterns for the window's display. An opening window uses the display chosen by its placement rules." },
+  { path = "window_rule[].match.layout", label = "Match workspace layout", description = "Select the workspace layout modes to which this rule applies.", value_labels = { "scrolling" = "Scrolling", "dwindle" = "Dwindle", "master" = "Master", "stacking" = "Stacking" } },
+  { path = "window_rule[].match.content_type", label = "Match content type", description = "Match the content type reported by the window.", value_labels = { "none" = "Unspecified content", "photo" = "Photo", "video" = "Video", "game" = "Game" } },
+  { path = "window_rule[].match.is_dialog", label = "Match dialog state", description = "Match whether the application has assigned the window a parent." },
+  { path = "window_rule[].match.at_startup", label = "Match startup period", description = "Match whether the session is within its first 60 seconds." },
+]
+
+[[page.group]]
+title = "Window state conditions"
+kind = "records"
+anchor = "window_rule"
+items = [
+  { path = "window_rule[].match.is_focused", label = "Match focus", description = "Match whether the window currently has focus." },
+  { path = "window_rule[].match.is_floating", label = "Match floating state", description = "Match whether the window is floating." },
+  { path = "window_rule[].match.is_pinned", label = "Match pinned state", description = "Match whether the window is pinned." },
+  { path = "window_rule[].match.is_fullscreen", label = "Match fullscreen state", description = "Match whether the window is fullscreen." },
+  { path = "window_rule[].match.is_maximized", label = "Match maximized state", description = "Match any maximized state, including maximization to the edges." },
+  { path = "window_rule[].match.is_maximized_to_edges", label = "Match maximized-to-edges state", description = "Match whether the window is maximized to the edges of the usable area." },
+  { path = "window_rule[].match.is_scratchpad", label = "Match scratchpad membership", description = "Match whether the window belongs to a scratchpad." },
+  { path = "window_rule[].match.is_alone", label = "Match lone tiled window", description = "Match whether this is the only window in its workspace's tiled layout." },
+  { path = "window_rule[].match.is_only_window", label = "Match sole window on workspace", description = "Match whether this is the only window on its workspace, including floating windows in the count." },
+  { path = "window_rule[].match.is_cast_target", label = "Match window capture target", description = "Match whether this window is the target of a window share or window screenshot." },
+]
+
+[[page.group]]
+title = "Opening destination and state"
+kind = "records"
+anchor = "window_rule"
+items = [
+  { path = "window_rule[].default_output", label = "Open on display", description = "Enter the connector or monitor name where the window should open." },
+  { path = "window_rule[].default_workspace", label = "Open on workspace", description = "Enter the name or one-based position of the workspace where the window should open." },
+  { path = "window_rule[].default_scratchpad", label = "Open in scratchpad", description = "Send matching new windows to the named scratchpad." },
+  { path = "window_rule[].default_floating", label = "Open floating", description = "Choose whether new windows open floating or tiled." },
+  { path = "window_rule[].default_pinned", label = "Open pinned", description = "Open the window pinned above regular windows." },
+  { path = "window_rule[].default_focused", label = "Focus on opening", description = "Override whether the window receives focus when it opens." },
+  { path = "window_rule[].default_fullscreen", label = "Open fullscreen", description = "Put the window in fullscreen mode when it opens." },
+  { path = "window_rule[].default_maximize", label = "Open maximized", description = "Open the window maximized within the layout's gaps." },
+  { path = "window_rule[].default_maximize_to_edges", label = "Open maximized to edges", description = "Open the window maximized across the usable area, ignoring layout reservations, gaps, and borders." },
+  { path = "window_rule[].attach_to_parent", label = "Attach dialog to parent", description = "Override whether a modal dialog can attach to its parent window." },
+]
+
+[[page.group]]
+title = "Floating position and size"
+kind = "records"
+anchor = "window_rule"
+items = [
+  { path = "window_rule[].default_position.anchor", label = "Position anchor", description = "Choose the point in the usable area from which the floating window's position is measured.", value_labels = { "top_left" = "Top left", "top_right" = "Top right", "bottom_left" = "Bottom left", "bottom_right" = "Bottom right", "top" = "Top", "bottom" = "Bottom", "left" = "Left", "right" = "Right", "center" = "Center" } },
+  { path = "window_rule[].default_position.x", label = "Horizontal position offset", description = "Set the horizontal offset from the anchor. For a right anchor, positive values move inward.", unit = "px" },
+  { path = "window_rule[].default_position.y", label = "Vertical position offset", description = "Set the vertical offset from the anchor. For a bottom anchor, positive values move inward.", unit = "px" },
+  { path = "window_rule[].default_floating_size.width", label = "Floating width fraction", description = "Set the initial width as a fraction of the usable width, allowing room for decorations." },
+  { path = "window_rule[].default_floating_size.height", label = "Floating height fraction", description = "Set the initial height as a fraction of the usable height, allowing room for decorations." },
+  { path = "window_rule[].default_floating_size_px.width", label = "Floating width in pixels", description = "Set the initial width in logical pixels. This overrides the fractional width.", unit = "px" },
+  { path = "window_rule[].default_floating_size_px.height", label = "Floating height in pixels", description = "Set the initial height in logical pixels. This overrides the fractional height.", unit = "px" },
+]
+
+[[page.group]]
+title = "Scrolling column placement"
+kind = "records"
+anchor = "window_rule"
+items = [
+  { path = "window_rule[].default_scrolling_column", label = "Scrolling column name", description = "Give windows the same name to open them in one scrolling column on their workspace." },
+  { path = "window_rule[].default_scrolling_column_order", label = "Position within named column", description = "Set the sort order of windows within the named column. Lower values come first." },
+  { path = "window_rule[].default_scrolling_extent", label = "Initial column size fraction", description = "Set the starting size of a new column as a fraction of the viewport along the scrolling axis." },
+  { path = "window_rule[].default_scrolling_extent_px", label = "Initial column size in pixels", description = "Set the starting size of a new column in logical pixels. This overrides the fractional column size.", unit = "px" },
+  { path = "window_rule[].default_column_display", label = "Opening column display", description = "Choose whether the opening window's column stacks its windows or groups them as tabs.", value_labels = { "normal" = "Stacked rows", "tabbed" = "Tabs" } },
+]
+
+[[page.group]]
+title = "Window borders and title bars"
+kind = "records"
+anchor = "window_rule"
+items = [
+  { path = "window_rule[].border_width", label = "Inner border width", description = "Override the inner border width for matching windows.", unit = "px" },
+  { path = "window_rule[].outer_border_width", label = "Outer border width", description = "Override the outer border width for matching windows.", unit = "px" },
+  { path = "window_rule[].border_color_focused", label = "Focused inner border", description = "Override the inner border color while a matching window has focus." },
+  { path = "window_rule[].border_color_unfocused", label = "Unfocused inner border", description = "Override the inner border color while a matching window is unfocused." },
+  { path = "window_rule[].border_color_outer", label = "Outer window border", description = "Override the outer border color for matching windows." },
+  { path = "window_rule[].corner_radius", label = "Window corner radius", description = "Override the radius of the decorated window's corners.", unit = "px" },
+  { path = "window_rule[].shadow", label = "Show window shadows", description = "Override whether matching windows have a shadow." },
+  { path = "window_rule[].title_bar", label = "Title bar mode", description = "Override when Umbriel draws a title bar for matching windows.", value_labels = { "on" = "Show unless the application opts out", "negotiated" = "Only on application request", "forced" = "Always show", "off" = "Off" } },
+  { path = "window_rule[].title_bar_buttons", label = "Title bar buttons", description = "Override the buttons and their order from the title toward the outer edge. An empty list hides all buttons.", value_labels = { "minimize" = "Minimize", "maximize" = "Maximize", "close" = "Close" } },
+]
+
+[[page.group]]
+title = "Window transparency and effects"
+kind = "records"
+anchor = "window_rule"
+items = [
+  { path = "window_rule[].opacity", label = "Window opacity", description = "Set the opacity of matching windows." },
+  { path = "window_rule[].dim_behind", label = "Dim content behind", description = "Darken the content below the window on its display." },
+  { path = "window_rule[].blur", label = "Blur behind window", description = "Blur the content behind the window, including behind a translucent title bar." },
+  { path = "window_rule[].blur_popups", label = "Blur behind popups", description = "Blur the live content behind associated popups." },
+  { path = "window_rule[].blur_ignore_alpha", label = "Minimum opacity for blur", description = "Skip blur where the surface opacity is below this threshold." },
+  { path = "window_rule[].blur_optimized", label = "Use cached background blur", description = "Choose whether to use the shared blur cache or blur the live content behind the surface." },
+  { path = "window_rule[].border_effect", label = "Border effect", description = "Override the border effect with a preset or pool, or enter off to disable it." },
+  { path = "window_rule[].border_effect_unfocused", label = "Apply border effects without focus", description = "Override whether a border effect is shown while the window is unfocused." },
+  { path = "window_rule[].window_effect", label = "Window effect", description = "Override the window effect with a preset or pool, or enter off to disable it." },
+]
+
+[[page.group]]
+title = "Window behavior"
+kind = "records"
+anchor = "window_rule"
+items = [
+  { path = "window_rule[].focus_on_activate", label = "Focus on activation request", description = "Override whether an application can reveal this window and give it focus by requesting activation." },
+  { path = "window_rule[].allow_shortcuts_inhibit", label = "Allow application shortcut capture", description = "Let the application ask to receive keys normally used by compositor shortcuts." },
+  { path = "window_rule[].confine_pointer", label = "Confine pointer to window", description = "Keep the pointer inside the window once it is inside and the window has keyboard focus." },
+  { path = "window_rule[].touchpad_scroll_factor", label = "Scroll speed multiplier", description = "Adjust touchpad scroll speed for this window." },
+  { path = "window_rule[].background_render", label = "Keep drawing while hidden", description = "Let the application keep drawing when its window is hidden, such as on an inactive workspace." },
+  { path = "window_rule[].block_capture", label = "Exclude from screenshots and recordings", description = "Hide this window and its popups from screen captures and block direct capture of it." },
+  { path = "window_rule[].vrr", label = "Variable refresh rate (VRR)", description = "Override the display's VRR policy while the matching window has focus.", value_labels = { "disabled" = "Off", "always" = "Always", "fullscreen" = "When this window is fullscreen" } },
+  { path = "window_rule[].tearing", label = "Allow tearing", description = "Request or veto asynchronous presentation for this window. The display must allow tearing." },
+  { path = "window_rule[].hdr", label = "HDR", description = "Override the display's HDR policy for the matching window.", value_labels = { "off" = "Off", "on" = "On", "auto" = "When fullscreen content has HDR metadata", "fullscreen" = "For any fullscreen content" } },
+]
+
+[[page]]
+id = "layer_rules"
+title = "Layer Rules"
+icon = "view-list-symbolic"
+
+[[page.group]]
+title = "Layer surface rules"
+description = "Match layer-shell surfaces such as panels, docks, and notifications to change their appearance."
+kind = "records"
+anchor = "layer_rule"
+items = [
+  { path = "layer_rule[].match.namespace", label = "Match namespace", description = "Enter one or more regular expressions for the layer surface namespace." },
+  { path = "layer_rule[].match.layer", label = "Match layer", description = "Choose the layer that this rule applies to.", value_labels = { "background" = "Background layer", "bottom" = "Bottom layer", "top" = "Top layer", "overlay" = "Overlay layer" } },
+  { path = "layer_rule[].match.at_startup", label = "Match startup period", description = "Match whether the session is within its first 60 seconds." },
+  { path = "layer_rule[].blur", label = "Blur behind layer", description = "Blur the content behind matching layer surfaces, such as a panel or dock." },
+  { path = "layer_rule[].blur_popups", label = "Blur behind popups", description = "Blur the live content behind associated popups." },
+  { path = "layer_rule[].blur_ignore_alpha", label = "Minimum opacity for blur", description = "Skip blur where the surface opacity is below this threshold." },
+  { path = "layer_rule[].blur_optimized", label = "Use cached background blur", description = "Choose whether to use the shared blur cache or blur the live content behind the surface." },
+  { path = "layer_rule[].dim_behind", label = "Dim content behind", description = "Darken the content below the layer on its display." },
+]
+
+[[page]]
+id = "scratchpads"
+title = "Scratchpads"
+icon = "folder-symbolic"
+
+[[page.group]]
+title = "Named scratchpads"
+description = "Keep windows in named collections that can be shown or hidden independently of workspaces."
+kind = "records"
+anchor = "scratchpad"
+items = [
+  { path = "scratchpad[].name", label = "Scratchpad name", description = "Enter a unique name to use in window rules and scratchpad actions. The name default is reserved." },
+  { path = "scratchpad[].modal", label = "Modal scratchpad", description = "Give the visible scratchpad control of input on its display and show a backdrop behind it." },
+  { path = "scratchpad[].sticky", label = "Stay visible across workspaces", description = "Keep this scratchpad visible when switching workspaces on the same display." },
+  { path = "scratchpad[].spawn_when_empty", label = "Command when opened empty", description = "Run this shell command when the scratchpad is shown and contains no windows." },
+  { path = "scratchpad[].hide_when_empty", label = "Hide when emptied", description = "Hide the scratchpad automatically when its last window closes or hides itself." },
+  { path = "scratchpad[].proportional_size", label = "Keep proportional size on other displays", description = "Keep window width and height proportional to the usable area when the scratchpad moves to another display." },
+  { path = "scratchpad[].layout.mode", label = "Layout mode", description = "Choose how windows are arranged inside this scratchpad.", value_labels = { "scrolling" = "Scrolling", "dwindle" = "Dwindle", "master" = "Master", "stacking" = "Stacking" } },
+  { path = "scratchpad[].layout.gap", label = "Gap between windows", description = "Set the gap between windows in logical pixels.", unit = "px" },
+  { path = "scratchpad[].layout.extent_presets", label = "Window size presets", description = "Enter the fractions used when cycling the window size along either layout axis. Fractions above 1 apply only to scrolling columns." },
+  { path = "scratchpad[].layout.client_maximize", label = "Application maximize behavior", description = "Choose how a tiled or stacking-layout window maximizes when its application requests it.", value_labels = { "column" = "Maximize within the layout", "edges" = "Maximize to edges" } },
+  { path = "scratchpad[].layout.new_exits_fullscreen", label = "New windows that exit fullscreen", description = "Choose which kinds of new windows make an existing fullscreen window on the workspace leave fullscreen.", value_labels = { "tiled" = "Tiled windows", "floating" = "Floating windows", "pinned" = "Pinned windows", "all" = "All windows" } },
+  { path = "scratchpad[].layout.scrolling.default_extent_fraction", label = "Initial scrolling column size", description = "Set the initial column size as a fraction of the viewport along the scrolling axis." },
+  { path = "scratchpad[].layout.scrolling.center_focused", label = "Center focused column", description = "Choose when the layout moves the focused column to the center of the viewport.", value_labels = { "never" = "Never", "always" = "Always", "on_overflow" = "Only when the strip overflows" } },
+  { path = "scratchpad[].layout.scrolling.center_underfull_strip", label = "Center columns when space remains", description = "Center the whole group of columns when it takes up less space than the viewport." },
+  { path = "scratchpad[].layout.scrolling.center_on_overview_select", label = "Center column selected in overview", description = "Center the selected column in the viewport when you close the overview." },
+  { path = "scratchpad[].layout.master.position", label = "Main area position", description = "Place the main area on the left, on the right, or in the center between two stacks.", value_labels = { "left" = "Left", "right" = "Right", "center" = "Center" } },
+  { path = "scratchpad[].layout.master.default_width_fraction", label = "Initial main area width", description = "Set the initial width of the main area as a fraction of the available space." },
+  { path = "scratchpad[].layout.master.new_becomes_master", label = "Open new windows in the main area", description = "Give the main slot to each new window as it opens." },
+  { path = "scratchpad[].layout.master.new_on_top", label = "Add new windows to top of stack", description = "Place new stack windows at the top. Turn off to add them at the bottom." },
+  { path = "scratchpad[].layout.dwindle.preserve_split", label = "Keep split directions", description = "Keep each split direction fixed in the Dwindle layout as tiles change size." },
+  { path = "scratchpad[].layout.dwindle.new_toward_cursor", label = "Split toward the pointer", description = "In the Dwindle layout, open new windows on the half of the focused tile closest to the pointer." },
+  { path = "scratchpad[].layout.stacking.drop_zones", label = "Snap to edges and corners", description = "In the Stacking layout, preview and snap a window to a half or quarter of the screen when dragged to an edge or corner." },
+  { path = "scratchpad[].layout.struts.top", label = "Top edge space", description = "Adjust the tiled area at the top edge in logical pixels. Negative values extend it outward.", unit = "px" },
+  { path = "scratchpad[].layout.struts.bottom", label = "Bottom edge space", description = "Adjust the tiled area at the bottom edge in logical pixels. Negative values extend it outward.", unit = "px" },
+  { path = "scratchpad[].layout.struts.left", label = "Left edge space", description = "Adjust the tiled area at the left edge in logical pixels. Negative values extend it outward.", unit = "px" },
+  { path = "scratchpad[].layout.struts.right", label = "Right edge space", description = "Adjust the tiled area at the right edge in logical pixels. Negative values extend it outward.", unit = "px" },
+  { path = "scratchpad[].layout.tabs.default_display", label = "Default group display", description = "Choose whether new scrolling columns and main areas show windows together or start as tab groups.", value_labels = { "normal" = "Stacked rows", "tabbed" = "Tabs" } },
+  { path = "scratchpad[].layout.tabs.new_tab_position", label = "New tab position", description = "Insert a window joining a tab group after the active tab or at the end.", value_labels = { "end" = "At the end", "after_active" = "After the active tab" } },
+  { path = "scratchpad[].layout.tabs.wrap_focus", label = "Wrap tab navigation", description = "Continue from the opposite end when a next or previous tab action reaches the end of a group." },
+  { path = "scratchpad[].layout.tabs.scroll_switches_tabs", label = "Switch tabs with the mouse wheel", description = "Switch tabs when you scroll over the tab bar." },
+  { path = "scratchpad[].layout.tabs.middle_click_closes", label = "Close tabs with middle click", description = "Close a tab by middle-clicking it in the tab bar." },
+]
+
+[[page]]
+id = "hot_corners"
+title = "Hot Corners"
+icon = "go-top-symbolic"
+
+[[page.group]]
+title = "Top left"
+kind = "fields"
+items = [
+  { path = "hot_corners.top_left.enabled", label = "Enable hot corner", description = "Let this corner trigger an action when the pointer rests there." },
+  { path = "hot_corners.top_left.action", label = "Hot corner action", description = "Enter an action supported by keyboard shortcuts, such as overview-open." },
+  { path = "hot_corners.top_left.delay_ms", label = "Trigger delay", description = "Set how long the pointer must stay in the corner before the action runs.", unit = "ms" },
+]
+
+[[page.group]]
+title = "Top right"
+kind = "fields"
+items = [
+  { path = "hot_corners.top_right.enabled", label = "Enable hot corner", description = "Let this corner trigger an action when the pointer rests there." },
+  { path = "hot_corners.top_right.action", label = "Hot corner action", description = "Enter an action supported by keyboard shortcuts, such as overview-open." },
+  { path = "hot_corners.top_right.delay_ms", label = "Trigger delay", description = "Set how long the pointer must stay in the corner before the action runs.", unit = "ms" },
+]
+
+[[page.group]]
+title = "Bottom left"
+kind = "fields"
+items = [
+  { path = "hot_corners.bottom_left.enabled", label = "Enable hot corner", description = "Let this corner trigger an action when the pointer rests there." },
+  { path = "hot_corners.bottom_left.action", label = "Hot corner action", description = "Enter an action supported by keyboard shortcuts, such as overview-open." },
+  { path = "hot_corners.bottom_left.delay_ms", label = "Trigger delay", description = "Set how long the pointer must stay in the corner before the action runs.", unit = "ms" },
+]
+
+[[page.group]]
+title = "Bottom right"
+kind = "fields"
+items = [
+  { path = "hot_corners.bottom_right.enabled", label = "Enable hot corner", description = "Let this corner trigger an action when the pointer rests there." },
+  { path = "hot_corners.bottom_right.action", label = "Hot corner action", description = "Enter an action supported by keyboard shortcuts, such as overview-open." },
+  { path = "hot_corners.bottom_right.delay_ms", label = "Trigger delay", description = "Set how long the pointer must stay in the corner before the action runs.", unit = "ms" },
+]
+
+[[page]]
+id = "session"
+title = "Startup and Environment"
+icon = "system-run-symbolic"
+
+[[page.group]]
+title = "Startup commands"
+kind = "fields"
+items = [
+  { path = "general.autostart", label = "Commands to run at startup", description = "Enter shell commands to launch once when the Umbriel session starts.", restart = "next_start" },
+]
+
+[[page.group]]
+title = "Environment variables"
+description = "Set named environment variables for Umbriel and applications launched in its session."
+kind = "map"
+anchor = "environment"
+items = [
+  { path = "environment.<name>", label = "Variable value", description = "Enter the text value to set for this environment variable at session startup.", restart = "next_start" },
+]
+
+[[page.group]]
+title = "Sandboxed application permissions"
+description = "Grant specific Wayland capabilities to matching sandboxed applications."
+kind = "records"
+anchor = "security_context_rule"
+items = [
+  { path = "security_context_rule[].match.app_id", label = "Match sandboxed application ID", description = "Enter regular expressions that match the complete application ID reported by the sandbox engine." },
+  { path = "security_context_rule[].match.sandbox_engine", label = "Match sandbox engine", description = "Enter regular expressions that match the complete sandbox engine identifier." },
+  { path = "security_context_rule[].allow_globals", label = "Additional Wayland globals", description = "List the names of extra Wayland globals to expose to matching sandboxed applications." },
+]
+
+[[page]]
+id = "advanced"
+title = "Advanced"
+icon = "applications-system-symbolic"
+
+[[page.group]]
+title = "DRM devices"
+kind = "fields"
+items = [
+  { path = "drm.ignored_devices", label = "Ignored DRM device paths", description = "Enter absolute paths to DRM card or render nodes that Umbriel should ignore.", restart = "restart" },
+  { path = "drm.ignored_pci_addresses", label = "Ignored PCI addresses", description = "Enter PCI addresses to exclude, in a form such as 0000:01:1f.7.", restart = "restart" },
+]
+
+[[page.group]]
+title = "Additional configuration files"
+description = "Relative paths are resolved from the file that includes them."
+kind = "fields"
+items = [
+  { path = "include.files", label = "Required configuration files", description = "Load these TOML files in order before applying the settings in the file that includes them." },
+  { path = "include.optional.files", label = "Optional configuration files", description = "Load these TOML files when present. Creating a missing optional file later reloads the configuration." },
+]

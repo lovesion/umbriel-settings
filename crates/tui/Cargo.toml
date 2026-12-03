@@ -1,0 +1,13 @@
+[package]
+name = "umbriel-settings-tui"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Terminal interface for the umbriel compositor's settings"
+
+[dependencies]
+ratatui = "0.30"
+toml_edit = "0.22"
+unicode-width = "0.2"
+umbriel-config-core = { path = "../config-core" }
+umbriel-settings-model = { path = "../model" }

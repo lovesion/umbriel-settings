@@ -1,0 +1,21 @@
+{
+  "version": "0.1.0",
+  "revision": null,
+  "options": [
+    {"path": "animation.beziers.<name>", "type": "float_array", "format": "bezier"},
+    {"path": "environment", "type": "table"},
+    {"path": "environment.<name>", "type": "string"},
+    {"path": "global_shortcuts.<name>.<name>", "type": "string", "format": "chord"},
+    {"path": "keybinds", "type": "map"},
+    {"path": "keybinds.<name>", "type": "string_or_table", "format": "action"},
+    {"path": "keybinds.<name>.repeat", "type": "bool", "default": true},
+    {"path": "layout.gap", "type": "int", "min": 0, "max": 500, "default": 8},
+    {"path": "output", "type": "map"},
+    {"path": "output.<name>", "type": "table"},
+    {"path": "output.<name>.color_profile", "type": "string", "values": ["none", "edid"], "format": "path", "default": "none"},
+    {"path": "output.<name>.position", "type": "int_array", "min": -100000, "max": 100000},
+    {"path": "output.<name>.scale", "type": "float", "min": 0.25, "max": 4.0},
+    {"path": "window_rule", "type": "array_of_tables"},
+    {"path": "window_rule[].match.app_id", "type": "string_or_string_array", "format": "regex"}
+  ]
+}

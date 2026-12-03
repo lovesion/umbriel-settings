@@ -1,0 +1,297 @@
+# Interface strings of umbriel-settings (not config options).
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "About Umbriel Settings"
+msgstr "关于 Umbriel 设置"
+
+msgid "Action on release (optional)"
+msgstr "松开时执行的动作（可选）"
+
+msgid "Action"
+msgstr "动作"
+
+msgid "Apply"
+msgstr "应用"
+
+msgid "Empty"
+msgstr "空"
+
+msgid "Move up"
+msgstr "上移"
+
+msgid "Move down"
+msgstr "下移"
+
+msgid "Not a number: {}"
+msgstr "不是数字：{}"
+
+msgid "This value can only be edited in the configuration file."
+msgstr "这个值只能在配置文件中编辑。"
+
+msgid "Add Shortcut"
+msgstr "添加快捷键"
+
+msgid "Add a setting"
+msgstr "添加设置项"
+
+msgid "Add rule"
+msgstr "添加规则"
+
+msgid "Add shortcut"
+msgstr "添加快捷键"
+
+msgid "Add"
+msgstr "添加"
+
+msgid "Allow on the lock screen"
+msgstr "锁屏时也可用"
+
+msgid "Allow while an app inhibits shortcuts"
+msgstr "应用屏蔽快捷键时也可用"
+
+msgid "Arguments"
+msgstr "参数"
+
+msgid "Arguments: {}"
+msgstr "参数：{}"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Cannot open the configuration"
+msgstr "无法打开配置"
+
+msgid "Check the configuration with umbriel and write it"
+msgstr "用 umbriel 检查配置后写入"
+
+msgid "Choose a file"
+msgstr "选择文件"
+
+msgid "Cooldown"
+msgstr "冷却时间"
+
+msgid "Could not check the configuration"
+msgstr "无法检查配置"
+
+msgid "Could not read the option list from umbriel; showing the bundled one."
+msgstr "无法从 umbriel 读取选项列表，当前显示的是内置列表。"
+
+msgid "Defined in {}"
+msgstr "定义于 {}"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Discard unsaved changes"
+msgstr "放弃未保存的更改"
+
+msgid "Edit Shortcut"
+msgstr "编辑快捷键"
+
+msgid "Enter the keys of the shortcut"
+msgstr "请输入快捷键的按键组合"
+
+msgid "Entry {}"
+msgstr "第 {} 项"
+
+msgid "Follow the System"
+msgstr "跟随系统"
+
+msgid "Keys, e.g. Mod+Shift+Q or Mod+WheelUp"
+msgstr "按键组合，例如 Mod+Shift+Q 或 Mod+WheelUp"
+
+msgid "Language"
+msgstr "语言"
+
+msgid "Minimum time between two triggers, in milliseconds"
+msgstr "两次触发之间的最短间隔，单位为毫秒"
+
+msgid "Name"
+msgstr "名称"
+
+msgid "No matching settings"
+msgstr "没有匹配的设置项"
+
+msgid "Not a value"
+msgstr "不是有效的值"
+
+msgid "Nothing configured yet"
+msgstr "尚未配置"
+
+msgid "On release:"
+msgstr "松开时："
+
+msgid "Only in submap (optional)"
+msgstr "仅在子映射（submap）中生效（可选）"
+
+msgid "Open Configuration File"
+msgstr "打开配置文件"
+
+msgid "Options"
+msgstr "选项"
+
+msgid "Record"
+msgstr "录制"
+
+msgid "Reload from Disk"
+msgstr "从磁盘重新加载"
+
+msgid "Repeat while held"
+msgstr "按住时重复触发"
+
+msgid "Reset to default"
+msgstr "恢复默认值"
+
+msgid "Revert"
+msgstr "撤销"
+
+msgid "Save Anyway"
+msgstr "仍然保存"
+
+msgid "Save without checking?"
+msgstr "不经检查直接保存？"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Saved {}"
+msgstr "已保存 {}"
+
+msgid "Search all settings"
+msgstr "搜索全部设置"
+
+msgid "Search results"
+msgstr "搜索结果"
+
+msgid "Search settings"
+msgstr "搜索设置项"
+
+msgid "Search shortcuts"
+msgstr "搜索快捷键"
+
+msgid "Set in {}"
+msgstr "设置于 {}"
+
+msgid "Settings for the umbriel compositor. Option list: umbriel {}. Configuration: {}"
+msgstr "umbriel 合成器的设置工具。选项列表：umbriel {}。配置文件：{}"
+
+msgid "Shortcut"
+msgstr "快捷键"
+
+msgid "Suggested values"
+msgstr "建议值"
+
+msgid "TOML value"
+msgstr "TOML 值"
+
+msgid "Takes effect after umbriel is restarted."
+msgstr "重启 umbriel 后生效。"
+
+msgid "Takes effect the next time umbriel starts."
+msgstr "下次启动 umbriel 时生效。"
+
+msgid "The configuration file does not exist yet; it is created when you save."
+msgstr "配置文件尚不存在，保存时会自动创建。"
+
+msgid "Umbriel Settings"
+msgstr "Umbriel 设置"
+
+msgid "Unsaved changes in {}"
+msgstr "{} 中有未保存的更改"
+
+msgid "bundled"
+msgstr "内置"
+
+msgid "umbriel rejects these changes"
+msgstr "umbriel 拒绝了这些更改"
+
+msgid "umbriel warns about these changes"
+msgstr "umbriel 对这些更改给出了警告"
+
+msgid "umbriel was not found, so the configuration cannot be checked before it is written."
+msgstr "未找到 umbriel，写入前无法检查配置。"
+
+msgid "umbriel was not found: showing the bundled option list, and saving cannot be checked."
+msgstr "未找到 umbriel：当前显示内置的选项列表，保存时无法检查配置。"
+
+msgid "{} settings found"
+msgstr "找到 {} 个设置项"
+
+msgid "Adjust a number"
+msgstr "调整数值"
+
+msgid "Allowed range: {} to {}"
+msgstr "允许范围：{} 到 {}"
+
+msgid "Change the setting: switch, choose or type a value"
+msgstr "修改设置：切换开关、选择或输入值"
+
+msgid "Default: {}"
+msgstr "默认值：{}"
+
+msgid "Delete {}?"
+msgstr "删除 {}？"
+
+msgid "Enter: apply   Esc: cancel   Ctrl+U: clear"
+msgstr "Enter：应用   Esc：取消   Ctrl+U：清空"
+
+msgid "Keys"
+msgstr "按键"
+
+msgid "Move"
+msgstr "移动"
+
+msgid "Not a whole number: {}"
+msgstr "不是整数：{}"
+
+msgid "Press any key"
+msgstr "按任意键继续"
+
+msgid "Quit"
+msgstr "退出"
+
+msgid "Quit without saving?"
+msgstr "不保存就退出？"
+
+msgid "Reset to default, or delete an entry"
+msgstr "恢复默认值，或删除条目"
+
+msgid "Switch between English and Chinese"
+msgstr "切换中文 / English"
+
+msgid "Switch between the page list and the settings"
+msgstr "在页面列表和设置项之间切换"
+
+msgid "Type to filter   ↑↓: choose   Enter: select   Esc: cancel"
+msgstr "输入以筛选   ↑↓：选择   Enter：确定   Esc：取消"
+
+msgid "Type to search   ↑↓: choose   Enter: go   Esc: close"
+msgstr "输入以搜索   ↑↓：选择   Enter：跳转   Esc：关闭"
+
+msgid "Use #rrggbb or #rrggbbaa"
+msgstr "请使用 #rrggbb 或 #rrggbbaa 格式"
+
+msgid "umbriel was not found"
+msgstr "未找到 umbriel"
+
+msgid "y: yes   n: no"
+msgstr "y：是   n：否"
+
+msgid "↑↓: field   Enter: edit or switch   Ctrl+S: keep this shortcut   Esc: cancel"
+msgstr "↑↓：选择字段   Enter：编辑或切换   Ctrl+S：保留此快捷键   Esc：取消"
+
+msgid "↑↓: move   Enter: change   +/-: adjust   d: reset   /: search   Ctrl+S: save   u: revert   ?: help"
+msgstr "↑↓：移动   Enter：修改   +/-：调整   d：恢复默认   /：搜索   Ctrl+S：保存   u：撤销   ?：帮助"
+
+msgid "↑↓: page   Enter: open   /: search   Ctrl+S: save   L: language   ?: help   q: quit"
+msgstr "↑↓：切换页面   Enter：进入   /：搜索   Ctrl+S：保存   L：语言   ?：帮助   q：退出"
+
+msgid "Not set"
+msgstr "未设置"
+
+msgid "Set"
+msgstr "设置"

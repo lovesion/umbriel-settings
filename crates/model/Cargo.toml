@@ -1,0 +1,13 @@
+[package]
+name = "umbriel-settings-model"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "What the umbriel settings interfaces show and edit, independent of the toolkit"
+
+[dependencies]
+toml_edit = "0.22"
+toml = "0.8"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+umbriel-config-core = { path = "../config-core" }

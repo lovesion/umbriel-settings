@@ -1,0 +1,3329 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: umbriel-settings\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Accept input from the drawing tablet and its pad buttons."
+msgstr "接收绘图板及其按键的输入。"
+
+msgid "Accept input from this device."
+msgstr "接收来自此设备的输入。"
+
+msgid "Accept input from touchpads."
+msgstr "接收来自触摸板的输入。"
+
+msgid "Accept input from touchscreens."
+msgstr "接收来自触摸屏的输入。"
+
+msgid "Active tab background"
+msgstr "活动标签页背景"
+
+msgid "Active tab background without focus"
+msgstr "无焦点列的活动标签页背景"
+
+msgid "Active tab text"
+msgstr "活动标签页文字"
+
+msgid "Active tab text without focus"
+msgstr "无焦点列的活动标签页文字"
+
+msgid "Adaptive"
+msgstr "自适应"
+
+msgid "Add an output to the desktop"
+msgstr "将一个显示器加入桌面"
+
+msgid "Add new windows to top of stack"
+msgstr "将新窗口放在堆叠区顶部"
+
+msgid "Add or remove an output from the desktop"
+msgstr "将显示器加入桌面或从桌面移除"
+
+msgid "Add space inside areas reserved by panels, or extend tiles beyond those areas."
+msgstr "在面板保留区域的内侧增加预留空间，或让平铺窗口延伸到保留区域之外。"
+
+msgid "Add transparent space around the border where the shader can draw."
+msgstr "在边框周围增加透明空间，供着色器绘制。"
+
+msgid "Additional Wayland globals"
+msgstr "额外的 Wayland 全局接口"
+
+msgid "Additional configuration files"
+msgstr "附加配置文件"
+
+msgid "Adjust how far horizontal gestures and wheel steps move the overview."
+msgstr "调整水平手势和滚轮在概览中每次滚动的距离。"
+
+msgid "Adjust how far vertical gestures and wheel steps move the overview."
+msgstr "调整垂直手势和滚轮在概览中每次滚动的距离。"
+
+msgid "Adjust how much the border glow is amplified."
+msgstr "调整边框辉光的增益。"
+
+msgid "Adjust pointer speed from −1 to 1."
+msgstr "在 −1 到 1 之间调整指针速度。"
+
+msgid "Adjust the tiled area at the bottom edge in logical pixels. Negative values extend it outward."
+msgstr "以逻辑像素调整底部边缘的平铺区域。负值会将该区域向外扩展。"
+
+msgid "Adjust the tiled area at the left edge in logical pixels. Negative values extend it outward."
+msgstr "以逻辑像素调整左侧边缘的平铺区域。负值会将该区域向外扩展。"
+
+msgid "Adjust the tiled area at the right edge in logical pixels. Negative values extend it outward."
+msgstr "以逻辑像素调整右侧边缘的平铺区域。负值会将该区域向外扩展。"
+
+msgid "Adjust the tiled area at the top edge in logical pixels. Negative values extend it outward."
+msgstr "以逻辑像素调整顶部边缘的平铺区域。负值会将该区域向外扩展。"
+
+msgid "Adjust touchpad scroll speed for this window."
+msgstr "调整此窗口中的触摸板滚动速度。"
+
+msgid "Advance the animation clock for this border effect. Turning this off freezes the clock at zero."
+msgstr "让此边框特效的动画时钟运行。关闭后，时钟停在零。"
+
+msgid "Advanced"
+msgstr "高级"
+
+msgid "After a tap, touch again and move with the finger held down to drag."
+msgstr "轻触后再次触碰触摸板，手指不抬起并移动即可拖动。"
+
+msgid "After the active tab"
+msgstr "活动标签页之后"
+
+msgid "Align the title text within each tab."
+msgstr "设置标题文本在各标签页中的对齐方式。"
+
+msgid "Align the title text within the title bar."
+msgstr "设置标题文本在标题栏中的对齐方式。"
+
+msgid "All windows"
+msgstr "所有窗口"
+
+msgid "Allow application shortcut capture"
+msgstr "允许应用捕获快捷键"
+
+msgid "Allow applications to start window moves"
+msgstr "允许应用发起窗口移动"
+
+msgid "Allow blur for windows, layer surfaces, and other elements that request it."
+msgstr "允许为请求模糊的窗口、图层表面和其他元素绘制模糊效果。"
+
+msgid "Allow eligible fullscreen applications to present frames asynchronously on this display."
+msgstr "允许符合条件的全屏应用在此显示器上异步呈现画面。"
+
+msgid "Allow tearing"
+msgstr "允许画面撕裂"
+
+msgid "Allow when shortcuts are inhibited"
+msgstr "快捷键被抑制时允许"
+
+msgid "Allow while locked"
+msgstr "锁屏时允许"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "Always"
+msgstr "始终"
+
+msgid "Always show"
+msgstr "始终显示"
+
+msgid "Animate a scratchpad and its backdrop when it is shown or hidden."
+msgstr "显示或隐藏暂存区时，为暂存区及其底衬播放动画。"
+
+msgid "Animate border color changes when focus moves between windows."
+msgstr "窗口之间切换焦点时，用动画过渡边框颜色。"
+
+msgid "Animate border effect"
+msgstr "播放边框特效动画"
+
+msgid "Animate layer-shell surfaces such as panels as they appear or disappear."
+msgstr "面板等 layer-shell 表面出现或消失时播放动画。"
+
+msgid "Animate opening and closing the overview and moving through its workspaces."
+msgstr "打开或关闭概览，以及在概览中切换工作区时播放动画。"
+
+msgid "Animate position changes during moves, layout changes, maximization, and restoration."
+msgstr "移动、重新布局、最大化或还原窗口时，使用动画过渡到新位置。"
+
+msgid "Animate size changes during layout changes, maximization, and restoration."
+msgstr "重新布局、最大化或还原窗口时，使用动画过渡到新尺寸。"
+
+msgid "Animate the switch or swipe between workspaces."
+msgstr "切换工作区或轻扫切换时播放动画。"
+
+msgid "Animate windows as they appear."
+msgstr "窗口出现时播放动画。"
+
+msgid "Animate windows as they disappear."
+msgstr "窗口消失时播放动画。"
+
+msgid "Animation"
+msgstr "动画"
+
+msgid "Animation defaults"
+msgstr "动画默认设置"
+
+msgid "Animation preset"
+msgstr "动画预设"
+
+msgid "Animations"
+msgstr "动画"
+
+msgid "Appearance"
+msgstr "外观"
+
+msgid "Application global shortcuts"
+msgstr "应用全局快捷键"
+
+msgid "Application maximize behavior"
+msgstr "应用最大化行为"
+
+msgid "Apply an additional opacity transition when a window loses focus."
+msgstr "窗口失去焦点时应用额外的不透明度过渡。"
+
+msgid "Apply border effects without focus"
+msgstr "无焦点时应用边框特效"
+
+msgid "Arrange stacking windows with a temporary layout"
+msgstr "使用临时布局排列层叠布局（Stacking）中的窗口"
+
+msgid "Ask applications to let Umbriel draw window decorations. Its title bars have a separate setting."
+msgstr "请求应用让 Umbriel 绘制窗口装饰。标题栏可单独设置。"
+
+msgid "Assign actions to keyboard, mouse, and wheel input."
+msgstr "为键盘、鼠标按键和滚轮输入分配操作。"
+
+msgid "Assign mouse buttons to one-, two-, and three-finger taps in that order."
+msgstr "依次为单指、双指和三指轻触分配鼠标按键。"
+
+msgid "At the end"
+msgstr "末尾"
+
+msgid "Attach dialog to parent"
+msgstr "将对话框附加到父窗口"
+
+msgid "Attach modal dialogs to their parent"
+msgstr "将模态对话框附加到父窗口"
+
+msgid "Attention tab background"
+msgstr "请求关注的标签页背景"
+
+msgid "Attention tab text"
+msgstr "请求关注的标签页文字"
+
+msgid "Background blur"
+msgstr "背景模糊"
+
+msgid "Background layer"
+msgstr "背景层"
+
+msgid "Blur behind a visible modal scratchpad when global background blur is enabled."
+msgstr "启用全局背景模糊时，模糊可见模态暂存区后方的内容。"
+
+msgid "Blur behind layer"
+msgstr "模糊图层后方内容"
+
+msgid "Blur behind popups"
+msgstr "模糊弹出窗口后方内容"
+
+msgid "Blur behind window"
+msgstr "模糊窗口后方内容"
+
+msgid "Blur brightness"
+msgstr "模糊亮度"
+
+msgid "Blur contrast"
+msgstr "模糊对比度"
+
+msgid "Blur noise"
+msgstr "模糊噪点"
+
+msgid "Blur passes"
+msgstr "模糊处理次数"
+
+msgid "Blur radius"
+msgstr "模糊半径"
+
+msgid "Blur saturation"
+msgstr "模糊饱和度"
+
+msgid "Blur the content behind matching layer surfaces, such as a panel or dock."
+msgstr "模糊匹配的图层表面后方的内容，例如面板或程序坞后方。"
+
+msgid "Blur the content behind the window, including behind a translucent title bar."
+msgstr "模糊窗口后方的内容，包括半透明标题栏后方的内容。"
+
+msgid "Blur the desktop behind the workspace overview."
+msgstr "模糊工作区概览后方的桌面。"
+
+msgid "Blur the live content behind associated popups."
+msgstr "实时模糊关联弹出窗口后方的内容。"
+
+msgid "Blur the overview background"
+msgstr "模糊概览背景"
+
+msgid "Blur the scratchpad backdrop"
+msgstr "模糊暂存区底衬"
+
+msgid "Border"
+msgstr "边框"
+
+msgid "Border animation speed"
+msgstr "边框动画速度"
+
+msgid "Border color transitions"
+msgstr "边框颜色过渡"
+
+msgid "Border effect"
+msgstr "边框特效"
+
+msgid "Border effect padding"
+msgstr "边框特效留白"
+
+msgid "Border glow intensity"
+msgstr "边框辉光强度"
+
+msgid "Border glow spread"
+msgstr "边框辉光范围"
+
+msgid "Border glow threshold"
+msgstr "边框辉光阈值"
+
+msgid "Bottom"
+msgstr "底部"
+
+msgid "Bottom edge space"
+msgstr "底部预留空间"
+
+msgid "Bottom layer"
+msgstr "底层"
+
+msgid "Bottom left"
+msgstr "左下角"
+
+msgid "Bottom right"
+msgstr "右下角"
+
+msgid "Button areas"
+msgstr "按键区域"
+
+msgid "Button corner radius"
+msgstr "按钮圆角半径"
+
+msgid "Button edge padding"
+msgstr "按钮边距"
+
+msgid "Button side"
+msgstr "按钮所在侧"
+
+msgid "Button size"
+msgstr "按钮大小"
+
+msgid "Button symbol line width"
+msgstr "按钮图标线宽"
+
+msgid "Button symbol size"
+msgstr "按钮图标大小"
+
+msgid "Bézier control points"
+msgstr "贝塞尔曲线控制点"
+
+msgid "Cache background blur"
+msgstr "缓存背景模糊"
+
+msgid "Center"
+msgstr "居中"
+
+msgid "Center column selected in overview"
+msgstr "将概览中选中的列居中"
+
+msgid "Center columns when space remains"
+msgstr "列未占满视口时居中"
+
+msgid "Center focused column"
+msgstr "将获得焦点的列居中"
+
+msgid "Center the focused column in the viewport"
+msgstr "将有焦点的列移到视口中央"
+
+msgid "Center the focused floating window on its output"
+msgstr "将有焦点的浮动窗口移到其所在显示器的中央"
+
+msgid "Center the selected column in the viewport when you close the overview."
+msgstr "关闭概览时，将选中的列移到视口中央。"
+
+msgid "Center the whole group of columns when it takes up less space than the viewport."
+msgstr "所有列的总尺寸小于视口时，将这些列作为整体居中。"
+
+msgid "Change the focused area's primary extent by a fraction"
+msgstr "按比例调整有焦点区域在主轴上的尺寸"
+
+msgid "Change the focused area's secondary extent by a fraction"
+msgstr "按比例调整有焦点区域在副轴上的尺寸"
+
+msgid "Choose a flat or adaptive profile, or enter a custom libinput acceleration curve."
+msgstr "选择恒定或自适应配置，或输入自定义 libinput 加速曲线。"
+
+msgid "Choose a named easing curve or enter Bézier or spring parameters."
+msgstr "选择具名缓动曲线，或输入贝塞尔曲线或弹簧曲线参数。"
+
+msgid "Choose a screen preset or pool for this display, or enter off to disable the inherited effect."
+msgstr "为此显示器选择屏幕特效预设或特效池，或输入 off 来关闭继承的特效。"
+
+msgid "Choose a screen preset or pool for whole-display capture on this display, or enter off to disable the inherited effect."
+msgstr "为此显示器的整屏捕获选择屏幕特效预设或特效池，或输入 off 来关闭继承的特效。"
+
+msgid "Choose a window preset to draw while this border effect is active."
+msgstr "选择在此边框特效启用时同时绘制的窗口特效预设。"
+
+msgid "Choose an animation effect preset for this transition."
+msgstr "为此过渡选择动画特效预设。"
+
+msgid "Choose an animation preset. The Reveal style requires a preset with a usable shader."
+msgstr "选择动画特效预设。显现样式需要带可用着色器的预设。"
+
+msgid "Choose and order the buttons from the title toward the outer edge. An empty list hides all buttons."
+msgstr "选择按钮并按从标题到外边缘的顺序排列。空列表会隐藏所有按钮。"
+
+msgid "Choose how a tiled or stacking-layout window maximizes when its application requests it."
+msgstr "选择平铺窗口或层叠布局中的窗口在应用请求最大化时的行为。"
+
+msgid "Choose how new workspaces arrange their windows."
+msgstr "选择新工作区排列窗口的方式。"
+
+msgid "Choose how pointer movement changes which window has focus."
+msgstr "选择移动指针时如何切换窗口焦点。"
+
+msgid "Choose how untagged SDR colors are decoded while HDR is active."
+msgstr "选择 HDR 启用时如何解码没有色彩标记的 SDR 颜色。"
+
+msgid "Choose how windows are arranged inside this scratchpad."
+msgstr "选择此暂存区内窗口的排列方式。"
+
+msgid "Choose the accent color for group headings and secondary emphasis."
+msgstr "选择用于分组标题和次要强调元素的颜色。"
+
+msgid "Choose the accent color for titles, shortcut combinations, and primary emphasis."
+msgstr "选择用于标题、快捷键组合和主要强调元素的颜色。"
+
+msgid "Choose the background behind each workspace preview."
+msgstr "选择每个工作区预览后方的背景颜色。"
+
+msgid "Choose the background behind fullscreen windows. Its RGB color is also used for the emergency lock screen."
+msgstr "选择全屏窗口后方的背景颜色。该颜色的 RGB 值也用于应急锁屏。"
+
+msgid "Choose the background color for tabs that are neither active nor requesting attention."
+msgstr "选择未激活且未请求关注的标签页的背景颜色。"
+
+msgid "Choose the background color of Umbriel's panels and banners."
+msgstr "选择 Umbriel 面板和横幅的背景颜色。"
+
+msgid "Choose the background color of a hidden tab requesting attention."
+msgstr "选择请求关注的隐藏标签页的背景颜色。"
+
+msgid "Choose the background color of the active tab in a column without focus."
+msgstr "选择无焦点的列中活动标签页的背景颜色。"
+
+msgid "Choose the background color of the active tab in the focused column."
+msgstr "选择有焦点的列中活动标签页的背景颜色。"
+
+msgid "Choose the background color of the close button."
+msgstr "选择关闭按钮的背景颜色。"
+
+msgid "Choose the background color of the maximize button."
+msgstr "选择最大化按钮的背景颜色。"
+
+msgid "Choose the background color of the minimize button."
+msgstr "选择最小化按钮的背景颜色。"
+
+msgid "Choose the border preset or pool used for focused windows and for eligible windows without focus."
+msgstr "选择用于有焦点窗口和符合条件的无焦点窗口的边框特效预设或特效池。"
+
+msgid "Choose the built-in transition used when a window closes."
+msgstr "选择关闭窗口时使用的内置过渡动画。"
+
+msgid "Choose the built-in transition used when a window opens."
+msgstr "选择打开窗口时使用的内置过渡动画。"
+
+msgid "Choose the color of error text and confirmation borders."
+msgstr "选择错误文字和确认提示边框的颜色。"
+
+msgid "Choose the color of primary interface text."
+msgstr "选择界面主要文字的颜色。"
+
+msgid "Choose the color of secondary help and status text."
+msgstr "选择次要的帮助和状态文字颜色。"
+
+msgid "Choose the color of the outer window border."
+msgstr "选择窗口外侧边框的颜色。"
+
+msgid "Choose the color of the shortcut badges on overview windows."
+msgstr "选择概览窗口上快捷键标记的颜色。"
+
+msgid "Choose the color of warning text and borders."
+msgstr "选择警告文字和边框的颜色。"
+
+msgid "Choose the color of window shadows."
+msgstr "选择窗口阴影的颜色。"
+
+msgid "Choose the color that marks a drop target while dragging a window."
+msgstr "选择拖动窗口时标记放置目标的颜色。"
+
+msgid "Choose the cursor preset or pool shared across displays."
+msgstr "选择所有显示器共用的指针特效预设或特效池。"
+
+msgid "Choose the curve used when navigating across workspace previews by key, wheel, or touchpad."
+msgstr "选择通过按键、滚轮或触摸板在工作区预览之间导航时使用的曲线。"
+
+msgid "Choose the default layout for workspaces on this display."
+msgstr "选择此显示器上工作区的默认布局。"
+
+msgid "Choose the effect type shared by all presets in this pool."
+msgstr "选择此特效池中所有预设共用的特效类型。"
+
+msgid "Choose the inner border color of the focused window."
+msgstr "选择有焦点窗口的内侧边框颜色。"
+
+msgid "Choose the inner border color of windows without focus."
+msgstr "选择无焦点窗口的内侧边框颜色。"
+
+msgid "Choose the layer that this rule applies to."
+msgstr "选择此规则适用的图层。"
+
+msgid "Choose the layout for the matching workspace."
+msgstr "选择匹配此规则的工作区所使用的布局。"
+
+msgid "Choose the mouse button that lets you scroll by moving the pointer."
+msgstr "选择按下后可通过移动指针来滚动的鼠标按键。"
+
+msgid "Choose the native gamut or sRGB when a color profile is active."
+msgstr "有色彩配置文件生效时，选择原生色域或 sRGB。"
+
+msgid "Choose the point in the usable area from which the floating window's position is measured."
+msgstr "选择可用区域中的参考点，用于确定浮动窗口的位置。"
+
+msgid "Choose the screen preset or pool applied to displays by default."
+msgstr "选择默认应用于显示器的屏幕特效预设或特效池。"
+
+msgid "Choose the screen preset or pool that replaces the normal screen effect on a display during whole-display capture."
+msgstr "选择整屏捕获期间代替该显示器常规屏幕特效的预设或特效池。"
+
+msgid "Choose the shared easing curve by name or enter Bézier or spring parameters."
+msgstr "按名称选择共用缓动曲线，或输入贝塞尔曲线或弹簧曲线参数。"
+
+msgid "Choose the symbol color of the close button at rest."
+msgstr "选择关闭按钮在静止时的图标颜色。"
+
+msgid "Choose the symbol color of the maximize button at rest."
+msgstr "选择最大化按钮在静止时的图标颜色。"
+
+msgid "Choose the symbol color of the minimize button at rest."
+msgstr "选择最小化按钮在静止时的图标颜色。"
+
+msgid "Choose the symbol color when the close button is hovered or pressed."
+msgstr "选择关闭按钮在悬停或按下时的图标颜色。"
+
+msgid "Choose the symbol color when the maximize button is hovered or pressed."
+msgstr "选择最大化按钮在悬停或按下时的图标颜色。"
+
+msgid "Choose the symbol color when the minimize button is hovered or pressed."
+msgstr "选择最小化按钮在悬停或按下时的图标颜色。"
+
+msgid "Choose the text color for tabs that are neither active nor requesting attention."
+msgstr "选择未激活且未请求关注的标签页的文字颜色。"
+
+msgid "Choose the text color of a hidden tab requesting attention."
+msgstr "选择请求关注的隐藏标签页的文字颜色。"
+
+msgid "Choose the text color of the active tab in a column without focus."
+msgstr "选择无焦点的列中活动标签页的文字颜色。"
+
+msgid "Choose the text color of the active tab in the focused column."
+msgstr "选择有焦点的列中活动标签页的文字颜色。"
+
+msgid "Choose the tint over the desktop behind the overview."
+msgstr "选择叠加在概览后方桌面上的色调。"
+
+msgid "Choose the title bar background color of the focused window."
+msgstr "选择有焦点窗口的标题栏背景颜色。"
+
+msgid "Choose the title bar background color of windows without focus."
+msgstr "选择无焦点窗口的标题栏背景颜色。"
+
+msgid "Choose the title text color of the focused window."
+msgstr "选择有焦点窗口的标题文字颜色。"
+
+msgid "Choose the title text color of windows without focus."
+msgstr "选择无焦点窗口的标题文字颜色。"
+
+msgid "Choose the window preset or pool applied to windows by default."
+msgstr "选择默认应用于窗口的窗口特效预设或特效池。"
+
+msgid "Choose two-finger scrolling, edge scrolling, or no touchpad scrolling."
+msgstr "选择双指滚动、边缘滚动或关闭触摸板滚动。"
+
+msgid "Choose what changes when you press the other main mouse button during a drag and then drop the window."
+msgstr "选择在拖动中按下另一个主要鼠标按键、随后放下窗口时的行为。"
+
+msgid "Choose what the shader draws the effect on."
+msgstr "选择着色器绘制特效的对象。"
+
+msgid "Choose when Umbriel draws its own title bar."
+msgstr "选择 Umbriel 何时绘制标题栏。"
+
+msgid "Choose when adaptive refresh is active on this display."
+msgstr "选择此显示器何时启用自适应刷新。"
+
+msgid "Choose when the display switches to HDR."
+msgstr "选择此显示器何时切换到 HDR。"
+
+msgid "Choose when the layout moves the focused column to the center of the viewport."
+msgstr "选择布局何时将获得焦点的列移到视口中央。"
+
+msgid "Choose when to draw the minimize, maximize, and close symbols."
+msgstr "选择何时绘制最小化、最大化和关闭图标。"
+
+msgid "Choose whether a second Mod + right-click on the same window toggles maximization."
+msgstr "选择在同一个窗口上再次按 Mod + 鼠标右键时是否切换最大化状态。"
+
+msgid "Choose whether a tap-and-drag continues after you lift your finger."
+msgstr "选择轻触拖动时抬起手指后是否继续拖动。"
+
+msgid "Choose whether a touchpad press uses finger position or the number of fingers to determine the button."
+msgstr "选择按压触摸板时按手指位置还是按手指数判定鼠标按键。"
+
+msgid "Choose whether new scrolling columns and main areas show windows together or start as tab groups."
+msgstr "选择新滚动列和主窗口区域是同时显示各个窗口，还是从一开始就组成标签页组。"
+
+msgid "Choose whether new windows open floating or tiled."
+msgstr "选择新窗口以浮动还是平铺方式打开。"
+
+msgid "Choose whether the opening window's column stacks its windows or groups them as tabs."
+msgstr "选择打开窗口时，其所在列是堆叠显示窗口还是将窗口组成标签页组。"
+
+msgid "Choose whether to favor the least-used preset, cycle through the list, or pick randomly."
+msgstr "选择优先使用当前使用数最少的预设、按列表循环选择或随机选择。"
+
+msgid "Choose whether to use the shared blur cache or blur the live content behind the surface."
+msgstr "选择使用共用的模糊缓存，或实时模糊表面后方的内容。"
+
+msgid "Choose which kinds of new windows make an existing fullscreen window on the workspace leave fullscreen."
+msgstr "选择哪些新窗口会使同一工作区中现有的全屏窗口退出全屏。"
+
+msgid "Choose which modifier the Mod key in shortcuts represents."
+msgstr "选择快捷键中的 Mod 所代表的修饰键。"
+
+msgid "Clear runtime state and resolve configuration"
+msgstr "清除运行时设置并重新应用配置"
+
+msgid "Click method"
+msgstr "点击方式"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Close a tab by middle-clicking it in the tab bar."
+msgstr "在标签栏上用鼠标中键单击标签页可将其关闭。"
+
+msgid "Close button background"
+msgstr "关闭按钮背景"
+
+msgid "Close symbol"
+msgstr "关闭图标"
+
+msgid "Close symbol on hover"
+msgstr "关闭图标悬停颜色"
+
+msgid "Close tabs with middle click"
+msgstr "鼠标中键关闭标签页"
+
+msgid "Close the focused window, or the given window"
+msgstr "关闭有焦点或指定的窗口"
+
+msgid "Close the workspace overview"
+msgstr "关闭工作区概览"
+
+msgid "Closing animation style"
+msgstr "关闭动画样式"
+
+msgid "Closing scale"
+msgstr "关闭时的缩放比例"
+
+msgid "Colors"
+msgstr "颜色"
+
+msgid "Command when opened empty"
+msgstr "打开空暂存区时执行的命令"
+
+msgid "Commands to run at startup"
+msgstr "启动时运行的命令"
+
+msgid "Compositor shortcuts"
+msgstr "合成器快捷键"
+
+msgid "Configure a display by connector or monitor identity."
+msgstr "按接口或显示器标识配置显示器。"
+
+msgid "Confine pointer to window"
+msgstr "将指针限制在窗口内"
+
+msgid "Continue from the opposite end when a next or previous tab action reaches the end of a group."
+msgstr "切换到下一个或上一个标签页时，允许在组的首尾之间循环。"
+
+msgid "Coupling between points"
+msgstr "相邻点耦合强度"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Custom Bézier curves"
+msgstr "自定义贝塞尔曲线"
+
+msgid "Custom spring curves"
+msgstr "自定义弹簧曲线"
+
+msgid "Cycle in order"
+msgstr "按顺序循环"
+
+msgid "Cycle the current or named border pool"
+msgstr "在当前或指定边框特效池中切换预设"
+
+msgid "Cycle the current or named cursor pool"
+msgstr "在当前或指定指针特效池中切换预设"
+
+msgid "Cycle the current or named screen pool"
+msgstr "在当前或指定屏幕特效池中切换预设"
+
+msgid "Cycle the current or named window pool"
+msgstr "在当前或指定窗口特效池中切换预设"
+
+msgid "Cycle the focused area's primary extent through presets"
+msgstr "按预设循环调整有焦点区域在主轴上的尺寸"
+
+msgid "Cycle the focused area's secondary extent through presets"
+msgstr "按预设循环调整有焦点区域在副轴上的尺寸"
+
+msgid "Cycle the primary extent presets in reverse"
+msgstr "按相反顺序循环切换主轴尺寸预设"
+
+msgid "Cycle the secondary extent presets in reverse"
+msgstr "按相反顺序循环切换副轴尺寸预设"
+
+msgid "DRM devices"
+msgstr "DRM 设备"
+
+msgid "Damping ratio"
+msgstr "阻尼比"
+
+msgid "Darken the content below the layer on its display."
+msgstr "使此显示器上位于图层下方的内容变暗。"
+
+msgid "Darken the content below the window on its display."
+msgstr "使此显示器上位于窗口下方的内容变暗。"
+
+msgid "Default animation curve"
+msgstr "默认动画曲线"
+
+msgid "Default animation duration"
+msgstr "默认动画时长"
+
+msgid "Default effects"
+msgstr "默认特效"
+
+msgid "Default group display"
+msgstr "默认分组显示方式"
+
+msgid "Define a named shader effect and configure the options for its type."
+msgstr "定义具名着色器特效，并配置该类型的选项。"
+
+msgid "Deform windows while dragging"
+msgstr "拖动时让窗口变形"
+
+msgid "Demote the last master window to the stack"
+msgstr "将最后一个主窗口移到堆叠区"
+
+msgid "Desktop tint"
+msgstr "桌面色调"
+
+msgid "Dim content behind"
+msgstr "使后方内容变暗"
+
+msgid "Direct scanout"
+msgstr "直接扫描输出"
+
+msgid "Disable touchpad while typing"
+msgstr "打字时禁用触摸板"
+
+msgid "Disable with an external mouse"
+msgstr "连接外接鼠标时禁用"
+
+msgid "Display position"
+msgstr "显示器位置"
+
+msgid "Display scale"
+msgstr "显示器缩放比例"
+
+msgid "Display settings"
+msgstr "显示器设置"
+
+msgid "Displays"
+msgstr "显示器"
+
+msgid "Do nothing"
+msgstr "不执行操作"
+
+msgid "Drag damping"
+msgstr "拖动阻尼"
+
+msgid "Drag lock"
+msgstr "拖动锁定"
+
+msgid "Drag physics"
+msgstr "拖动物理效果"
+
+msgid "Draw a colored background behind each button symbol."
+msgstr "在每个按钮图标后面绘制彩色背景。"
+
+msgid "Draw fullscreen windows over the backdrop and ignore opacity overrides from window rules."
+msgstr "在底衬上绘制全屏窗口，并忽略窗口规则中的不透明度覆盖设置。"
+
+msgid "Draw shadows behind tiled and floating windows."
+msgstr "在平铺窗口和浮动窗口后方绘制阴影。"
+
+msgid "Draw the pointer on a hardware cursor plane when available."
+msgstr "硬件光标平面可用时，在该平面上绘制指针。"
+
+msgid "Drawing tablet"
+msgstr "绘图板"
+
+msgid "Drop target preview"
+msgstr "放置目标预览"
+
+msgid "Duration"
+msgstr "时长"
+
+msgid "Dwindle"
+msgstr "递归分割（Dwindle）"
+
+msgid "Dynamic workspaces"
+msgstr "动态工作区"
+
+msgid "Easing curve"
+msgstr "缓动曲线"
+
+msgid "Edge scroll delay"
+msgstr "边缘滚动延迟"
+
+msgid "Edge scroll zone"
+msgstr "边缘滚动触发区域"
+
+msgid "Edge scrolling"
+msgstr "边缘滚动"
+
+msgid "Edge scrolling while dragging"
+msgstr "拖动时边缘滚动"
+
+msgid "Effect frame rate limit"
+msgstr "特效帧率上限"
+
+msgid "Effect pools"
+msgstr "特效池"
+
+msgid "Effect presets"
+msgstr "特效预设"
+
+msgid "Effect type"
+msgstr "特效类型"
+
+msgid "Effects"
+msgstr "特效"
+
+msgid "Enable Num Lock when the first eligible keyboard initializes the session's lock state."
+msgstr "首个符合条件的键盘初始化会话的锁定键状态时，启用 Num Lock。"
+
+msgid "Enable Xwayland"
+msgstr "启用 Xwayland"
+
+msgid "Enable animations"
+msgstr "启用动画"
+
+msgid "Enable background blur"
+msgstr "启用背景模糊"
+
+msgid "Enable device"
+msgstr "启用设备"
+
+msgid "Enable display"
+msgstr "启用显示器"
+
+msgid "Enable drawing tablet"
+msgstr "启用绘图板"
+
+msgid "Enable edge scrolling"
+msgstr "启用边缘滚动"
+
+msgid "Enable hot corner"
+msgstr "启用热角"
+
+msgid "Enable touchpad"
+msgstr "启用触摸板"
+
+msgid "Enable touchscreen"
+msgstr "启用触摸屏"
+
+msgid "Enable transition"
+msgstr "启用过渡动画"
+
+msgid "Enter PCI addresses to exclude, in a form such as 0000:01:1f.7."
+msgstr "输入要排除的 PCI 地址，例如 0000:01:1f.7。"
+
+msgid "Enter XKB options such as caps:escape or compose:ralt."
+msgstr "输入 caps:escape 或 compose:ralt 等 XKB 选项。"
+
+msgid "Enter a Pango font description, such as Sans 10."
+msgstr "输入 Pango 字体描述，例如 Sans 10。"
+
+msgid "Enter a connector or monitor name to report as primary to X11 applications. Leave empty to let X11 manage the selection."
+msgstr "输入要向 X11 应用报告为主显示器的接口或显示器名称。留空则由 X11 管理选择。"
+
+msgid "Enter a mode such as 2560x1440@165, or use highest_refresh or highest_resolution. Leave unset to use the preferred mode."
+msgstr "输入 2560x1440@165 等显示模式，或使用 highest_refresh 或 highest_resolution。未设置时使用首选模式。"
+
+msgid "Enter a single multiplier for both axes or set a separate multiplier for each axis."
+msgstr "输入一个倍数用于两个方向，或为每个方向分别设置倍数。"
+
+msgid "Enter a submap layer, or leave one with 'reset'"
+msgstr "进入快捷键层，或用 reset 返回上一层"
+
+msgid "Enter a unique name to use in window rules and scratchpad actions. The name default is reserved."
+msgstr "输入一个唯一名称，供窗口规则和暂存区操作引用。default 为保留名称。"
+
+msgid "Enter absolute paths to DRM card or render nodes that Umbriel should ignore."
+msgstr "输入 Umbriel 应忽略的 DRM 显卡节点或渲染节点的绝对路径。"
+
+msgid "Enter an Xcursor theme name. Leave empty to use the environment's theme."
+msgstr "输入 Xcursor 主题名称。留空则使用环境中设置的主题。"
+
+msgid "Enter an action supported by keyboard shortcuts, such as overview-open."
+msgstr "输入可用于键盘快捷键的操作，例如 overview-open。"
+
+msgid "Enter one XKB variant per layout in the same order, separated by commas."
+msgstr "按布局顺序输入各布局对应的 XKB 变体，以逗号分隔。"
+
+msgid "Enter one or more XKB layout codes separated by commas. Leave empty to use the system keymap."
+msgstr "输入一个或多个 XKB 布局代码，以逗号分隔。留空则使用系统键位映射。"
+
+msgid "Enter one or more regular expressions for the layer surface namespace."
+msgstr "输入一个或多个正则表达式，匹配图层表面的命名空间。"
+
+msgid "Enter one or more regular expressions to match a tag set by the application on this window."
+msgstr "输入一个或多个正则表达式，匹配应用为此窗口设置的标签。"
+
+msgid "Enter one or more regular expressions to match the window title."
+msgstr "输入一个或多个正则表达式，匹配窗口标题。"
+
+msgid "Enter one or more regular expressions to match the window's application ID."
+msgstr "输入一个或多个正则表达式，匹配窗口的应用 ID。"
+
+msgid "Enter patterns for the window's display. An opening window uses the display chosen by its placement rules."
+msgstr "输入用于匹配窗口所在显示器的正则表达式。窗口打开时使用放置规则所选的显示器。"
+
+msgid "Enter regular expressions that match the complete application ID reported by the sandbox engine."
+msgstr "输入匹配沙盒引擎所报告完整应用 ID 的正则表达式。"
+
+msgid "Enter regular expressions that match the complete sandbox engine identifier."
+msgstr "输入匹配完整沙盒引擎标识符的正则表达式。"
+
+msgid "Enter shell commands to launch once when the Umbriel session starts."
+msgstr "输入启动 Umbriel 会话时运行一次的 shell 命令。"
+
+msgid "Enter the XKB model code for the keyboard."
+msgstr "输入键盘的 XKB 型号代码。"
+
+msgid "Enter the connector or monitor name where the window should open."
+msgstr "输入窗口应在哪个显示接口或显示器上打开。"
+
+msgid "Enter the exact device name reported by libinput list-devices."
+msgstr "输入 libinput list-devices 报告的设备名称，区分大小写。"
+
+msgid "Enter the fractions used when cycling the window size along either layout axis. Fractions above 1 apply only to scrolling columns."
+msgstr "输入沿任一布局轴循环调整窗口尺寸时使用的比例。大于 1 的比例仅适用于滚动列。"
+
+msgid "Enter the layer to activate after the action, or use reset to return to the previous layer."
+msgstr "输入操作执行后要进入的快捷键层，或用 reset 返回上一层。"
+
+msgid "Enter the name or one-based position of the workspace where the window should open."
+msgstr "输入窗口要在哪个工作区打开，可使用名称或从 1 开始的序号。"
+
+msgid "Enter the names of distinct presets of this type in the order they should be considered."
+msgstr "输入同类预设的名称，按选择时使用的顺序排列，每个名称只填一次。"
+
+msgid "Enter the path to the GLSL source file. The preset does nothing without a shader."
+msgstr "输入 GLSL 源文件的路径。没有着色器时，预设不会产生特效。"
+
+msgid "Enter the preferred keys for the overview's shortcut badges in order."
+msgstr "按顺序输入概览快捷键标记优先使用的按键。"
+
+msgid "Enter the six coefficients of the libinput calibration matrix."
+msgstr "输入 libinput 校准矩阵的六个系数。"
+
+msgid "Enter the text value to set for this environment variable at session startup."
+msgstr "输入会话启动时要为此环境变量设置的文本值。"
+
+msgid "Enter x1, y1, x2, and y2 in that order. Both x coordinates must be between 0 and 1."
+msgstr "依次输入 x1、y1、x2 和 y2。两个 x 坐标都必须介于 0 和 1 之间。"
+
+msgid "Environment variables"
+msgstr "环境变量"
+
+msgid "Error color"
+msgstr "错误颜色"
+
+msgid "Exclude from screenshots and recordings"
+msgstr "从截图和录屏中排除此窗口"
+
+msgid "Expose the primary selection so applications can paste selected text with the middle mouse button."
+msgstr "提供主选区，让应用可以用鼠标中键粘贴选中的文本。"
+
+msgid "Fade"
+msgstr "淡入淡出"
+
+msgid "Fade between the opacity and blur settings selected by window rules when focus changes."
+msgstr "焦点变化时，在窗口规则指定的不透明度和模糊效果之间渐变。"
+
+msgid "Fade the shade over a window when an attached modal dialog opens or closes."
+msgstr "附加在窗口上的模态对话框打开或关闭时，淡入或淡出窗口上的遮罩。"
+
+msgid "Finger count"
+msgstr "按手指数"
+
+msgid "Flat"
+msgstr "恒定"
+
+msgid "Flip the tablet orientation for left-handed use."
+msgstr "翻转绘图板方向，方便左手使用。"
+
+msgid "Float or tile the focused window, or the given window"
+msgstr "将有焦点或指定的窗口在浮动和平铺之间切换"
+
+msgid "Floating height fraction"
+msgstr "浮动窗口高度比例"
+
+msgid "Floating height in pixels"
+msgstr "浮动窗口像素高度"
+
+msgid "Floating position and size"
+msgstr "浮动窗口位置和尺寸"
+
+msgid "Floating width fraction"
+msgstr "浮动窗口宽度比例"
+
+msgid "Floating width in pixels"
+msgstr "浮动窗口像素宽度"
+
+msgid "Floating windows"
+msgstr "浮动窗口"
+
+msgid "Focus a tab of the focused tab group by its position"
+msgstr "按位置聚焦当前标签页组中的标签页"
+
+msgid "Focus a window, revealing it from a hidden scratchpad"
+msgstr "聚焦指定窗口，如果窗口位于隐藏的暂存区则显示它"
+
+msgid "Focus down, or the next workspace at the edge"
+msgstr "向下切换焦点，到达边缘时切换到下一个工作区"
+
+msgid "Focus down, or the output below at the edge"
+msgstr "向下切换焦点，到达边缘时聚焦下方的显示器"
+
+msgid "Focus follows pointer"
+msgstr "焦点跟随指针"
+
+msgid "Focus left, or the output left at the edge"
+msgstr "向左切换焦点，到达边缘时聚焦左侧的显示器"
+
+msgid "Focus on activation request"
+msgstr "响应激活请求时聚焦"
+
+msgid "Focus on opening"
+msgstr "打开时聚焦"
+
+msgid "Focus or reveal a window and warp the cursor to it"
+msgstr "聚焦或显示指定窗口，并将指针移到该窗口"
+
+msgid "Focus right, or the output right at the edge"
+msgstr "向右切换焦点，到达边缘时聚焦右侧的显示器"
+
+msgid "Focus the first column in the workspace"
+msgstr "聚焦工作区中的第一列"
+
+msgid "Focus the last column in the workspace"
+msgstr "聚焦工作区中的最后一列"
+
+msgid "Focus the last window of the opposite floating state"
+msgstr "在浮动和非浮动窗口之间切换焦点，聚焦另一类中上次有焦点的窗口"
+
+msgid "Focus the next output, wrapping around"
+msgstr "聚焦下一个显示器，到达末尾时回到开头"
+
+msgid "Focus the next tab in the focused tab group"
+msgstr "聚焦当前标签页组中的下一个标签页"
+
+msgid "Focus the next visible scratchpad window"
+msgstr "聚焦暂存区中的下一个可见窗口"
+
+msgid "Focus the next window down in the column"
+msgstr "聚焦同一列中下方的窗口"
+
+msgid "Focus the next window in layout order"
+msgstr "按布局顺序聚焦下一个窗口"
+
+msgid "Focus the next window up in the column"
+msgstr "聚焦同一列中上方的窗口"
+
+msgid "Focus the output above"
+msgstr "聚焦上方的显示器"
+
+msgid "Focus the output below"
+msgstr "聚焦下方的显示器"
+
+msgid "Focus the output to the left"
+msgstr "聚焦左侧的显示器"
+
+msgid "Focus the output to the right"
+msgstr "聚焦右侧的显示器"
+
+msgid "Focus the previous output, wrapping around"
+msgstr "聚焦上一个显示器，到达开头时回到末尾"
+
+msgid "Focus the previous tab in the focused tab group"
+msgstr "聚焦当前标签页组中的上一个标签页"
+
+msgid "Focus the previous window in layout order"
+msgstr "按布局顺序聚焦上一个窗口"
+
+msgid "Focus the previously active workspace"
+msgstr "聚焦先前活动的工作区"
+
+msgid "Focus the previously focused window"
+msgstr "聚焦先前有焦点的窗口"
+
+msgid "Focus the window to the left"
+msgstr "聚焦左侧的窗口"
+
+msgid "Focus the window to the right"
+msgstr "聚焦右侧的窗口"
+
+msgid "Focus up, or the output above at the edge"
+msgstr "向上切换焦点，到达边缘时聚焦上方的显示器"
+
+msgid "Focus up, or the previous workspace at the edge"
+msgstr "向上切换焦点，到达边缘时切换到上一个工作区"
+
+msgid "Focused inner border"
+msgstr "有焦点窗口的内侧边框"
+
+msgid "Focused title bar background"
+msgstr "有焦点窗口的标题栏背景"
+
+msgid "Focused title text"
+msgstr "有焦点窗口的标题文字"
+
+msgid "Follow the focused output"
+msgstr "跟随有焦点的显示器"
+
+msgid "Follow the focused window"
+msgstr "跟随有焦点的窗口"
+
+msgid "For any fullscreen content"
+msgstr "任何内容全屏时"
+
+msgid "For the exact application ID and shortcut ID, enter a combination such as Ctrl+Alt+T. Use an empty value to disable the shortcut."
+msgstr "针对准确的应用 ID 和快捷键 ID，输入 Ctrl+Alt+T 等按键组合。使用空值可禁用该快捷键。"
+
+msgid "Forcefully close the focused or given window's client"
+msgstr "强制关闭有焦点或指定窗口的客户端"
+
+msgid "From display EDID"
+msgstr "使用显示器 EDID"
+
+msgid "Fullscreen backdrop"
+msgstr "全屏底衬"
+
+msgid "Fullscreen on active workspace"
+msgstr "活动工作区有全屏窗口时"
+
+msgid "Fullscreen on any workspace"
+msgstr "任一工作区有全屏窗口时"
+
+msgid "GLSL shader file"
+msgstr "GLSL 着色器文件"
+
+msgid "Game"
+msgstr "游戏"
+
+msgid "Gamma 2.2"
+msgstr "伽马 2.2"
+
+msgid "Gap between bar and window"
+msgstr "标签栏与窗口的间距"
+
+msgid "Gap between buttons"
+msgstr "按钮间距"
+
+msgid "Gap between tabs"
+msgstr "标签页间距"
+
+msgid "Gap between windows"
+msgstr "窗口间距"
+
+msgid "General"
+msgstr "常规"
+
+msgid "Give the main slot to each new window as it opens."
+msgstr "每次打开新窗口时，将其放入主窗口位置。"
+
+msgid "Give the visible scratchpad control of input on its display and show a backdrop behind it."
+msgstr "让可见的暂存区接管其所在显示器的输入，并在它的后方显示底衬。"
+
+msgid "Give windows the same name to open them in one scrolling column on their workspace."
+msgstr "为窗口指定同一个列名，使其在所在工作区的同一滚动列中打开。"
+
+msgid "Grant specific Wayland capabilities to matching sandboxed applications."
+msgstr "向匹配的沙盒应用授予指定的 Wayland 能力。"
+
+msgid "Group presets of the same type so the effect can alternate between them."
+msgstr "将同类预设组成一组，以便在它们之间切换。"
+
+msgid "Grow and fade in"
+msgstr "按比例放大并淡入"
+
+msgid "HDR"
+msgstr "HDR"
+
+msgid "Hide bar for a single tab"
+msgstr "只有一个标签页时隐藏标签栏"
+
+msgid "Hide idle pointer after"
+msgstr "闲置指针隐藏延迟"
+
+msgid "Hide pointer on touch"
+msgstr "触屏时隐藏指针"
+
+msgid "Hide pointer while typing"
+msgstr "打字时隐藏指针"
+
+msgid "Hide the bar and reclaim its space when a tab group contains only one window."
+msgstr "标签页组中只有一个窗口时，隐藏标签栏并释放其占用的空间。"
+
+msgid "Hide the cursor until pointer activity"
+msgstr "隐藏指针，直到再次操作指针"
+
+msgid "Hide the focused tab group's bar; its tabs take the space"
+msgstr "隐藏当前标签页组的标签栏，将空间留给标签页"
+
+msgid "Hide the keybind cheatsheet"
+msgstr "隐藏快捷键参考"
+
+msgid "Hide the pointer when a non-modifier key is pressed."
+msgstr "按下非修饰键时隐藏指针。"
+
+msgid "Hide the pointer when you use the touchscreen."
+msgstr "使用触摸屏时隐藏指针。"
+
+msgid "Hide the scratchpad automatically when its last window closes or hides itself."
+msgstr "最后一个窗口关闭或自行隐藏时，自动隐藏暂存区。"
+
+msgid "Hide this window and its popups from screen captures and block direct capture of it."
+msgstr "在屏幕捕获中隐藏此窗口及其弹出窗口，并阻止直接捕获此窗口。"
+
+msgid "Hide when emptied"
+msgstr "清空时隐藏"
+
+msgid "Hold until the next tap"
+msgstr "保持到下次轻触"
+
+msgid "Honor an application's maximize request while its window is opening, until it acknowledges the initial layout."
+msgstr "在窗口打开期间接受应用的最大化请求，直至应用确认初始布局。"
+
+msgid "Honor maximize requests at opening"
+msgstr "接受窗口打开时的最大化请求"
+
+msgid "Honor move requests from applications, such as a drag on an application's own title bar."
+msgstr "接受应用的移动请求，例如拖动应用自身绘制的标题栏。"
+
+msgid "Horizontal"
+msgstr "水平"
+
+msgid "Horizontal position offset"
+msgstr "水平位置偏移"
+
+msgid "Horizontal scroll multiplier"
+msgstr "水平滚动倍数"
+
+msgid "Horizontal scroll sensitivity"
+msgstr "水平滚动灵敏度"
+
+msgid "Horizontal shadow offset"
+msgstr "阴影水平偏移"
+
+msgid "Hot Corners"
+msgstr "热角"
+
+msgid "Hot corner action"
+msgstr "热角操作"
+
+msgid "Ignore touchpad input while an external mouse is connected."
+msgstr "连接外接鼠标时忽略触摸板输入。"
+
+msgid "Ignore touchpad input while you type."
+msgstr "打字时忽略触摸板输入。"
+
+msgid "Ignored DRM device paths"
+msgstr "忽略的 DRM 设备路径"
+
+msgid "Ignored PCI addresses"
+msgstr "忽略的 PCI 地址"
+
+msgid "In the Dwindle layout, open new windows on the half of the focused tile closest to the pointer."
+msgstr "在递归分割布局（Dwindle）中，让新窗口占据当前有焦点的平铺区域中靠近指针的一半。"
+
+msgid "In the Stacking layout, preview and snap a window to a half or quarter of the screen when dragged to an edge or corner."
+msgstr "在层叠布局（Stacking）中，将窗口拖到边缘或角落时预览其位置，并吸附到半屏或四分之一屏的位置。"
+
+msgid "Inactive tab background"
+msgstr "非活动标签页背景"
+
+msgid "Inactive tab text"
+msgstr "非活动标签页文字"
+
+msgid "Include effects in captures"
+msgstr "捕获画面时包含特效"
+
+msgid "Include this display in the desktop."
+msgstr "让此显示器参与桌面显示。"
+
+msgid "Include window, screen, and pointer effects in supported captures. Border effects always appear."
+msgstr "在支持的画面捕获中包含窗口、屏幕和指针特效。边框特效始终包含在内。"
+
+msgid "Indicators only"
+msgstr "仅显示指示标记"
+
+msgid "Initial column size fraction"
+msgstr "列初始尺寸比例"
+
+msgid "Initial column size in pixels"
+msgstr "列初始像素尺寸"
+
+msgid "Initial main area width"
+msgstr "主窗口区域初始宽度"
+
+msgid "Initial scrolling column size"
+msgstr "滚动列初始尺寸"
+
+msgid "Inner border width"
+msgstr "内侧边框宽度"
+
+msgid "Input"
+msgstr "输入"
+
+msgid "Input device name"
+msgstr "输入设备名称"
+
+msgid "Insert a window joining a tab group after the active tab or at the end."
+msgstr "将加入标签页组的窗口插入活动标签页之后，或放在末尾。"
+
+msgid "Interface palette"
+msgstr "界面配色"
+
+msgid "Keep an empty workspace at the start"
+msgstr "在开头保留空工作区"
+
+msgid "Keep an empty workspace before the occupied workspaces on displays with dynamic workspaces."
+msgstr "在使用动态工作区的显示器上，在已占用的工作区之前保留一个空工作区。"
+
+msgid "Keep at least this many workspaces on a display with dynamic workspaces."
+msgstr "为采用动态工作区的显示器保留至少这么多个工作区。"
+
+msgid "Keep drawing while hidden"
+msgstr "隐藏时继续绘制"
+
+msgid "Keep each split direction fixed in the Dwindle layout as tiles change size."
+msgstr "在递归分割布局（Dwindle）中，平铺区域大小变化时保留原有的分割方向。"
+
+msgid "Keep fullscreen windows opaque"
+msgstr "保持全屏窗口不透明"
+
+msgid "Keep modal dialogs with their parent window and block input to the parent while the dialog is open."
+msgstr "让模态对话框跟随父窗口，并在对话框打开时阻止向父窗口输入。"
+
+msgid "Keep proportional size on other displays"
+msgstr "移到其他显示器时保持尺寸比例"
+
+msgid "Keep split directions"
+msgstr "保留分割方向"
+
+msgid "Keep the pointer inside the window once it is inside and the window has keyboard focus."
+msgstr "指针已位于窗口内且窗口拥有键盘焦点时，将指针限制在窗口内。"
+
+msgid "Keep this binding available when the focused application is receiving compositor shortcut keys directly."
+msgstr "有焦点的应用直接接收合成器快捷键时，仍允许触发此绑定。"
+
+msgid "Keep this scratchpad visible when switching workspaces on the same display."
+msgstr "在同一显示器上切换工作区时，让此暂存区保持可见。"
+
+msgid "Keep this shortcut available while the session is locked."
+msgstr "会话锁定时仍可使用此快捷键。"
+
+msgid "Keep window width and height proportional to the usable area when the scratchpad moves to another display."
+msgstr "暂存区移到其他显示器时，保持窗口宽高相对于可用区域的比例。"
+
+msgid "Keep windows in named collections that can be shown or hidden independently of workspaces."
+msgstr "把窗口放入具名暂存区。这些暂存区可以独立于工作区显示或隐藏。"
+
+msgid "Key combination"
+msgstr "按键组合"
+
+msgid "Key repeat delay"
+msgstr "按键重复延迟"
+
+msgid "Key repeat rate"
+msgstr "按键重复速率"
+
+msgid "Keyboard"
+msgstr "键盘"
+
+msgid "Keyboard Shortcuts"
+msgstr "键盘快捷键"
+
+msgid "Keyboard layout"
+msgstr "键盘布局"
+
+msgid "Keyboard layout variant"
+msgstr "键盘布局变体"
+
+msgid "Keyboard model"
+msgstr "键盘型号"
+
+msgid "Keyboard options"
+msgstr "键盘选项"
+
+msgid "Laptop lid"
+msgstr "笔记本电脑上盖"
+
+msgid "Layer Rules"
+msgstr "图层规则"
+
+msgid "Layer surface rules"
+msgstr "图层表面规则"
+
+msgid "Layer surface transitions"
+msgstr "图层表面过渡"
+
+msgid "Layout"
+msgstr "布局"
+
+msgid "Layout mode"
+msgstr "布局模式"
+
+msgid "Layout scroll step"
+msgstr "布局滚动步长"
+
+msgid "Least used first"
+msgstr "当前使用数最少者优先"
+
+msgid "Left"
+msgstr "左侧"
+
+msgid "Left edge space"
+msgstr "左侧预留空间"
+
+msgid "Left mouse button"
+msgstr "鼠标左键"
+
+msgid "Left, middle, right"
+msgstr "左键、中键、右键"
+
+msgid "Left, right, middle"
+msgstr "左键、右键、中键"
+
+msgid "Left-handed buttons"
+msgstr "左手按键布局"
+
+msgid "Left-handed tablet orientation"
+msgstr "绘图板左手方向"
+
+msgid "Let Set and Follow actions change a single-source share immediately. They can expose a different window or display."
+msgstr "允许设置和跟随操作立即更改单一来源的共享目标。这可能会让观看者看到其他窗口或显示器。"
+
+msgid "Let an eligible keyboard press action repeat at the configured keyboard rate and delay."
+msgstr "允许符合条件的键盘按下操作按已配置的速率和延迟重复执行。"
+
+msgid "Let applications bring their target window into view and give it focus."
+msgstr "允许应用显示要激活的窗口并将焦点移到该窗口。"
+
+msgid "Let eligible fullscreen content go directly to the display without composition."
+msgstr "允许符合条件的全屏内容跳过合成，直接输出到显示器。"
+
+msgid "Let the application ask to receive keys normally used by compositor shortcuts."
+msgstr "允许应用请求接收通常用于合成器快捷键的按键。"
+
+msgid "Let the application keep drawing when its window is hidden, such as on an inactive workspace."
+msgstr "允许应用在窗口隐藏时继续绘制，例如窗口位于非活动工作区时。"
+
+msgid "Let this corner trigger an action when the pointer rests there."
+msgstr "指针在此角落停留时触发操作。"
+
+msgid "Limit drawing to this distance around the pointer or its retained movement path. Use 0 to cover the display."
+msgstr "将绘制范围限制在指针或其保留的移动轨迹周围。设为 0 时覆盖整个显示器。"
+
+msgid "Limit frames drawn solely to animate an effect. Use 0 to follow the display refresh rate."
+msgstr "限制仅为播放特效动画而绘制画面的帧率。设为 0 时跟随显示器刷新率。"
+
+msgid "Limit how far the layout can scroll to reveal a hovered window, in viewport lengths. Use 0 for fully visible windows only."
+msgstr "以视口长度为单位，限制为显示悬停窗口而滚动的距离。设为 0 时仅对完全可见的窗口生效。"
+
+msgid "Limit how far window content can move from its resting position."
+msgstr "限制窗口内容偏离静止位置的最大距离。"
+
+msgid "Limit the number of tab slots the bar shows before overflow. Use 0 to show all tabs."
+msgstr "限制标签栏出现溢出前可显示的标签页数量。设为 0 可显示全部。"
+
+msgid "Limit the speed reached while dragging in the edge zone."
+msgstr "限制在边缘触发区域拖动时的最高滚动速度。"
+
+msgid "Limit the tablet to a display by connector or monitor name."
+msgstr "按接口或显示器名称将绘图板限制在指定显示器上。"
+
+msgid "Limit this rule to a connector or monitor name."
+msgstr "用接口或显示器名称限制此规则的适用范围。"
+
+msgid "Limit touch input to a display by connector or monitor name."
+msgstr "按接口或显示器名称将触摸输入限制在指定显示器上。"
+
+msgid "List the names of extra Wayland globals to expose to matching sandboxed applications."
+msgstr "列出向匹配的沙盒应用提供的额外 Wayland 全局接口名称。"
+
+msgid "Load these TOML files in order before applying the settings in the file that includes them."
+msgstr "按顺序读取这些 TOML 文件，再应用引用它们的文件中的设置。"
+
+msgid "Load these TOML files when present. Creating a missing optional file later reloads the configuration."
+msgstr "仅在文件存在时读取这些 TOML 文件。之后创建缺失的可选文件会触发重新加载配置。"
+
+msgid "Lock button scrolling"
+msgstr "锁定按键滚动"
+
+msgid "Main area position"
+msgstr "主窗口区域位置"
+
+msgid "Main shortcut modifier"
+msgstr "主快捷键修饰键"
+
+msgid "Make the configured accent, warning, and error colors available to the shader."
+msgstr "让着色器可以使用已配置的强调色、警告颜色和错误颜色。"
+
+msgid "Make window contents spring and wobble as you drag and release them."
+msgstr "拖动和释放窗口时，让窗口内容弹动和晃动。"
+
+msgid "Map tablet to focused display"
+msgstr "将绘图板映射到有焦点的显示器"
+
+msgid "Map tablet to focused window"
+msgstr "将绘图板映射到有焦点的窗口"
+
+msgid "Map the tablet area to the currently focused window."
+msgstr "将绘图板区域映射到当前具有焦点的窗口。"
+
+msgid "Map the tablet area to the display that currently has keyboard focus."
+msgstr "将绘图板区域映射到当前具有键盘焦点的显示器。"
+
+msgid "Master"
+msgstr "主窗口（Master）"
+
+msgid "Master layout"
+msgstr "主窗口布局（Master）"
+
+msgid "Match XDG tag"
+msgstr "匹配 XDG 标签"
+
+msgid "Match a workspace by its current position, starting at 1."
+msgstr "按工作区的当前序号匹配，从 1 开始编号。"
+
+msgid "Match any maximized state, including maximization to the edges."
+msgstr "匹配所有最大化状态，包括最大化到边缘。"
+
+msgid "Match application ID"
+msgstr "匹配应用 ID"
+
+msgid "Match content type"
+msgstr "匹配内容类型"
+
+msgid "Match dialog state"
+msgstr "匹配对话框状态"
+
+msgid "Match display"
+msgstr "匹配显示器"
+
+msgid "Match floating state"
+msgstr "匹配浮动状态"
+
+msgid "Match focus"
+msgstr "匹配焦点状态"
+
+msgid "Match fullscreen state"
+msgstr "匹配全屏状态"
+
+msgid "Match layer"
+msgstr "匹配图层"
+
+msgid "Match layer-shell surfaces such as panels, docks, and notifications to change their appearance."
+msgstr "匹配面板、程序坞和通知等 layer-shell 表面，并调整其外观。"
+
+msgid "Match lone tiled window"
+msgstr "匹配唯一平铺窗口"
+
+msgid "Match maximized state"
+msgstr "匹配最大化状态"
+
+msgid "Match maximized-to-edges state"
+msgstr "匹配最大化到边缘的状态"
+
+msgid "Match namespace"
+msgstr "匹配命名空间"
+
+msgid "Match pinned state"
+msgstr "匹配置顶状态"
+
+msgid "Match sandbox engine"
+msgstr "匹配沙盒引擎"
+
+msgid "Match sandboxed application ID"
+msgstr "匹配沙盒应用 ID"
+
+msgid "Match scratchpad membership"
+msgstr "匹配暂存区归属"
+
+msgid "Match sole window on workspace"
+msgstr "匹配工作区唯一窗口"
+
+msgid "Match startup period"
+msgstr "匹配启动时段"
+
+msgid "Match the content type reported by the window."
+msgstr "匹配窗口报告的内容类型。"
+
+msgid "Match this exact name and create the named workspace on matching displays that use dynamic workspaces."
+msgstr "匹配此名称，并在符合条件且使用动态工作区的显示器上创建同名工作区。"
+
+msgid "Match whether the application has assigned the window a parent."
+msgstr "匹配应用是否为窗口指定了父窗口。"
+
+msgid "Match whether the session is within its first 60 seconds."
+msgstr "匹配当前是否处于会话启动后的前 60 秒。"
+
+msgid "Match whether the window belongs to a scratchpad."
+msgstr "匹配窗口是否属于暂存区。"
+
+msgid "Match whether the window currently has focus."
+msgstr "匹配窗口当前是否具有焦点。"
+
+msgid "Match whether the window is floating."
+msgstr "匹配窗口是否浮动。"
+
+msgid "Match whether the window is fullscreen."
+msgstr "匹配窗口是否全屏。"
+
+msgid "Match whether the window is maximized to the edges of the usable area."
+msgstr "匹配窗口是否最大化到可用区域的边缘。"
+
+msgid "Match whether the window is pinned."
+msgstr "匹配窗口是否置顶。"
+
+msgid "Match whether this is the only window in its workspace's tiled layout."
+msgstr "匹配此窗口是否是其工作区平铺布局中的唯一窗口。"
+
+msgid "Match whether this is the only window on its workspace, including floating windows in the count."
+msgstr "匹配此窗口是否是工作区中的唯一窗口，计数时包括浮动窗口。"
+
+msgid "Match whether this window is the target of a window share or window screenshot."
+msgstr "匹配此窗口是否为窗口共享或窗口截图的目标。"
+
+msgid "Match window capture target"
+msgstr "匹配窗口捕获目标"
+
+msgid "Match window title"
+msgstr "匹配窗口标题"
+
+msgid "Match workspace layout"
+msgstr "匹配工作区布局"
+
+msgid "Maximize"
+msgstr "最大化"
+
+msgid "Maximize button background"
+msgstr "最大化按钮背景"
+
+msgid "Maximize symbol"
+msgstr "最大化图标"
+
+msgid "Maximize symbol on hover"
+msgstr "最大化图标悬停颜色"
+
+msgid "Maximize to edges"
+msgstr "最大化到边缘"
+
+msgid "Maximize within the layout"
+msgstr "在布局范围内最大化"
+
+msgid "Maximum displacement"
+msgstr "最大位移"
+
+msgid "Maximum edge scroll speed"
+msgstr "边缘滚动最高速度"
+
+msgid "Maximum scroll on hover"
+msgstr "悬停时最大滚动距离"
+
+msgid "Maximum visible tabs"
+msgstr "最多可见标签页数量"
+
+msgid "Middle mouse button"
+msgstr "鼠标中键"
+
+msgid "Minimize"
+msgstr "最小化"
+
+msgid "Minimize button background"
+msgstr "最小化按钮背景"
+
+msgid "Minimize or restore the workspace's floating windows"
+msgstr "最小化或还原工作区中的浮动窗口"
+
+msgid "Minimize symbol"
+msgstr "最小化图标"
+
+msgid "Minimize symbol on hover"
+msgstr "最小化图标悬停颜色"
+
+msgid "Minimize the focused floating window, or the given window"
+msgstr "最小化有焦点的浮动窗口或指定窗口"
+
+msgid "Minimum opacity for blur"
+msgstr "应用模糊的最低不透明度"
+
+msgid "Minimum workspace count"
+msgstr "最少工作区数量"
+
+msgid "Mirror horizontally"
+msgstr "水平镜像"
+
+msgid "Mirror, then rotate 180°"
+msgstr "镜像后旋转 180°"
+
+msgid "Mirror, then rotate 270°"
+msgstr "镜像后旋转 270°"
+
+msgid "Mirror, then rotate 90°"
+msgstr "镜像后旋转 90°"
+
+msgid "Mod + right double-click"
+msgstr "Mod + 鼠标右键双击"
+
+msgid "Modal dialog dimming"
+msgstr "模态对话框遮罩变暗"
+
+msgid "Modal scratchpad"
+msgstr "模态暂存区"
+
+msgid "Mouse"
+msgstr "鼠标"
+
+msgid "Mouse back button"
+msgstr "鼠标后退键"
+
+msgid "Mouse forward button"
+msgstr "鼠标前进键"
+
+msgid "Move down in its column, or a float to the bottom edge"
+msgstr "在列中向下移动窗口，或将浮动窗口移到底部边缘"
+
+msgid "Move down, or the column to the output below"
+msgstr "向下移动窗口，或将列移到下方的显示器"
+
+msgid "Move down, or to the next workspace at the edge"
+msgstr "向下移动，到达边缘时移到下一个工作区"
+
+msgid "Move pointer here at startup"
+msgstr "启动时将指针移到此处"
+
+msgid "Move the active or selected workspace to an output"
+msgstr "将活动或指定的工作区移到某个显示器"
+
+msgid "Move the column left, or to the output left"
+msgstr "向左移动列，或将其移到左侧的显示器"
+
+msgid "Move the column right, or to the output right"
+msgstr "向右移动列，或将其移到右侧的显示器"
+
+msgid "Move the floating window by logical pixels"
+msgstr "按逻辑像素移动浮动窗口"
+
+msgid "Move the floating window to an anchored position"
+msgstr "将浮动窗口移到相对于锚点的位置"
+
+msgid "Move the focused column one position left"
+msgstr "将有焦点的列向左移动一位"
+
+msgid "Move the focused column one position right"
+msgstr "将有焦点的列向右移动一位"
+
+msgid "Move the focused column to the first position"
+msgstr "将有焦点的列移到首位"
+
+msgid "Move the focused column to the last position"
+msgstr "将有焦点的列移到末位"
+
+msgid "Move the focused column to the next workspace"
+msgstr "将有焦点的列移到下一个工作区"
+
+msgid "Move the focused column to the output above"
+msgstr "将有焦点的列移到上方的显示器"
+
+msgid "Move the focused column to the output below"
+msgstr "将有焦点的列移到下方的显示器"
+
+msgid "Move the focused column to the output left"
+msgstr "将有焦点的列移到左侧的显示器"
+
+msgid "Move the focused column to the output right"
+msgstr "将有焦点的列移到右侧的显示器"
+
+msgid "Move the focused column to the previous workspace"
+msgstr "将有焦点的列移到上一个工作区"
+
+msgid "Move the focused column to the selected workspace"
+msgstr "将有焦点的列移到选定的工作区"
+
+msgid "Move the focused tab one place earlier among its tabs"
+msgstr "将当前标签页向前移动一位"
+
+msgid "Move the focused tab one place later among its tabs"
+msgstr "将当前标签页向后移动一位"
+
+msgid "Move the focused window into a scratchpad"
+msgstr "将有焦点的窗口移入暂存区"
+
+msgid "Move the focused window left, or a float to the left edge"
+msgstr "向左移动有焦点的窗口，或将浮动窗口移到左侧边缘"
+
+msgid "Move the focused window right, or a float to the right edge"
+msgstr "向右移动有焦点的窗口，或将浮动窗口移到右侧边缘"
+
+msgid "Move the focused window to or from a scratchpad"
+msgstr "将有焦点的窗口移入暂存区或从中还原"
+
+msgid "Move the focused window to the next output"
+msgstr "将有焦点的窗口移到下一个显示器"
+
+msgid "Move the focused window to the next workspace"
+msgstr "将有焦点的窗口移到下一个工作区"
+
+msgid "Move the focused window to the next workspace silently"
+msgstr "将有焦点的窗口移到下一个工作区并留在当前工作区"
+
+msgid "Move the focused window to the output above"
+msgstr "将有焦点的窗口移到上方的显示器"
+
+msgid "Move the focused window to the output below"
+msgstr "将有焦点的窗口移到下方的显示器"
+
+msgid "Move the focused window to the output left"
+msgstr "将有焦点的窗口移到左侧的显示器"
+
+msgid "Move the focused window to the output right"
+msgstr "将有焦点的窗口移到右侧的显示器"
+
+msgid "Move the focused window to the previous output"
+msgstr "将有焦点的窗口移到上一个显示器"
+
+msgid "Move the focused window to the previous workspace"
+msgstr "将有焦点的窗口移到上一个工作区"
+
+msgid "Move the focused window to the previous workspace silently"
+msgstr "将有焦点的窗口移到上一个工作区并留在当前工作区"
+
+msgid "Move the focused window to the selected workspace"
+msgstr "将有焦点的窗口移到选定的工作区"
+
+msgid "Move the focused window to the selected workspace silently"
+msgstr "将有焦点的窗口移到选定的工作区并留在当前工作区"
+
+msgid "Move the focused workspace down the list"
+msgstr "将有焦点的工作区在列表中下移"
+
+msgid "Move the focused workspace up the list"
+msgstr "将有焦点的工作区在列表中上移"
+
+msgid "Move the pointer to the window focused using the keyboard."
+msgstr "使用键盘切换窗口焦点时，将指针移到该窗口。"
+
+msgid "Move the shadow horizontally relative to its window."
+msgstr "相对于窗口水平移动阴影。"
+
+msgid "Move the shadow vertically relative to its window."
+msgstr "相对于窗口垂直移动阴影。"
+
+msgid "Move the workspace to the next output"
+msgstr "将工作区移到下一个显示器"
+
+msgid "Move the workspace to the output above"
+msgstr "将工作区移到上方的显示器"
+
+msgid "Move the workspace to the output below"
+msgstr "将工作区移到下方的显示器"
+
+msgid "Move the workspace to the output left"
+msgstr "将工作区移到左侧的显示器"
+
+msgid "Move the workspace to the output right"
+msgstr "将工作区移到右侧的显示器"
+
+msgid "Move the workspace to the previous output"
+msgstr "将工作区移到上一个显示器"
+
+msgid "Move up in its column, or a float to the top edge"
+msgstr "在列中向上移动窗口，或将浮动窗口移到顶部边缘"
+
+msgid "Move up, or the column to the output above"
+msgstr "向上移动窗口，或将列移到上方的显示器"
+
+msgid "Move up, or to the previous workspace at the edge"
+msgstr "向上移动，到达边缘时移到上一个工作区"
+
+msgid "Multiply the brightness of the blurred background by this value."
+msgstr "将模糊背景的亮度乘以此值。"
+
+msgid "Multiply the color saturation of the blurred background by this value."
+msgstr "将模糊背景的色彩饱和度乘以此值。"
+
+msgid "Multiply the contrast of the blurred background by this value."
+msgstr "将模糊背景的对比度乘以此值。"
+
+msgid "NVIDIA synchronization workaround"
+msgstr "NVIDIA 同步变通方案"
+
+msgid "Name cubic Bézier curves for use in animation settings."
+msgstr "为三次贝塞尔曲线命名，以便在动画设置中使用。"
+
+msgid "Name spring curves for use in animation settings. Their parameters determine the duration."
+msgstr "为弹簧曲线命名，以便在动画设置中使用。动画时长由曲线参数决定。"
+
+msgid "Named scratchpads"
+msgstr "具名暂存区"
+
+msgid "Native display gamut"
+msgstr "显示器原生色域"
+
+msgid "Native resolution for X11"
+msgstr "X11 原生分辨率"
+
+msgid "Natural scrolling"
+msgstr "自然滚动"
+
+msgid "Never"
+msgstr "从不"
+
+msgid "New tab position"
+msgstr "新标签页位置"
+
+msgid "New windows that exit fullscreen"
+msgstr "使现有窗口退出全屏的新窗口"
+
+msgid "No animation"
+msgstr "无动画"
+
+msgid "No color profile"
+msgstr "无色彩配置文件"
+
+msgid "No scrolling"
+msgstr "不滚动"
+
+msgid "Normal orientation"
+msgstr "正常方向"
+
+msgid "Off"
+msgstr "关闭"
+
+msgid "On"
+msgstr "开启"
+
+msgid "On every pointer movement"
+msgstr "指针每次移动时"
+
+msgid "On lid close"
+msgstr "合上上盖时"
+
+msgid "On lid open"
+msgstr "打开上盖时"
+
+msgid "One layout for the session"
+msgstr "整个会话共用布局"
+
+msgid "Only on application request"
+msgstr "仅在应用请求时显示"
+
+msgid "Only when the strip overflows"
+msgstr "仅当列超出视口时"
+
+msgid "Opacity while dragging"
+msgstr "拖动时的不透明度"
+
+msgid "Open floating"
+msgstr "以浮动方式打开"
+
+msgid "Open fullscreen"
+msgstr "以全屏方式打开"
+
+msgid "Open in scratchpad"
+msgstr "在暂存区打开"
+
+msgid "Open maximized"
+msgstr "以最大化方式打开"
+
+msgid "Open maximized to edges"
+msgstr "打开时最大化到边缘"
+
+msgid "Open new windows in the main area"
+msgstr "在主窗口区域打开新窗口"
+
+msgid "Open on display"
+msgstr "在指定显示器上打开"
+
+msgid "Open on workspace"
+msgstr "在指定工作区打开"
+
+msgid "Open or close the workspace overview"
+msgstr "打开或关闭工作区概览"
+
+msgid "Open pinned"
+msgstr "以置顶方式打开"
+
+msgid "Open the list of active shortcuts when Umbriel starts."
+msgstr "启动 Umbriel 时打开当前可用的快捷键列表。"
+
+msgid "Open the window maximized across the usable area, ignoring layout reservations, gaps, and borders."
+msgstr "打开窗口时在整个可用区域内最大化，忽略布局预留空间、间距和边框。"
+
+msgid "Open the window maximized within the layout's gaps."
+msgstr "打开窗口时在保留布局间距的范围内最大化。"
+
+msgid "Open the window pinned above regular windows."
+msgstr "打开窗口时将其置于普通窗口上方。"
+
+msgid "Open the workspace overview"
+msgstr "打开工作区概览"
+
+msgid "Opening animation style"
+msgstr "打开动画样式"
+
+msgid "Opening column display"
+msgstr "打开时的列显示方式"
+
+msgid "Opening destination and state"
+msgstr "打开位置和初始状态"
+
+msgid "Opening scale"
+msgstr "打开时的缩放比例"
+
+msgid "Optional configuration files"
+msgstr "可选的配置文件"
+
+msgid "Orientation"
+msgstr "方向"
+
+msgid "Other mouse button during a drag"
+msgstr "拖动时按另一鼠标按键"
+
+msgid "Outer border width"
+msgstr "外侧边框宽度"
+
+msgid "Outer window border"
+msgstr "窗口外侧边框"
+
+msgid "Overlay layer"
+msgstr "覆盖层"
+
+msgid "Override defaults for an individual keyboard, mouse, or touchpad."
+msgstr "覆盖单个键盘、鼠标或触摸板的默认设置。"
+
+msgid "Override the border effect with a preset or pool, or enter off to disable it."
+msgstr "使用预设或特效池覆盖边框特效，或输入 off 将其关闭。"
+
+msgid "Override the buttons and their order from the title toward the outer edge. An empty list hides all buttons."
+msgstr "覆盖按钮及其从标题到外边缘的顺序。空列表会隐藏所有按钮。"
+
+msgid "Override the display's HDR policy for the matching window."
+msgstr "为匹配的窗口覆盖显示器的 HDR 策略。"
+
+msgid "Override the display's VRR policy while the matching window has focus."
+msgstr "匹配的窗口具有焦点时，覆盖显示器的 VRR 策略。"
+
+msgid "Override the inner border color while a matching window has focus."
+msgstr "覆盖匹配窗口获得焦点时的内侧边框颜色。"
+
+msgid "Override the inner border color while a matching window is unfocused."
+msgstr "覆盖匹配窗口失去焦点时的内侧边框颜色。"
+
+msgid "Override the inner border width for matching windows."
+msgstr "覆盖匹配窗口的内侧边框宽度。"
+
+msgid "Override the key combinations for shortcuts registered by a specific application."
+msgstr "覆盖指定应用已注册的快捷键组合。"
+
+msgid "Override the outer border color for matching windows."
+msgstr "覆盖匹配窗口的外侧边框颜色。"
+
+msgid "Override the outer border width for matching windows."
+msgstr "覆盖匹配窗口的外侧边框宽度。"
+
+msgid "Override the radius of the decorated window's corners."
+msgstr "覆盖装饰后窗口的圆角半径。"
+
+msgid "Override the window effect with a preset or pool, or enter off to disable it."
+msgstr "使用预设或特效池覆盖窗口特效，或输入 off 将其关闭。"
+
+msgid "Override when Umbriel draws a title bar for matching windows."
+msgstr "指定 Umbriel 何时为匹配的窗口绘制标题栏。"
+
+msgid "Override whether a border effect is shown while the window is unfocused."
+msgstr "指定窗口没有焦点时是否显示边框特效。"
+
+msgid "Override whether a modal dialog can attach to its parent window."
+msgstr "指定是否允许模态对话框附加到其父窗口。"
+
+msgid "Override whether an application can reveal this window and give it focus by requesting activation."
+msgstr "指定应用能否通过激活请求显示此窗口并使其获得焦点。"
+
+msgid "Override whether matching windows have a shadow."
+msgstr "指定是否为匹配的窗口绘制阴影。"
+
+msgid "Override whether the window receives focus when it opens."
+msgstr "指定窗口打开时是否获得焦点。"
+
+msgid "Overview"
+msgstr "概览"
+
+msgid "Overview colors"
+msgstr "概览颜色"
+
+msgid "Overview transitions"
+msgstr "概览过渡"
+
+msgid "Overview workspace scrolling curve"
+msgstr "概览工作区滚动曲线"
+
+msgid "Pan the strip while the bound button is held"
+msgstr "按住所绑定的鼠标按键时拖动滚动区域"
+
+msgid "Panel and banner background"
+msgstr "面板和横幅背景"
+
+msgid "Parent window dimming"
+msgstr "父窗口变暗程度"
+
+msgid "Paste selection with middle click"
+msgstr "用鼠标中键粘贴选中文本"
+
+msgid "Pause the screencast and stop following"
+msgstr "暂停屏幕共享并停止跟随"
+
+msgid "Per-device overrides"
+msgstr "按设备覆盖"
+
+msgid "Photo"
+msgstr "照片"
+
+msgid "Pin the focused window above other windows"
+msgstr "将有焦点的窗口置于其他窗口上方"
+
+msgid "Pinned windows"
+msgstr "置顶窗口"
+
+msgid "Place new stack windows at the top. Turn off to add them at the bottom."
+msgstr "将新窗口放在堆叠区顶部。关闭后则放在底部。"
+
+msgid "Place the bar on an edge of the tab group. Side bars list the tabs vertically."
+msgstr "将标签栏放在标签页组的一侧边缘。位于左右两侧的标签栏纵向排列标签页。"
+
+msgid "Place the buttons on the left or right of the title bar."
+msgstr "将按钮放在标题栏左侧或右侧。"
+
+msgid "Place the main area on the left, on the right, or in the center between two stacks."
+msgstr "将主窗口区域放在左侧、右侧或两组堆叠窗口之间。"
+
+msgid "Place the pointer at the center of this display when Umbriel starts."
+msgstr "启动 Umbriel 时将指针放在此显示器的中央。"
+
+msgid "Place the stacking window in a half or quarter"
+msgstr "将层叠布局（Stacking）中的窗口放到半屏或四分之一屏的位置"
+
+msgid "Place workspaces above one another or side by side. The scrolling layout runs along the perpendicular axis."
+msgstr "上下或左右排列工作区。滚动布局沿与排列方向垂直的轴滚动。"
+
+msgid "Pointer"
+msgstr "指针"
+
+msgid "Pointer acceleration"
+msgstr "指针加速"
+
+msgid "Pointer effect"
+msgstr "指针特效"
+
+msgid "Pointer effect radius"
+msgstr "指针特效半径"
+
+msgid "Pointer follows keyboard focus"
+msgstr "指针跟随键盘焦点"
+
+msgid "Pointer size"
+msgstr "指针大小"
+
+msgid "Pointer speed"
+msgstr "指针速度"
+
+msgid "Pointer theme"
+msgstr "指针主题"
+
+msgid "Position anchor"
+msgstr "位置锚点"
+
+msgid "Position within named column"
+msgstr "具名列内的顺序"
+
+msgid "Power off one output, or every output when bare"
+msgstr "关闭指定显示器的电源，省略参数时关闭全部显示器"
+
+msgid "Power on one output, or every output when bare"
+msgstr "打开指定显示器的电源，省略参数时打开全部显示器"
+
+msgid "Prefer compositor decorations"
+msgstr "优先使用合成器装饰"
+
+msgid "Preferred overview keys"
+msgstr "概览首选按键"
+
+msgid "Preset selection"
+msgstr "预设选择方式"
+
+msgid "Presets in pool"
+msgstr "特效池中的预设"
+
+msgid "Press action"
+msgstr "按下时的操作"
+
+msgid "Primary accent"
+msgstr "主强调色"
+
+msgid "Primary display for X11"
+msgstr "X11 主显示器"
+
+msgid "Primary text"
+msgstr "主要文字"
+
+msgid "Promote the first stack window to master"
+msgstr "将堆叠区中的第一个窗口移到主窗口区域"
+
+msgid "Publish XSETTINGS"
+msgstr "发布 XSETTINGS"
+
+msgid "Pull the left column's window into the focused column"
+msgstr "将左侧列中的窗口拉入有焦点的列"
+
+msgid "Pull the right column's window into the focused column"
+msgstr "将右侧列中的窗口拉入有焦点的列"
+
+msgid "Put the window in fullscreen mode when it opens."
+msgstr "窗口打开时进入全屏模式。"
+
+msgid "Quit the session, confirming first unless told to skip"
+msgstr "退出会话，除非明确跳过确认，否则先请求确认"
+
+msgid "Raise the window above its neighbors when hovering gives it focus."
+msgstr "悬停使窗口获得焦点时，将该窗口提升到相邻窗口上方。"
+
+msgid "Raise the window that regains focus after a workspace or display switch, a layer losing focus, or a floating window closing."
+msgstr "切换工作区或显示器、图层失去焦点或浮动窗口关闭后，提升重新获得焦点的窗口。"
+
+msgid "Raise windows on hover"
+msgstr "悬停时提升窗口"
+
+msgid "Raise windows on refocus"
+msgstr "重新聚焦时提升窗口"
+
+msgid "Random"
+msgstr "随机"
+
+msgid "Relative paths are resolved from the file that includes them."
+msgstr "相对路径以引用这些文件的配置文件所在目录为基准。"
+
+msgid "Release action"
+msgstr "释放时的操作"
+
+msgid "Release after a short delay"
+msgstr "短暂延迟后结束拖动"
+
+msgid "Reload the configuration file"
+msgstr "重新加载配置文件"
+
+msgid "Remember keyboard layout"
+msgstr "记住键盘布局"
+
+msgid "Remember per window"
+msgstr "按窗口记住布局"
+
+msgid "Remove an output from the desktop"
+msgstr "从桌面移除一个显示器"
+
+msgid "Repeat while held"
+msgstr "按住时重复"
+
+msgid "Report physical display resolutions to X11 applications so they can draw sharply on scaled displays."
+msgstr "向 X11 应用报告显示器的物理分辨率，使其在缩放后的显示器上也能清晰绘制。"
+
+msgid "Request 8-bit or 10-bit rendering for SDR on this display."
+msgstr "为此显示器请求 8 位或 10 位 SDR 渲染。"
+
+msgid "Request or veto asynchronous presentation for this window. The display must allow tearing."
+msgstr "为此窗口请求或禁止异步呈现。显示器必须允许画面撕裂。"
+
+msgid "Required configuration files"
+msgstr "必需的配置文件"
+
+msgid "Reserved screen edges"
+msgstr "屏幕边缘预留空间"
+
+msgid "Reset after a rendering pause"
+msgstr "渲染暂停后复位"
+
+msgid "Resize the focused column from its left edge"
+msgstr "从左侧边缘调整有焦点列的宽度"
+
+msgid "Resize the focused column from its right edge"
+msgstr "从右侧边缘调整有焦点列的宽度"
+
+msgid "Resize the focused window from its bottom edge"
+msgstr "从底边调整有焦点窗口的大小"
+
+msgid "Resize the focused window from its top edge"
+msgstr "从顶边调整有焦点窗口的大小"
+
+msgid "Resolution and refresh rate"
+msgstr "分辨率和刷新率"
+
+msgid "Response to pointer movement"
+msgstr "对指针移动的响应"
+
+msgid "Restore the latest minimized window on this workspace"
+msgstr "还原此工作区中最近最小化的窗口"
+
+msgid "Restore the window's normal position and size"
+msgstr "还原窗口的常规位置和大小"
+
+msgid "Restoring stiffness"
+msgstr "回弹刚度"
+
+msgid "Return a deformed window immediately to rest after rendering has paused for this long."
+msgstr "渲染暂停达到此时长后，立即让变形的窗口恢复到静止状态。"
+
+msgid "Return a scratchpad window to its saved workspace"
+msgstr "将暂存区中的一个窗口还原到其原工作区"
+
+msgid "Return to the previous workspace"
+msgstr "返回上一个工作区"
+
+msgid "Reuse one cached background blur across surfaces on the same display."
+msgstr "让同一显示器上的各个表面共用一份背景模糊缓存。"
+
+msgid "Reveal"
+msgstr "显现"
+
+msgid "Reverse scrolling on this device, including three-finger gesture directions on touchpads."
+msgstr "反转此设备的滚动方向。触摸板的三指手势方向也会反转。"
+
+msgid "Reverse the mouse wheel direction."
+msgstr "反转鼠标滚轮方向。"
+
+msgid "Reverse touchpad scrolling and three-finger gesture directions."
+msgstr "反转触摸板滚动和三指手势的方向。"
+
+msgid "Right"
+msgstr "右侧"
+
+msgid "Right edge space"
+msgstr "右侧预留空间"
+
+msgid "Right mouse button"
+msgstr "鼠标右键"
+
+msgid "Rotate 180°"
+msgstr "旋转 180°"
+
+msgid "Rotate 270°"
+msgstr "旋转 270°"
+
+msgid "Rotate 90°"
+msgstr "旋转 90°"
+
+msgid "Rotate or mirror the display image."
+msgstr "旋转或镜像显示画面。"
+
+msgid "Round each button's corners. Use −1 to match the window corner radius."
+msgstr "使按钮呈圆角。设为 −1 时使用窗口圆角半径。"
+
+msgid "Round the corners of individual tabs. Use −1 to match the window corner radius."
+msgstr "使各标签页呈圆角。设为 −1 时使用窗口圆角半径。"
+
+msgid "Round the corners of the decorated window. Use 0 for square corners."
+msgstr "使装饰后的窗口呈圆角。设为 0 可保留直角。"
+
+msgid "Run a command whose first window opens floating"
+msgstr "运行命令，并以浮动方式打开其第一个窗口"
+
+msgid "Run a command with a launch activation token"
+msgstr "运行命令并为其提供启动激活令牌"
+
+msgid "Run this action once when the shortcut's key or mouse button is released."
+msgstr "释放快捷键对应的按键或鼠标按键时执行一次此操作。"
+
+msgid "Run this action when the shortcut is pressed."
+msgstr "按下快捷键时执行此操作。"
+
+msgid "Run this command when the lid closes, including at startup if it is already closed."
+msgstr "合上上盖时运行此命令。若启动时上盖已合上，也会运行。"
+
+msgid "Run this command when the lid opens, including at startup if it is already open."
+msgstr "打开上盖时运行此命令。若启动时上盖已打开，也会运行。"
+
+msgid "Run this shell command when the scratchpad is shown and contains no windows."
+msgstr "显示暂存区且其中没有窗口时，运行此 shell 命令。"
+
+msgid "SDR bit depth"
+msgstr "SDR 位深度"
+
+msgid "SDR color gamut"
+msgstr "SDR 色域"
+
+msgid "SDR color profile"
+msgstr "SDR 色彩配置文件"
+
+msgid "SDR reference white"
+msgstr "SDR 参考白亮度"
+
+msgid "SDR transfer curve"
+msgstr "SDR 传递曲线"
+
+msgid "Sandboxed application permissions"
+msgstr "沙盒应用权限"
+
+msgid "Scale horizontal touchpad scrolling sent to applications."
+msgstr "按比例调整发送给应用的水平触摸板滚动量。"
+
+msgid "Scale vertical touchpad scrolling sent to applications."
+msgstr "按比例调整发送给应用的垂直触摸板滚动量。"
+
+msgid "Scratchpad backdrop dimming"
+msgstr "暂存区底衬变暗程度"
+
+msgid "Scratchpad name"
+msgstr "暂存区名称"
+
+msgid "Scratchpad transitions"
+msgstr "暂存区过渡"
+
+msgid "Scratchpads"
+msgstr "暂存区"
+
+msgid "Screen"
+msgstr "屏幕"
+
+msgid "Screen effect"
+msgstr "屏幕特效"
+
+msgid "Screen sharing"
+msgstr "屏幕共享"
+
+msgid "Screen sharing effect"
+msgstr "屏幕共享特效"
+
+msgid "Scroll button"
+msgstr "滚动按键"
+
+msgid "Scroll speed multiplier"
+msgstr "滚动速度倍数"
+
+msgid "Scroll tabs"
+msgstr "滚动标签页"
+
+msgid "Scroll the layout when you drag a window near the edge of the viewport."
+msgstr "将窗口拖到视口边缘附近时滚动布局。"
+
+msgid "Scroll the strip toward its end"
+msgstr "向滚动区域的末尾滚动"
+
+msgid "Scroll the strip toward its start"
+msgstr "向滚动区域的开头滚动"
+
+msgid "Scroll the visible range or shrink tab slots to fit when there are more tabs than the limit."
+msgstr "标签页超出数量上限时，滚动可见范围或缩小标签页使其全部显示。"
+
+msgid "Scrolling"
+msgstr "滚动（Scrolling）"
+
+msgid "Scrolling column name"
+msgstr "滚动列名称"
+
+msgid "Scrolling column placement"
+msgstr "滚动列放置"
+
+msgid "Scrolling layout"
+msgstr "滚动布局（Scrolling）"
+
+msgid "Scrolling method"
+msgstr "滚动方式"
+
+msgid "Secondary accent"
+msgstr "次强调色"
+
+msgid "Secondary text"
+msgstr "次要文字"
+
+msgid "Select a border preset/pool, or suppress with off"
+msgstr "选择边框特效预设或特效池，或用 off 暂停显示"
+
+msgid "Select a cursor preset/pool, or suppress with off"
+msgstr "选择指针特效预设或特效池，或用 off 暂停显示"
+
+msgid "Select a screen preset/pool, or suppress with off"
+msgstr "选择屏幕特效预设或特效池，或用 off 暂停显示"
+
+msgid "Select a window preset/pool, or suppress with off"
+msgstr "选择窗口特效预设或特效池，或用 off 暂停显示"
+
+msgid "Select a workspace and override its layout settings."
+msgstr "选择工作区并覆盖其布局设置。"
+
+msgid "Select the active workspace again to return to the previously active workspace on that display."
+msgstr "再次选择当前工作区时，返回此显示器上先前使用的工作区。"
+
+msgid "Select the workspace layout modes to which this rule applies."
+msgstr "选择此规则适用的工作区布局模式。"
+
+msgid "Send matching new windows to the named scratchpad."
+msgstr "将匹配的新窗口送入指定的暂存区。"
+
+msgid "Session behavior"
+msgstr "会话行为"
+
+msgid "Set a multiplier for the shader's animation clock. Use 0 to freeze it."
+msgstr "设置着色器动画时钟的速度倍数。设为 0 可使时钟停止。"
+
+msgid "Set an output's live SDR reference white in cd/m2"
+msgstr "即时设置显示器的 SDR 参考白亮度，单位为 cd/m²"
+
+msgid "Set how dark the parent window becomes while a modal dialog is attached."
+msgstr "设置附加模态对话框时父窗口变暗的程度。"
+
+msgid "Set how far a mouse wheel step scrolls the layout. Application scrolling is unaffected."
+msgstr "设置鼠标滚轮每滚动一格时布局移动的距离。应用内滚动不受影响。"
+
+msgid "Set how far the blur samples around each point."
+msgstr "设置模糊处理时围绕每个点采样的范围。"
+
+msgid "Set how far the light from the border extends."
+msgstr "设置边框发出的光扩散多远。"
+
+msgid "Set how large workspaces appear in the overview."
+msgstr "设置工作区在概览中的显示大小。"
+
+msgid "Set how long a key must be held before it starts repeating."
+msgstr "设置按住按键多久后开始重复输入。"
+
+msgid "Set how long the pointer must stay in the corner before the action runs."
+msgstr "设置指针在角落停留多久后执行操作。"
+
+msgid "Set how long the pointer must stay in the edge zone before scrolling starts."
+msgstr "设置指针在边缘触发区域停留多久后开始滚动。"
+
+msgid "Set how long the pointer stays visible when idle. Use 0 to keep it visible."
+msgstr "设置指针闲置后多久隐藏。设为 0 可保持显示。"
+
+msgid "Set how many passes the blur renderer uses."
+msgstr "设置绘制模糊效果时的处理次数。"
+
+msgid "Set how many times a held key repeats per second. Use 0 to disable repeat."
+msgstr "设置按住按键时每秒重复输入的次数。设为 0 可关闭重复输入。"
+
+msgid "Set how much additional opacity is removed when a window loses focus."
+msgstr "设置窗口失去焦点后额外降低的不透明度。"
+
+msgid "Set how much noise is added to the blurred image."
+msgstr "设置叠加到模糊图像上的噪点强度。"
+
+msgid "Set how much pointer movement deforms the window. Use 0 to keep the window rigid."
+msgstr "设置指针移动使窗口变形的程度。设为 0 时窗口保持刚性。"
+
+msgid "Set how opaque a window looks while you drag it."
+msgstr "设置拖动窗口时的不透明度。"
+
+msgid "Set how quickly a spring transition settles and whether it overshoots."
+msgstr "设置弹簧过渡趋于稳定的速度，以及是否会越过目标位置。"
+
+msgid "Set how quickly the wobble fades after movement."
+msgstr "设置移动结束后晃动衰减的速度。"
+
+msgid "Set how softly the edges of window shadows are blurred."
+msgstr "设置窗口阴影边缘的模糊程度。"
+
+msgid "Set how strongly neighboring points in the window resist moving apart."
+msgstr "设置窗口内相邻点抵抗分离的力度。"
+
+msgid "Set how strongly points in the deformed window return to their resting positions."
+msgstr "设置变形窗口各点回到静止位置的力度。"
+
+msgid "Set how strongly the spring pulls the animation toward its target."
+msgstr "设置弹簧将动画拉向目标位置的力度。"
+
+msgid "Set named environment variables for Umbriel and applications launched in its session."
+msgstr "为 Umbriel 及其会话中启动的应用设置具名环境变量。"
+
+msgid "Set the active workspace's layout mode"
+msgstr "设置活动工作区的布局模式"
+
+msgid "Set the brightness a border pixel must reach before it emits light."
+msgstr "设置边框像素发光所需达到的亮度。"
+
+msgid "Set the brightness of SDR white while HDR is active."
+msgstr "设置 HDR 启用时 SDR 白色的亮度。"
+
+msgid "Set the button size in logical pixels. Use −1 to derive it from the bar height."
+msgstr "以逻辑像素设置按钮大小。设为 −1 时根据标题栏高度计算。"
+
+msgid "Set the display's top-left X and Y coordinates in the desktop's logical coordinate space."
+msgstr "设置显示器左上角在桌面逻辑坐标空间中的 X 和 Y 坐标。"
+
+msgid "Set the duration for a non-spring easing curve. Spring curves determine their own duration."
+msgstr "设置非弹簧缓动曲线的过渡时长。弹簧曲线会自行决定时长。"
+
+msgid "Set the focused area's primary extent fraction"
+msgstr "设置有焦点区域在主轴上的尺寸比例"
+
+msgid "Set the focused area's secondary extent fraction"
+msgstr "设置有焦点区域在副轴上的尺寸比例"
+
+msgid "Set the gap between windows in logical pixels."
+msgstr "以逻辑像素设置窗口之间的间距。"
+
+msgid "Set the gap to the bar's edge. Use −1 to match the space above the buttons."
+msgstr "设置按钮与标题栏边缘的间距。设为 −1 时使用按钮上方的间距。"
+
+msgid "Set the height of a horizontal bar or the width of a vertical bar."
+msgstr "设置横向标签栏的高度或纵向标签栏的宽度。"
+
+msgid "Set the horizontal offset from the anchor. For a right anchor, positive values move inward."
+msgstr "设置相对于锚点的水平偏移。锚点在右侧时，正值向内移动。"
+
+msgid "Set the initial column size as a fraction of the viewport along the scrolling axis."
+msgstr "按滚动方向上视口尺寸的比例设置列的初始尺寸。"
+
+msgid "Set the initial height as a fraction of the usable height, allowing room for decorations."
+msgstr "按可用高度的比例设置初始高度，同时为窗口装饰留出空间。"
+
+msgid "Set the initial height in logical pixels. This overrides the fractional height."
+msgstr "以逻辑像素设置初始高度。此值优先于高度比例。"
+
+msgid "Set the initial width as a fraction of the usable width, allowing room for decorations."
+msgstr "按可用宽度的比例设置初始宽度，同时为窗口装饰留出空间。"
+
+msgid "Set the initial width in logical pixels. This overrides the fractional width."
+msgstr "以逻辑像素设置初始宽度。此值优先于宽度比例。"
+
+msgid "Set the initial width of the main area as a fraction of the available space."
+msgstr "按可用空间的比例设置主窗口区域的初始宽度。"
+
+msgid "Set the opacity of matching windows."
+msgstr "设置匹配窗口的不透明度。"
+
+msgid "Set the opacity of the black backdrop behind a visible modal scratchpad."
+msgstr "设置可见模态暂存区后方黑色底衬的不透明度。"
+
+msgid "Set the pointer size in logical pixels."
+msgstr "以逻辑像素设置指针大小。"
+
+msgid "Set the ratio of physical pixels to logical pixels."
+msgstr "设置物理像素与逻辑像素的比值。"
+
+msgid "Set the shared duration for transitions that use a non-spring curve and take their timing from this setting."
+msgstr "为采用此默认设置的非弹簧曲线过渡设置共用时长。"
+
+msgid "Set the size fraction from which a window grows as it fades in."
+msgstr "设置窗口在按比例放大并淡入时的初始尺寸比例。"
+
+msgid "Set the size fraction to which a window shrinks as it fades out."
+msgstr "设置窗口在按比例缩小并淡出时的最终尺寸比例。"
+
+msgid "Set the sort order of windows within the named column. Lower values come first."
+msgstr "设置窗口在具名列中的排序。较小的值排在前面。"
+
+msgid "Set the space between a tab bar and its window. Use −1 to match the layout gap."
+msgstr "设置标签栏与其窗口之间的间距。设为 −1 时使用布局间距。"
+
+msgid "Set the space between a tab title and either end of its slot."
+msgstr "设置标签页标题与其区域两端的间距。"
+
+msgid "Set the space between neighboring tabs in the bar."
+msgstr "设置标签栏中相邻标签页之间的间距。"
+
+msgid "Set the space between neighboring title bar buttons."
+msgstr "设置相邻标题栏按钮之间的间距。"
+
+msgid "Set the starting size of a new column as a fraction of the viewport along the scrolling axis."
+msgstr "按滚动方向上视口尺寸的比例设置新列的初始尺寸。"
+
+msgid "Set the starting size of a new column in logical pixels. This overrides the fractional column size."
+msgstr "以逻辑像素设置新列的初始尺寸。此值优先于列尺寸比例。"
+
+msgid "Set the symbol size. Use −1 for half the button size."
+msgstr "设置图标大小。设为 −1 时使用按钮大小的一半。"
+
+msgid "Set the title bar height in logical pixels."
+msgstr "以逻辑像素设置标题栏高度。"
+
+msgid "Set the vertical offset from the anchor. For a bottom anchor, positive values move inward."
+msgstr "设置相对于锚点的垂直偏移。锚点在底部时，正值向内移动。"
+
+msgid "Set the width of each symbol's strokes. Use −1 for one twelfth of the button size."
+msgstr "设置图标的线条宽度。设为 −1 时使用按钮大小的十二分之一。"
+
+msgid "Set the width of the inner window border in logical pixels."
+msgstr "以逻辑像素设置窗口内侧边框的宽度。"
+
+msgid "Set the width of the outer window border in logical pixels."
+msgstr "以逻辑像素设置窗口外侧边框的宽度。"
+
+msgid "Set the width of the trigger area at each end of the viewport."
+msgstr "设置视口每一端的触发区域宽度。"
+
+msgid "Shadow softness"
+msgstr "阴影柔和度"
+
+msgid "Share interface scale and pointer theme with X11 applications through XSETTINGS."
+msgstr "通过 XSETTINGS 向 X11 应用提供界面缩放比例和指针主题。"
+
+msgid "Share one layout across the session or remember the selected layout for each window."
+msgstr "整个会话共用一种布局，或分别记住各窗口选用的布局。"
+
+msgid "Share the focused output, or the selected output"
+msgstr "共享有焦点或指定的显示器"
+
+msgid "Share the focused window, or the selected window"
+msgstr "共享有焦点或指定的窗口"
+
+msgid "Shift"
+msgstr "Shift"
+
+msgid "Shortcut badge"
+msgstr "快捷键标记"
+
+msgid "Shortcut binding"
+msgstr "快捷键绑定"
+
+msgid "Shortcut cooldown"
+msgstr "快捷键触发间隔"
+
+msgid "Shortcut layer after action"
+msgstr "操作后的快捷键层"
+
+msgid "Show and enable shortcut badges"
+msgstr "显示并启用快捷键标记"
+
+msgid "Show button backgrounds"
+msgstr "显示按钮背景"
+
+msgid "Show button symbols"
+msgstr "显示按钮图标"
+
+msgid "Show each display's background inside its workspace previews."
+msgstr "在工作区预览中显示对应显示器的背景。"
+
+msgid "Show key labels over windows and let those keys select the windows in the overview."
+msgstr "在窗口上显示按键标记，并允许用相应的按键在概览中选择窗口。"
+
+msgid "Show only the next scratchpad window"
+msgstr "仅显示暂存区中的下一个窗口"
+
+msgid "Show only the previous scratchpad window"
+msgstr "仅显示暂存区中的上一个窗口"
+
+msgid "Show or hide the focused tab group's bar"
+msgstr "显示或隐藏当前标签页组的标签栏"
+
+msgid "Show or hide the keybind cheatsheet"
+msgstr "显示或隐藏快捷键参考"
+
+msgid "Show or hide the selected scratchpad windows"
+msgstr "显示或隐藏所选暂存区中的窗口"
+
+msgid "Show shortcut reference at startup"
+msgstr "启动时显示快捷键参考"
+
+msgid "Show tab bars"
+msgstr "显示标签栏"
+
+msgid "Show tab bars for groups that have no individual visibility override."
+msgstr "显示未单独设置可见性的标签页组的标签栏。"
+
+msgid "Show the cursor and restart its inactivity timeout"
+msgstr "显示指针并重新开始闲置计时"
+
+msgid "Show the focused tab group's bar"
+msgstr "显示当前标签页组的标签栏"
+
+msgid "Show the keybind cheatsheet"
+msgstr "显示快捷键参考"
+
+msgid "Show the next scratchpad window, or hide the scratchpad"
+msgstr "显示暂存区中的下一个窗口，或隐藏暂存区"
+
+msgid "Show the previous scratchpad window, or hide the scratchpad"
+msgstr "显示暂存区中的上一个窗口，或隐藏暂存区"
+
+msgid "Show the rows around the focused window as tabs or stacked"
+msgstr "将有焦点窗口周围的各行显示为标签页或堆叠窗口"
+
+msgid "Show titles"
+msgstr "显示标题"
+
+msgid "Show titles in tab slots or draw the slots as plain indicators."
+msgstr "在标签页区域显示标题，或仅用色块指示标签页。"
+
+msgid "Show unless the application opts out"
+msgstr "应用未拒绝时显示"
+
+msgid "Show window shadows"
+msgstr "显示窗口阴影"
+
+msgid "Show workspace wallpaper"
+msgstr "显示工作区壁纸"
+
+msgid "Shrink and fade out"
+msgstr "按比例缩小并淡出"
+
+msgid "Shrink tabs to fit"
+msgstr "缩小标签页以全部显示"
+
+msgid "Skip blur where the surface opacity is below this threshold."
+msgstr "表面不透明度低于此阈值的区域不应用模糊。"
+
+msgid "Skip share target confirmation"
+msgstr "跳过共享目标确认"
+
+msgid "Slide"
+msgstr "滑动"
+
+msgid "Slide workspaces across the display or use a shader to reveal the next workspace in place."
+msgstr "让工作区在显示器上滑动，或用着色器在原位显现下一个工作区。"
+
+msgid "Snap to edges and corners"
+msgstr "吸附到边缘和角落"
+
+msgid "Split the window out, or stack it into the column left"
+msgstr "将窗口从当前列拆出，或堆叠到左侧列中"
+
+msgid "Split the window out, or stack it into the column right"
+msgstr "将窗口从当前列拆出，或堆叠到右侧列中"
+
+msgid "Split toward the pointer"
+msgstr "朝指针方向分割"
+
+msgid "Spring stiffness"
+msgstr "弹簧刚度"
+
+msgid "Stack the focused window into the column left"
+msgstr "将有焦点的窗口堆叠到左侧列中"
+
+msgid "Stack the focused window into the column right"
+msgstr "将有焦点的窗口堆叠到右侧列中"
+
+msgid "Stacked rows"
+msgstr "按行堆叠"
+
+msgid "Stacking"
+msgstr "层叠（Stacking）"
+
+msgid "Start Xwayland on demand so X11 applications can run."
+msgstr "按需启动 Xwayland，以便运行 X11 应用。"
+
+msgid "Startup and Environment"
+msgstr "启动与环境"
+
+msgid "Startup commands"
+msgstr "启动命令"
+
+msgid "Stay visible across workspaces"
+msgstr "切换工作区时保持显示"
+
+msgid "Step from the last workspace to the first, or from the first to the last."
+msgstr "允许从最后一个工作区切换到第一个，也允许反向切换。"
+
+msgid "Stop following and keep the current target"
+msgstr "停止跟随并保留当前共享目标"
+
+msgid "Super"
+msgstr "Super"
+
+msgid "Suppress repeated actions during this interval while still consuming matching input."
+msgstr "在此时间间隔内抑制操作重复执行，但仍拦截匹配的输入。"
+
+msgid "Swap active workspace windows with the next output"
+msgstr "与下一个显示器交换各自活动工作区中的窗口"
+
+msgid "Swap active workspace windows with the output above"
+msgstr "与上方显示器交换各自活动工作区中的窗口"
+
+msgid "Swap active workspace windows with the output below"
+msgstr "与下方显示器交换各自活动工作区中的窗口"
+
+msgid "Swap active workspace windows with the output left"
+msgstr "与左侧显示器交换各自活动工作区中的窗口"
+
+msgid "Swap active workspace windows with the output right"
+msgstr "与右侧显示器交换各自活动工作区中的窗口"
+
+msgid "Swap active workspace windows with the previous output"
+msgstr "与上一个显示器交换各自活动工作区中的窗口"
+
+msgid "Swap the primary and secondary buttons."
+msgstr "互换主按键和次按键。"
+
+msgid "Swap with the next window in layout order"
+msgstr "与布局中的下一个窗口交换位置"
+
+msgid "Swap with the previous window in layout order"
+msgstr "与布局中的上一个窗口交换位置"
+
+msgid "Swap with the window above"
+msgstr "与上方的窗口交换位置"
+
+msgid "Swap with the window below"
+msgstr "与下方的窗口交换位置"
+
+msgid "Swap with the window to the left"
+msgstr "与左侧的窗口交换位置"
+
+msgid "Swap with the window to the right"
+msgstr "与右侧的窗口交换位置"
+
+msgid "Switch one keyboard to its next configured layout"
+msgstr "将一个键盘切换到其配置中的下一个布局"
+
+msgid "Switch tabs when you scroll over the tab bar."
+msgstr "指针位于标签栏上方时，滚动鼠标滚轮可切换标签页。"
+
+msgid "Switch tabs with the mouse wheel"
+msgstr "滚动鼠标滚轮切换标签页"
+
+msgid "Switch to the next workspace on this output"
+msgstr "切换到此显示器上的下一个工作区"
+
+msgid "Switch to the previous workspace on this output"
+msgstr "切换到此显示器上的上一个工作区"
+
+msgid "Switch to the selected workspace"
+msgstr "切换到选定的工作区"
+
+msgid "Tab bar"
+msgstr "标签栏"
+
+msgid "Tab bar colors"
+msgstr "标签栏颜色"
+
+msgid "Tab bar edge"
+msgstr "标签栏所在边缘"
+
+msgid "Tab bar style"
+msgstr "标签栏样式"
+
+msgid "Tab bar thickness"
+msgstr "标签栏厚度"
+
+msgid "Tab corner radius"
+msgstr "标签页圆角半径"
+
+msgid "Tab groups"
+msgstr "标签页组"
+
+msgid "Tab overflow behavior"
+msgstr "标签页溢出行为"
+
+msgid "Tab the rows around the focused window, or stack its tabs"
+msgstr "将有焦点窗口周围的各行组成标签页组，或将其标签页恢复为堆叠窗口"
+
+msgid "Tab title alignment"
+msgstr "标签页标题对齐方式"
+
+msgid "Tab title font"
+msgstr "标签页标题字体"
+
+msgid "Tab title format"
+msgstr "标签页标题格式"
+
+msgid "Tab title padding"
+msgstr "标签页标题内边距"
+
+msgid "Tablet calibration matrix"
+msgstr "绘图板校准矩阵"
+
+msgid "Tablet display"
+msgstr "绘图板对应的显示器"
+
+msgid "Tabs"
+msgstr "标签页"
+
+msgid "Tap and drag"
+msgstr "轻触并拖动"
+
+msgid "Tap button mapping"
+msgstr "轻触按键映射"
+
+msgid "Tap to click"
+msgstr "轻触点击"
+
+msgid "Target windows by application, title, or other identifying information."
+msgstr "按应用、标题或其他标识信息选择窗口。"
+
+msgid "Tile splitting and edge snapping"
+msgstr "平铺分割和边缘吸附"
+
+msgid "Tiled windows"
+msgstr "平铺窗口"
+
+msgid "Title alignment"
+msgstr "标题对齐方式"
+
+msgid "Title bar button colors"
+msgstr "标题栏按钮颜色"
+
+msgid "Title bar buttons"
+msgstr "标题栏按钮"
+
+msgid "Title bar colors"
+msgstr "标题栏颜色"
+
+msgid "Title bar height"
+msgstr "标题栏高度"
+
+msgid "Title bar mode"
+msgstr "标题栏模式"
+
+msgid "Title bars"
+msgstr "标题栏"
+
+msgid "Title font"
+msgstr "标题字体"
+
+msgid "Toggle border-slot suppression"
+msgstr "切换边框特效的暂停显示状态"
+
+msgid "Toggle button scrolling with each press instead of holding the scroll button down."
+msgstr "每次按下滚动按键时切换滚动状态，无需一直按住。"
+
+msgid "Toggle cursor-slot suppression"
+msgstr "切换指针特效的暂停显示状态"
+
+msgid "Toggle floating on drop"
+msgstr "放下时切换浮动状态"
+
+msgid "Toggle full width for the focused column"
+msgstr "切换有焦点的列是否占满宽度"
+
+msgid "Toggle fullscreen or exit a window covering the focus"
+msgstr "切换全屏状态，或让覆盖焦点的窗口退出全屏"
+
+msgid "Toggle maximization"
+msgstr "切换最大化状态"
+
+msgid "Toggle maximize without gaps, struts, or borders"
+msgstr "切换最大化到边缘的状态，最大化时忽略间距、预留空间和边框"
+
+msgid "Toggle pinning on drop"
+msgstr "放下时切换置顶状态"
+
+msgid "Toggle screen-slot suppression"
+msgstr "切换屏幕特效的暂停显示状态"
+
+msgid "Toggle shortcuts inhibition for the focused surface"
+msgstr "切换当前有焦点表面的快捷键抑制状态"
+
+msgid "Toggle the focused tile's dwindle split direction"
+msgstr "在递归分割布局（Dwindle）中切换有焦点平铺区域的分割方向"
+
+msgid "Toggle window-slot suppression"
+msgstr "切换窗口特效的暂停显示状态"
+
+msgid "Top"
+msgstr "顶部"
+
+msgid "Top edge space"
+msgstr "顶部预留空间"
+
+msgid "Top layer"
+msgstr "顶层"
+
+msgid "Top left"
+msgstr "左上角"
+
+msgid "Top right"
+msgstr "右上角"
+
+msgid "Touch and clipboard"
+msgstr "触屏和剪贴板"
+
+msgid "Touchpad"
+msgstr "触摸板"
+
+msgid "Touchpad scroll speed"
+msgstr "触摸板滚动速度"
+
+msgid "Touchscreen display"
+msgstr "触摸屏对应的显示器"
+
+msgid "Treat a light tap on the touchpad as a click."
+msgstr "将轻触触摸板视为点击。"
+
+msgid "Trigger delay"
+msgstr "触发延迟"
+
+msgid "Turn on Num Lock initially"
+msgstr "初始化时启用 Num Lock"
+
+msgid "Turn transitions on or off across Umbriel."
+msgstr "开启或关闭 Umbriel 中的过渡动画。"
+
+msgid "Two-finger scrolling"
+msgstr "双指滚动"
+
+msgid "Unfocused inner border"
+msgstr "无焦点窗口的内侧边框"
+
+msgid "Unfocused title bar background"
+msgstr "无焦点窗口的标题栏背景"
+
+msgid "Unfocused title text"
+msgstr "无焦点窗口的标题文字"
+
+msgid "Unfocused window dimming"
+msgstr "淡化无焦点窗口"
+
+msgid "Unfocused window dimming amount"
+msgstr "无焦点窗口淡化程度"
+
+msgid "Unspecified content"
+msgstr "未指定内容"
+
+msgid "Use a fixed workspace count, a list of workspace names, or a dynamic workspace list."
+msgstr "使用固定的工作区数量、工作区名称列表或动态工作区列表。"
+
+msgid "Use a hardware cursor"
+msgstr "使用硬件光标"
+
+msgid "Use a key, supported button, or wheel combination as the binding name. Enter an action or configure separate press and release behavior."
+msgstr "将按键或受支持的鼠标按键、滚轮组合用作绑定名称。可以输入一个操作，也可以分别配置按下与释放时的行为。"
+
+msgid "Use cached background blur"
+msgstr "使用缓存的背景模糊"
+
+msgid "Use interface palette"
+msgstr "使用界面配色"
+
+msgid "Use the border effect on unfocused windows that are decorated, non-urgent, and outside fullscreen mode."
+msgstr "在带装饰、未请求关注且未全屏的无焦点窗口上使用边框特效。"
+
+msgid "Use the display's EDID data, enter the path to an ICC profile, or disable display characterization."
+msgstr "使用显示器的 EDID 数据、输入 ICC 配置文件路径，或关闭显示器色彩特性描述。"
+
+msgid "Use {title}, {app_id}, and {index} to insert the window title, application ID, and tab number starting at 1."
+msgstr "使用 {title}、{app_id} 和 {index} 插入窗口标题、应用 ID 和从 1 开始的标签页编号。"
+
+msgid "Variable refresh rate (VRR)"
+msgstr "可变刷新率（VRR）"
+
+msgid "Variable value"
+msgstr "变量值"
+
+msgid "Vertical"
+msgstr "垂直"
+
+msgid "Vertical position offset"
+msgstr "垂直位置偏移"
+
+msgid "Vertical scroll multiplier"
+msgstr "垂直滚动倍数"
+
+msgid "Vertical scroll sensitivity"
+msgstr "垂直滚动灵敏度"
+
+msgid "Vertical shadow offset"
+msgstr "阴影垂直偏移"
+
+msgid "Video"
+msgstr "视频"
+
+msgid "Wait for the GPU to finish drawing when compositing on an NVIDIA display without explicit synchronization."
+msgstr "在没有显式同步的 NVIDIA 显示器上进行合成时，等待 GPU 完成绘制。"
+
+msgid "Warning color"
+msgstr "警告颜色"
+
+msgid "When fullscreen content has HDR metadata"
+msgstr "全屏内容有 HDR 元数据时"
+
+msgid "When the pointer moves onto a window"
+msgstr "指针移到窗口上时"
+
+msgid "When this window is fullscreen"
+msgstr "此窗口全屏时"
+
+msgid "While hovered or pressed"
+msgstr "悬停或按下时"
+
+msgid "Window"
+msgstr "窗口"
+
+msgid "Window Rules"
+msgstr "窗口规则"
+
+msgid "Window arrangement"
+msgstr "窗口排列"
+
+msgid "Window behavior"
+msgstr "窗口行为"
+
+msgid "Window borders and title bars"
+msgstr "窗口边框和标题栏"
+
+msgid "Window closing"
+msgstr "关闭窗口"
+
+msgid "Window colors"
+msgstr "窗口颜色"
+
+msgid "Window corner radius"
+msgstr "窗口圆角半径"
+
+msgid "Window decorations"
+msgstr "窗口装饰"
+
+msgid "Window dragging"
+msgstr "窗口拖动"
+
+msgid "Window effect"
+msgstr "窗口特效"
+
+msgid "Window effect overlay"
+msgstr "叠加窗口特效"
+
+msgid "Window focus"
+msgstr "窗口焦点"
+
+msgid "Window identity and context"
+msgstr "窗口标识和上下文"
+
+msgid "Window movement"
+msgstr "窗口移动"
+
+msgid "Window opacity"
+msgstr "窗口不透明度"
+
+msgid "Window opacity transitions"
+msgstr "窗口不透明度过渡"
+
+msgid "Window opening"
+msgstr "打开窗口"
+
+msgid "Window resizing"
+msgstr "窗口大小调整"
+
+msgid "Window shadow"
+msgstr "窗口阴影颜色"
+
+msgid "Window shadows"
+msgstr "窗口阴影"
+
+msgid "Window size presets"
+msgstr "窗口尺寸预设"
+
+msgid "Window state conditions"
+msgstr "窗口状态条件"
+
+msgid "Window transparency and effects"
+msgstr "窗口透明度和特效"
+
+msgid "Workspace animation preset"
+msgstr "工作区动画预设"
+
+msgid "Workspace arrangement"
+msgstr "工作区排列方向"
+
+msgid "Workspace display"
+msgstr "工作区所在显示器"
+
+msgid "Workspace inventory"
+msgstr "工作区配置"
+
+msgid "Workspace name"
+msgstr "工作区名称"
+
+msgid "Workspace navigation"
+msgstr "工作区导航"
+
+msgid "Workspace position"
+msgstr "工作区序号"
+
+msgid "Workspace preview background"
+msgstr "工作区预览背景"
+
+msgid "Workspace preview scale"
+msgstr "工作区预览缩放比例"
+
+msgid "Workspace rules"
+msgstr "工作区规则"
+
+msgid "Workspace switching"
+msgstr "工作区切换"
+
+msgid "Workspace transition style"
+msgstr "工作区过渡样式"
+
+msgid "Workspaces"
+msgstr "工作区"
+
+msgid "Wrap tab navigation"
+msgstr "循环切换标签页"
+
+msgid "Wrap workspace navigation"
+msgstr "循环切换工作区"
+
+msgid "Xwayland"
+msgstr "Xwayland"
+
+msgid "Zoom"
+msgstr "缩放"
+
+msgid "sRGB"
+msgstr "sRGB"

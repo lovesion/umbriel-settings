@@ -1,0 +1,1130 @@
+[
+  {
+    "name": "cheatsheet-close",
+    "param": "",
+    "summary": "Hide the keybind cheatsheet",
+    "arg_kind": "None"
+  },
+  {
+    "name": "cheatsheet-open",
+    "param": "",
+    "summary": "Show the keybind cheatsheet",
+    "arg_kind": "None"
+  },
+  {
+    "name": "cheatsheet-toggle",
+    "param": "",
+    "summary": "Show or hide the keybind cheatsheet",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-center",
+    "param": "",
+    "summary": "Center the focused column in the viewport",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-focus-first",
+    "param": "",
+    "summary": "Focus the first column in the workspace",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-focus-last",
+    "param": "",
+    "summary": "Focus the last column in the workspace",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-focus-tab",
+    "param": "<index>",
+    "summary": "Focus a tab of the focused tab group by its position",
+    "arg_kind": "TabIndex"
+  },
+  {
+    "name": "column-focus-tab-next",
+    "param": "",
+    "summary": "Focus the next tab in the focused tab group",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-focus-tab-previous",
+    "param": "",
+    "summary": "Focus the previous tab in the focused tab group",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-hide-tab-bar",
+    "param": "",
+    "summary": "Hide the focused tab group's bar; its tabs take the space",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-move-left",
+    "param": "",
+    "summary": "Move the focused column one position left",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-move-right",
+    "param": "",
+    "summary": "Move the focused column one position right",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-move-tab-next",
+    "param": "",
+    "summary": "Move the focused tab one place later among its tabs",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-move-tab-previous",
+    "param": "",
+    "summary": "Move the focused tab one place earlier among its tabs",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-move-to-first",
+    "param": "",
+    "summary": "Move the focused column to the first position",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-move-to-last",
+    "param": "",
+    "summary": "Move the focused column to the last position",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-move-to-output-down",
+    "param": "",
+    "summary": "Move the focused column to the output below",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-move-to-output-left",
+    "param": "",
+    "summary": "Move the focused column to the output left",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-move-to-output-right",
+    "param": "",
+    "summary": "Move the focused column to the output right",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-move-to-output-up",
+    "param": "",
+    "summary": "Move the focused column to the output above",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-move-to-workspace",
+    "param": "<workspace> [--output <output>]",
+    "summary": "Move the focused column to the selected workspace",
+    "arg_kind": "Workspace"
+  },
+  {
+    "name": "column-move-to-workspace-next",
+    "param": "",
+    "summary": "Move the focused column to the next workspace",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-move-to-workspace-previous",
+    "param": "",
+    "summary": "Move the focused column to the previous workspace",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-set-display",
+    "param": "<normal|tabbed>",
+    "summary": "Show the rows around the focused window as tabs or stacked",
+    "arg_kind": "ColumnDisplay"
+  },
+  {
+    "name": "column-show-tab-bar",
+    "param": "",
+    "summary": "Show the focused tab group's bar",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-toggle-tab-bar",
+    "param": "",
+    "summary": "Show or hide the focused tab group's bar",
+    "arg_kind": "None"
+  },
+  {
+    "name": "column-toggle-tabbed",
+    "param": "",
+    "summary": "Tab the rows around the focused window, or stack its tabs",
+    "arg_kind": "None"
+  },
+  {
+    "name": "config-reload",
+    "param": "",
+    "summary": "Reload the configuration file",
+    "arg_kind": "None"
+  },
+  {
+    "name": "cursor-hide",
+    "param": "",
+    "summary": "Hide the cursor until pointer activity",
+    "arg_kind": "None"
+  },
+  {
+    "name": "cursor-show",
+    "param": "",
+    "summary": "Show the cursor and restart its inactivity timeout",
+    "arg_kind": "None"
+  },
+  {
+    "name": "dpms-off",
+    "param": "[<output>]",
+    "summary": "Power off one output, or every output when bare",
+    "arg_kind": "OptionalOutput"
+  },
+  {
+    "name": "dpms-on",
+    "param": "[<output>]",
+    "summary": "Power on one output, or every output when bare",
+    "arg_kind": "OptionalOutput"
+  },
+  {
+    "name": "effect-border-cycle",
+    "param": "[<pool>] [--window <window-id>]",
+    "summary": "Cycle the current or named border pool",
+    "arg_kind": "WindowEffectCycle"
+  },
+  {
+    "name": "effect-border-reset",
+    "param": "[<window-id>]",
+    "summary": "Clear runtime state and resolve configuration",
+    "arg_kind": "OptionalWindowId"
+  },
+  {
+    "name": "effect-border-set",
+    "param": "<name> [--window <window-id>]",
+    "summary": "Select a border preset/pool, or suppress with off",
+    "arg_kind": "WindowEffectSet"
+  },
+  {
+    "name": "effect-border-toggle",
+    "param": "[<window-id>]",
+    "summary": "Toggle border-slot suppression",
+    "arg_kind": "OptionalWindowId"
+  },
+  {
+    "name": "effect-cursor-cycle",
+    "param": "[<pool>]",
+    "summary": "Cycle the current or named cursor pool",
+    "arg_kind": "CursorEffectCycle"
+  },
+  {
+    "name": "effect-cursor-reset",
+    "param": "",
+    "summary": "Clear runtime state and resolve configuration",
+    "arg_kind": "None"
+  },
+  {
+    "name": "effect-cursor-set",
+    "param": "<name>",
+    "summary": "Select a cursor preset/pool, or suppress with off",
+    "arg_kind": "CursorEffectSet"
+  },
+  {
+    "name": "effect-cursor-toggle",
+    "param": "",
+    "summary": "Toggle cursor-slot suppression",
+    "arg_kind": "None"
+  },
+  {
+    "name": "effect-screen-cycle",
+    "param": "[<pool>] [--output <output>]",
+    "summary": "Cycle the current or named screen pool",
+    "arg_kind": "ScreenEffectCycle"
+  },
+  {
+    "name": "effect-screen-reset",
+    "param": "[<output>]",
+    "summary": "Clear runtime state and resolve configuration",
+    "arg_kind": "OptionalOutput"
+  },
+  {
+    "name": "effect-screen-set",
+    "param": "<name> [--output <output>]",
+    "summary": "Select a screen preset/pool, or suppress with off",
+    "arg_kind": "ScreenEffectSet"
+  },
+  {
+    "name": "effect-screen-toggle",
+    "param": "[<output>]",
+    "summary": "Toggle screen-slot suppression",
+    "arg_kind": "OptionalOutput"
+  },
+  {
+    "name": "effect-window-cycle",
+    "param": "[<pool>] [--window <window-id>]",
+    "summary": "Cycle the current or named window pool",
+    "arg_kind": "WindowEffectCycle"
+  },
+  {
+    "name": "effect-window-reset",
+    "param": "[<window-id>]",
+    "summary": "Clear runtime state and resolve configuration",
+    "arg_kind": "OptionalWindowId"
+  },
+  {
+    "name": "effect-window-set",
+    "param": "<name> [--window <window-id>]",
+    "summary": "Select a window preset/pool, or suppress with off",
+    "arg_kind": "WindowEffectSet"
+  },
+  {
+    "name": "effect-window-toggle",
+    "param": "[<window-id>]",
+    "summary": "Toggle window-slot suppression",
+    "arg_kind": "OptionalWindowId"
+  },
+  {
+    "name": "keyboard-layout-next",
+    "param": "",
+    "summary": "Switch one keyboard to its next configured layout",
+    "arg_kind": "None"
+  },
+  {
+    "name": "layout-master-count-decrease",
+    "param": "",
+    "summary": "Demote the last master window to the stack",
+    "arg_kind": "None"
+  },
+  {
+    "name": "layout-master-count-increase",
+    "param": "",
+    "summary": "Promote the first stack window to master",
+    "arg_kind": "None"
+  },
+  {
+    "name": "layout-scroll-down",
+    "param": "",
+    "summary": "Scroll the strip toward its end",
+    "arg_kind": "None"
+  },
+  {
+    "name": "layout-scroll-drag",
+    "param": "",
+    "summary": "Pan the strip while the bound button is held",
+    "arg_kind": "None"
+  },
+  {
+    "name": "layout-scroll-left",
+    "param": "",
+    "summary": "Scroll the strip toward its start",
+    "arg_kind": "None"
+  },
+  {
+    "name": "layout-scroll-right",
+    "param": "",
+    "summary": "Scroll the strip toward its end",
+    "arg_kind": "None"
+  },
+  {
+    "name": "layout-scroll-up",
+    "param": "",
+    "summary": "Scroll the strip toward its start",
+    "arg_kind": "None"
+  },
+  {
+    "name": "layout-toggle-split",
+    "param": "",
+    "summary": "Toggle the focused tile's dwindle split direction",
+    "arg_kind": "None"
+  },
+  {
+    "name": "output-disable",
+    "param": "<output>",
+    "summary": "Remove an output from the desktop",
+    "arg_kind": "Output"
+  },
+  {
+    "name": "output-enable",
+    "param": "<output>",
+    "summary": "Add an output to the desktop",
+    "arg_kind": "Output"
+  },
+  {
+    "name": "output-focus-down",
+    "param": "",
+    "summary": "Focus the output below",
+    "arg_kind": "None"
+  },
+  {
+    "name": "output-focus-left",
+    "param": "",
+    "summary": "Focus the output to the left",
+    "arg_kind": "None"
+  },
+  {
+    "name": "output-focus-next",
+    "param": "",
+    "summary": "Focus the next output, wrapping around",
+    "arg_kind": "None"
+  },
+  {
+    "name": "output-focus-previous",
+    "param": "",
+    "summary": "Focus the previous output, wrapping around",
+    "arg_kind": "None"
+  },
+  {
+    "name": "output-focus-right",
+    "param": "",
+    "summary": "Focus the output to the right",
+    "arg_kind": "None"
+  },
+  {
+    "name": "output-focus-up",
+    "param": "",
+    "summary": "Focus the output above",
+    "arg_kind": "None"
+  },
+  {
+    "name": "output-sdr-white",
+    "param": "<nits> [--output <output>]",
+    "summary": "Set an output's live SDR reference white in cd/m2",
+    "arg_kind": "SdrWhite"
+  },
+  {
+    "name": "output-toggle",
+    "param": "<output>",
+    "summary": "Add or remove an output from the desktop",
+    "arg_kind": "Output"
+  },
+  {
+    "name": "overview-close",
+    "param": "",
+    "summary": "Close the workspace overview",
+    "arg_kind": "None"
+  },
+  {
+    "name": "overview-open",
+    "param": "",
+    "summary": "Open the workspace overview",
+    "arg_kind": "None"
+  },
+  {
+    "name": "overview-toggle",
+    "param": "",
+    "summary": "Open or close the workspace overview",
+    "arg_kind": "None"
+  },
+  {
+    "name": "scratchpad-focus-next",
+    "param": "[<scratchpad>]",
+    "summary": "Focus the next visible scratchpad window",
+    "arg_kind": "OptionalScratchpad"
+  },
+  {
+    "name": "scratchpad-toggle",
+    "param": "[<scratchpad>]",
+    "summary": "Show or hide the selected scratchpad windows",
+    "arg_kind": "OptionalScratchpad"
+  },
+  {
+    "name": "scratchpad-window-cycle",
+    "param": "[<scratchpad>]",
+    "summary": "Show the next scratchpad window, or hide the scratchpad",
+    "arg_kind": "OptionalScratchpad"
+  },
+  {
+    "name": "scratchpad-window-cycle-previous",
+    "param": "[<scratchpad>]",
+    "summary": "Show the previous scratchpad window, or hide the scratchpad",
+    "arg_kind": "OptionalScratchpad"
+  },
+  {
+    "name": "scratchpad-window-show-next",
+    "param": "[<scratchpad>]",
+    "summary": "Show only the next scratchpad window",
+    "arg_kind": "OptionalScratchpad"
+  },
+  {
+    "name": "scratchpad-window-show-previous",
+    "param": "[<scratchpad>]",
+    "summary": "Show only the previous scratchpad window",
+    "arg_kind": "OptionalScratchpad"
+  },
+  {
+    "name": "screencast-clear",
+    "param": "",
+    "summary": "Pause the screencast and stop following",
+    "arg_kind": "None"
+  },
+  {
+    "name": "screencast-follow-output",
+    "param": "",
+    "summary": "Follow the focused output",
+    "arg_kind": "None"
+  },
+  {
+    "name": "screencast-follow-stop",
+    "param": "",
+    "summary": "Stop following and keep the current target",
+    "arg_kind": "None"
+  },
+  {
+    "name": "screencast-follow-window",
+    "param": "",
+    "summary": "Follow the focused window",
+    "arg_kind": "None"
+  },
+  {
+    "name": "screencast-set-output",
+    "param": "[<output>]",
+    "summary": "Share the focused output, or the selected output",
+    "arg_kind": "OptionalOutput"
+  },
+  {
+    "name": "screencast-set-window",
+    "param": "[<window-id>]",
+    "summary": "Share the focused window, or the selected window",
+    "arg_kind": "OptionalWindowId"
+  },
+  {
+    "name": "session-quit",
+    "param": "[skip-confirmation]",
+    "summary": "Quit the session, confirming first unless told to skip",
+    "arg_kind": "SkipConfirmation"
+  },
+  {
+    "name": "shortcuts-inhibit-toggle",
+    "param": "",
+    "summary": "Toggle shortcuts inhibition for the focused surface",
+    "arg_kind": "None"
+  },
+  {
+    "name": "spawn",
+    "param": "<cmd...>",
+    "summary": "Run a command with a launch activation token",
+    "arg_kind": "Command"
+  },
+  {
+    "name": "spawn-floating",
+    "param": "<cmd...>",
+    "summary": "Run a command whose first window opens floating",
+    "arg_kind": "Command"
+  },
+  {
+    "name": "submap",
+    "param": "<name>",
+    "summary": "Enter a submap layer, or leave one with 'reset'",
+    "arg_kind": "Submap"
+  },
+  {
+    "name": "window-center",
+    "param": "",
+    "summary": "Center the focused floating window on its output",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-clear-region",
+    "param": "",
+    "summary": "Restore the window's normal position and size",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-close",
+    "param": "[<window-id>]",
+    "summary": "Close the focused window, or the given window",
+    "arg_kind": "OptionalWindowId"
+  },
+  {
+    "name": "window-consume-from-left",
+    "param": "",
+    "summary": "Pull the left column's window into the focused column",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-consume-from-right",
+    "param": "",
+    "summary": "Pull the right column's window into the focused column",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-consume-left",
+    "param": "",
+    "summary": "Stack the focused window into the column left",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-consume-or-expel-left",
+    "param": "",
+    "summary": "Split the window out, or stack it into the column left",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-consume-or-expel-right",
+    "param": "",
+    "summary": "Split the window out, or stack it into the column right",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-consume-right",
+    "param": "",
+    "summary": "Stack the focused window into the column right",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-cycle-primary-extent",
+    "param": "",
+    "summary": "Cycle the focused area's primary extent through presets",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-cycle-primary-extent-back",
+    "param": "",
+    "summary": "Cycle the primary extent presets in reverse",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-cycle-secondary-extent",
+    "param": "",
+    "summary": "Cycle the focused area's secondary extent through presets",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-cycle-secondary-extent-back",
+    "param": "",
+    "summary": "Cycle the secondary extent presets in reverse",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-focus",
+    "param": "<window-id>",
+    "summary": "Focus a window, revealing it from a hidden scratchpad",
+    "arg_kind": "WindowId"
+  },
+  {
+    "name": "window-focus-down",
+    "param": "",
+    "summary": "Focus the next window down in the column",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-focus-last",
+    "param": "",
+    "summary": "Focus the previously focused window",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-focus-left",
+    "param": "",
+    "summary": "Focus the window to the left",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-focus-next",
+    "param": "",
+    "summary": "Focus the next window in layout order",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-focus-or-output-down",
+    "param": "",
+    "summary": "Focus down, or the output below at the edge",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-focus-or-output-left",
+    "param": "",
+    "summary": "Focus left, or the output left at the edge",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-focus-or-output-right",
+    "param": "",
+    "summary": "Focus right, or the output right at the edge",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-focus-or-output-up",
+    "param": "",
+    "summary": "Focus up, or the output above at the edge",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-focus-or-workspace-down",
+    "param": "",
+    "summary": "Focus down, or the next workspace at the edge",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-focus-or-workspace-up",
+    "param": "",
+    "summary": "Focus up, or the previous workspace at the edge",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-focus-previous",
+    "param": "",
+    "summary": "Focus the previous window in layout order",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-focus-right",
+    "param": "",
+    "summary": "Focus the window to the right",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-focus-switch-floating",
+    "param": "",
+    "summary": "Focus the last window of the opposite floating state",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-focus-up",
+    "param": "",
+    "summary": "Focus the next window up in the column",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-focus-warp",
+    "param": "<window-id>",
+    "summary": "Focus or reveal a window and warp the cursor to it",
+    "arg_kind": "WindowId"
+  },
+  {
+    "name": "window-kill",
+    "param": "[<window-id>]",
+    "summary": "Forcefully close the focused or given window's client",
+    "arg_kind": "OptionalWindowId"
+  },
+  {
+    "name": "window-minimize",
+    "param": "[<window-id>]",
+    "summary": "Minimize the focused floating window, or the given window",
+    "arg_kind": "OptionalWindowId"
+  },
+  {
+    "name": "window-modify-height-down",
+    "param": "<delta>",
+    "summary": "Resize the focused window from its bottom edge",
+    "arg_kind": "FractionDelta"
+  },
+  {
+    "name": "window-modify-height-up",
+    "param": "<delta>",
+    "summary": "Resize the focused window from its top edge",
+    "arg_kind": "FractionDelta"
+  },
+  {
+    "name": "window-modify-primary-extent",
+    "param": "<delta>",
+    "summary": "Change the focused area's primary extent by a fraction",
+    "arg_kind": "FractionDelta"
+  },
+  {
+    "name": "window-modify-secondary-extent",
+    "param": "<delta>",
+    "summary": "Change the focused area's secondary extent by a fraction",
+    "arg_kind": "FractionDelta"
+  },
+  {
+    "name": "window-modify-width-left",
+    "param": "<delta>",
+    "summary": "Resize the focused column from its left edge",
+    "arg_kind": "FractionDelta"
+  },
+  {
+    "name": "window-modify-width-right",
+    "param": "<delta>",
+    "summary": "Resize the focused column from its right edge",
+    "arg_kind": "FractionDelta"
+  },
+  {
+    "name": "window-move-by",
+    "param": "<delta-x> <delta-y> [--window <window-id>]",
+    "summary": "Move the floating window by logical pixels",
+    "arg_kind": "WindowMoveBy"
+  },
+  {
+    "name": "window-move-down",
+    "param": "",
+    "summary": "Move down in its column, or a float to the bottom edge",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-move-left",
+    "param": "",
+    "summary": "Move the focused window left, or a float to the left edge",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-move-or-output-down",
+    "param": "",
+    "summary": "Move down, or the column to the output below",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-move-or-output-left",
+    "param": "",
+    "summary": "Move the column left, or to the output left",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-move-or-output-right",
+    "param": "",
+    "summary": "Move the column right, or to the output right",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-move-or-output-up",
+    "param": "",
+    "summary": "Move up, or the column to the output above",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-move-or-workspace-down",
+    "param": "",
+    "summary": "Move down, or to the next workspace at the edge",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-move-or-workspace-up",
+    "param": "",
+    "summary": "Move up, or to the previous workspace at the edge",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-move-right",
+    "param": "",
+    "summary": "Move the focused window right, or a float to the right edge",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-move-to",
+    "param": "<anchor> <x> <y> [--window <window-id>]",
+    "summary": "Move the floating window to an anchored position",
+    "arg_kind": "WindowMoveTo"
+  },
+  {
+    "name": "window-move-to-output-down",
+    "param": "",
+    "summary": "Move the focused window to the output below",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-move-to-output-left",
+    "param": "",
+    "summary": "Move the focused window to the output left",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-move-to-output-next",
+    "param": "",
+    "summary": "Move the focused window to the next output",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-move-to-output-previous",
+    "param": "",
+    "summary": "Move the focused window to the previous output",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-move-to-output-right",
+    "param": "",
+    "summary": "Move the focused window to the output right",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-move-to-output-up",
+    "param": "",
+    "summary": "Move the focused window to the output above",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-move-to-scratchpad",
+    "param": "[<scratchpad>]",
+    "summary": "Move the focused window into a scratchpad",
+    "arg_kind": "OptionalScratchpad"
+  },
+  {
+    "name": "window-move-to-workspace",
+    "param": "<workspace> [--output <output>]",
+    "summary": "Move the focused window to the selected workspace",
+    "arg_kind": "Workspace"
+  },
+  {
+    "name": "window-move-to-workspace-next",
+    "param": "",
+    "summary": "Move the focused window to the next workspace",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-move-to-workspace-previous",
+    "param": "",
+    "summary": "Move the focused window to the previous workspace",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-move-to-workspace-silent",
+    "param": "<workspace> [--output <output>]",
+    "summary": "Move the focused window to the selected workspace silently",
+    "arg_kind": "Workspace"
+  },
+  {
+    "name": "window-move-to-workspace-silent-next",
+    "param": "",
+    "summary": "Move the focused window to the next workspace silently",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-move-to-workspace-silent-previous",
+    "param": "",
+    "summary": "Move the focused window to the previous workspace silently",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-move-up",
+    "param": "",
+    "summary": "Move up in its column, or a float to the top edge",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-restore-from-scratchpad",
+    "param": "[<scratchpad>]",
+    "summary": "Return a scratchpad window to its saved workspace",
+    "arg_kind": "OptionalScratchpad"
+  },
+  {
+    "name": "window-restore-minimized",
+    "param": "",
+    "summary": "Restore the latest minimized window on this workspace",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-set-primary-extent",
+    "param": "<fraction>",
+    "summary": "Set the focused area's primary extent fraction",
+    "arg_kind": "Fraction"
+  },
+  {
+    "name": "window-set-region",
+    "param": "<left|right|top|bottom|top_left|top_right|bottom_left|bottom_right>",
+    "summary": "Place the stacking window in a half or quarter",
+    "arg_kind": "WindowRegion"
+  },
+  {
+    "name": "window-set-secondary-extent",
+    "param": "<fraction>",
+    "summary": "Set the focused area's secondary extent fraction",
+    "arg_kind": "Fraction"
+  },
+  {
+    "name": "window-swap-down",
+    "param": "",
+    "summary": "Swap with the window below",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-swap-left",
+    "param": "",
+    "summary": "Swap with the window to the left",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-swap-next",
+    "param": "",
+    "summary": "Swap with the next window in layout order",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-swap-previous",
+    "param": "",
+    "summary": "Swap with the previous window in layout order",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-swap-right",
+    "param": "",
+    "summary": "Swap with the window to the right",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-swap-up",
+    "param": "",
+    "summary": "Swap with the window above",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-toggle-floating",
+    "param": "[<window-id>]",
+    "summary": "Float or tile the focused window, or the given window",
+    "arg_kind": "OptionalWindowId"
+  },
+  {
+    "name": "window-toggle-fullscreen",
+    "param": "",
+    "summary": "Toggle fullscreen or exit a window covering the focus",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-toggle-maximize",
+    "param": "",
+    "summary": "Toggle full width for the focused column",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-toggle-maximize-to-edges",
+    "param": "",
+    "summary": "Toggle maximize without gaps, struts, or borders",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-toggle-pinned",
+    "param": "",
+    "summary": "Pin the focused window above other windows",
+    "arg_kind": "None"
+  },
+  {
+    "name": "window-toggle-scratchpad",
+    "param": "[<scratchpad>]",
+    "summary": "Move the focused window to or from a scratchpad",
+    "arg_kind": "OptionalScratchpad"
+  },
+  {
+    "name": "workspace-arrange",
+    "param": "<scrolling|dwindle|master>",
+    "summary": "Arrange stacking windows with a temporary layout",
+    "arg_kind": "ArrangeLayout"
+  },
+  {
+    "name": "workspace-focus-last",
+    "param": "",
+    "summary": "Focus the previously active workspace",
+    "arg_kind": "None"
+  },
+  {
+    "name": "workspace-move-down",
+    "param": "",
+    "summary": "Move the focused workspace down the list",
+    "arg_kind": "None"
+  },
+  {
+    "name": "workspace-move-to-output",
+    "param": "<destination> [<workspace>] [--output <output>]",
+    "summary": "Move the active or selected workspace to an output",
+    "arg_kind": "WorkspaceMoveToOutput"
+  },
+  {
+    "name": "workspace-move-to-output-down",
+    "param": "",
+    "summary": "Move the workspace to the output below",
+    "arg_kind": "None"
+  },
+  {
+    "name": "workspace-move-to-output-left",
+    "param": "",
+    "summary": "Move the workspace to the output left",
+    "arg_kind": "None"
+  },
+  {
+    "name": "workspace-move-to-output-next",
+    "param": "",
+    "summary": "Move the workspace to the next output",
+    "arg_kind": "None"
+  },
+  {
+    "name": "workspace-move-to-output-previous",
+    "param": "",
+    "summary": "Move the workspace to the previous output",
+    "arg_kind": "None"
+  },
+  {
+    "name": "workspace-move-to-output-right",
+    "param": "",
+    "summary": "Move the workspace to the output right",
+    "arg_kind": "None"
+  },
+  {
+    "name": "workspace-move-to-output-up",
+    "param": "",
+    "summary": "Move the workspace to the output above",
+    "arg_kind": "None"
+  },
+  {
+    "name": "workspace-move-up",
+    "param": "",
+    "summary": "Move the focused workspace up the list",
+    "arg_kind": "None"
+  },
+  {
+    "name": "workspace-next",
+    "param": "",
+    "summary": "Switch to the next workspace on this output",
+    "arg_kind": "None"
+  },
+  {
+    "name": "workspace-previous",
+    "param": "",
+    "summary": "Switch to the previous workspace on this output",
+    "arg_kind": "None"
+  },
+  {
+    "name": "workspace-set-layout",
+    "param": "<scrolling|dwindle|master|stacking|toggle [mode1 mode2 ...]>",
+    "summary": "Set the active workspace's layout mode",
+    "arg_kind": "LayoutMode"
+  },
+  {
+    "name": "workspace-swap-active-output-down",
+    "param": "",
+    "summary": "Swap active workspace windows with the output below",
+    "arg_kind": "None"
+  },
+  {
+    "name": "workspace-swap-active-output-left",
+    "param": "",
+    "summary": "Swap active workspace windows with the output left",
+    "arg_kind": "None"
+  },
+  {
+    "name": "workspace-swap-active-output-next",
+    "param": "",
+    "summary": "Swap active workspace windows with the next output",
+    "arg_kind": "None"
+  },
+  {
+    "name": "workspace-swap-active-output-previous",
+    "param": "",
+    "summary": "Swap active workspace windows with the previous output",
+    "arg_kind": "None"
+  },
+  {
+    "name": "workspace-swap-active-output-right",
+    "param": "",
+    "summary": "Swap active workspace windows with the output right",
+    "arg_kind": "None"
+  },
+  {
+    "name": "workspace-swap-active-output-up",
+    "param": "",
+    "summary": "Swap active workspace windows with the output above",
+    "arg_kind": "None"
+  },
+  {
+    "name": "workspace-switch",
+    "param": "<workspace> [--output <output>]",
+    "summary": "Switch to the selected workspace",
+    "arg_kind": "Workspace"
+  },
+  {
+    "name": "workspace-toggle-show-desktop",
+    "param": "",
+    "summary": "Minimize or restore the workspace's floating windows",
+    "arg_kind": "None"
+  }
+]
