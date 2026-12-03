@@ -1,0 +1,18 @@
+pkgbase = umbriel-settings
+	pkgdesc = Settings editor for the Umbriel Wayland compositor (GTK4 GUI and terminal UI)
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/lovesion/umbriel-settings
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	makedepends = rust
+	makedepends = pkgconf
+	depends = gtk4
+	depends = libadwaita
+	depends = glibc
+	depends = gcc-libs
+	source = https://github.com/lovesion/umbriel-settings/archive/v0.1.0/umbriel-settings-0.1.0.tar.gz
+	sha256sums = 9342b0be85eb6181fb8442eb51e522556f29e2ec8a38d6129f26f835345d078e
+
+pkgname = umbriel-settings

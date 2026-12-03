@@ -3,3 +3,5 @@
 /codex-wsl-summary.md
 *.umbriel-settings-staged.toml
 /dist/
+/src/
+/pkg/
