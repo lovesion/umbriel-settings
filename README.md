@@ -7,6 +7,38 @@
 
 覆盖 umbriel 的全部 486 个配置项，中英文界面。怎么使用见 [docs/试用说明.md](docs/试用说明.md)。
 
+## 安装
+
+Arch / CachyOS 两个包各管一个界面，可以只装一个：
+
+| 包 | 内容 | 依赖 |
+| --- | --- | --- |
+| `umbriel-settings` | GTK4 图形界面，含启动器入口和图标 | `gtk4` `libadwaita` |
+| `umbriel-settings-tui` | 终端界面，全键盘操作 | `glibc` |
+
+来自自建源（已 GPG 签名，不是官方 AUR）：
+
+```bash
+curl -O https://aur.mismiaow.icu/mismiaow.gpg
+sudo pacman-key --add mismiaow.gpg
+sudo pacman-key --lsign-key F22055A5A2C852DF
+```
+
+```ini
+# /etc/pacman.conf
+[mismiaow]
+SigLevel = Required DatabaseOptional
+Server = https://aur.mismiaow.icu/x86_64
+```
+
+```bash
+sudo pacman -Sy
+sudo pacman -S umbriel-settings        # 图形界面
+sudo pacman -S umbriel-settings-tui    # 终端界面，不装 GTK
+```
+
+也可以用下面的 `PKGBUILD` 自己编。
+
 ## 编译
 
 需要 Rust 1.88 以上。图形版另需 GTK ≥ 4.14、libadwaita ≥ 1.5 的开发文件，终端版不需要。
