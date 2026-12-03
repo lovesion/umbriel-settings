@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=Umbriel Settings
+Name[zh_CN]=Umbriel 设置
+GenericName=Settings
+GenericName[zh_CN]=设置
+Comment=Configure the Umbriel compositor
+Comment[zh_CN]=配置 Umbriel 合成器
+Exec=umbriel-settings %f
+Icon=umbriel-settings
+Terminal=false
+Categories=Settings;DesktopSettings;
+Keywords=umbriel;tiling;wayland;compositor;
+Keywords[zh_CN]=umbriel;平铺;合成器;窗口;
+StartupNotify=true
+StartupWMClass=io.github.umbrielsettings.UmbrielSettings
